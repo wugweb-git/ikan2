@@ -28,7 +28,11 @@
       "assessment"
     ]
   },
-  "surfaces": {},
+  "surfaces": {
+    "shared": [
+      "public"
+    ]
+  },
   "overrides": {
     "category": {
       "--muted": "color.background",
