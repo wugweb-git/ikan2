@@ -4,13 +4,182 @@
     "root": "ikan2",
     "filesScanned": 449,
     "warnings": [],
+    "sources": [
+      {
+        "id": "css",
+        "title": "CSS, SCSS, Less, PostCSS",
+        "files": 1,
+        "sample": [
+          "src/styles.css"
+        ],
+        "tokens": 175,
+        "components": 0
+      },
+      {
+        "id": "tailwind-v4",
+        "title": "Tailwind v4 (@theme, @utility, @variant)",
+        "files": 1,
+        "sample": [
+          "src/styles.css"
+        ],
+        "tokens": 175,
+        "components": 0
+      },
+      {
+        "id": "tailwind-config",
+        "title": "Tailwind config",
+        "files": 0,
+        "sample": [],
+        "tokens": 0,
+        "components": 0
+      },
+      {
+        "id": "sfc",
+        "title": "Vue, Svelte, Astro, HTML",
+        "files": 3,
+        "sample": [
+          ".storybook/preview-head.html",
+          "native-shell/index.html",
+          "public/offline.html"
+        ],
+        "tokens": 0,
+        "components": 0
+      },
+      {
+        "id": "json-tokens",
+        "title": "Token JSON (DTCG, Tokens Studio, Figma variables, Style Dictionary)",
+        "files": 0,
+        "sample": [],
+        "tokens": 0,
+        "components": 0
+      },
+      {
+        "id": "yaml",
+        "title": "YAML tokens",
+        "files": 0,
+        "sample": [],
+        "tokens": 0,
+        "components": 0
+      },
+      {
+        "id": "android",
+        "title": "Android resources",
+        "files": 0,
+        "sample": [],
+        "tokens": 0,
+        "components": 0
+      },
+      {
+        "id": "ios",
+        "title": "iOS colour sets",
+        "files": 0,
+        "sample": [],
+        "tokens": 0,
+        "components": 0
+      },
+      {
+        "id": "js-tokens",
+        "title": "JS token modules",
+        "files": 0,
+        "sample": [],
+        "tokens": 0,
+        "components": 0
+      },
+      {
+        "id": "components",
+        "title": "Components (React, Vue, Svelte, Astro)",
+        "files": 131,
+        "sample": [
+          "src/components/about.tsx",
+          "src/components/add-to-calendar.tsx",
+          "src/components/art.tsx",
+          "src/components/assessment/trend.tsx",
+          "src/components/assessment/ui.tsx",
+          "src/components/auth-ui.tsx"
+        ],
+        "tokens": 0,
+        "components": 131
+      },
+      {
+        "id": "stories",
+        "title": "Storybook stories",
+        "files": 80,
+        "sample": [
+          "src/components/about.stories.tsx",
+          "src/components/add-to-calendar.stories.tsx",
+          "src/components/art.stories.tsx",
+          "src/components/auth-ui.stories.tsx",
+          "src/components/date-text.stories.tsx",
+          "src/components/equip/cards.stories.tsx"
+        ],
+        "tokens": 0,
+        "components": 0
+      },
+      {
+        "id": "mdx",
+        "title": "MDX docs",
+        "files": 0,
+        "sample": [],
+        "tokens": 0,
+        "components": 0
+      },
+      {
+        "id": "guide",
+        "title": "Design guide markdown",
+        "files": 1,
+        "sample": [
+          "DESIGN-SYSTEM.md"
+        ],
+        "tokens": 0,
+        "components": 0
+      },
+      {
+        "id": "svg",
+        "title": "SVG files",
+        "files": 1,
+        "sample": [
+          "public/favicon.svg"
+        ],
+        "tokens": 0,
+        "components": 0
+      },
+      {
+        "id": "motion",
+        "title": "Animation code (GSAP, Motion, Framer)",
+        "files": 0,
+        "sample": [],
+        "tokens": 0,
+        "components": 0
+      },
+      {
+        "id": "package",
+        "title": "package.json (stack)",
+        "files": 1,
+        "sample": [
+          "package.json"
+        ],
+        "tokens": 0,
+        "components": 0
+      },
+      {
+        "id": "docs",
+        "title": "Library docs",
+        "files": 2,
+        "sample": [
+          "design-library.docs.json",
+          "docs/design-library/contributing.md"
+        ],
+        "tokens": 0,
+        "components": 0
+      }
+    ],
     "fileSource": "git",
     "git": {
-      "sha": "054730dfc84db670e1bc3971d60824714b2e668d",
+      "sha": "a1222ff87c41e0cf37505a29bb4fa6b53633bd31",
       "branch": "main",
       "repo": "wugweb-git/ikan2"
     },
-    "generated": "2026-12-01T20:47:17.312Z",
+    "generated": "2026-12-01T20:56:24.153Z",
     "cache": {
       "hits": 0,
       "misses": 135,

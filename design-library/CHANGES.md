@@ -1,4 +1,4 @@
 # Design library changes
 
-First run: no previous design-library.json to compare with.
+Tokens: **+0** / **-0** / **~0** changed · Components: **+0** / **-0** · Token coverage: 25.2% → 25.2%
 
