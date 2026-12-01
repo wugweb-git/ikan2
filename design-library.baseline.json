@@ -1,0 +1,15 @@
+{
+  "$comment": "Accepted design-library problems. Only problems not listed here fail the build. Update with: node scripts/design-library/build-model.mjs --update-baseline",
+  "created": "2026-12-01T15:18:07.476Z",
+  "count": 8,
+  "fingerprints": [
+    "a11y-icon-button-label|src/components/equip/steps.tsx|Footer: an icon-only IconButton has no accessible name.",
+    "a11y-icon-button-label|src/components/info-shell.tsx|InfoShell: an icon-only IconButton has no accessible name.",
+    "a11y-icon-button-label|src/components/journal/entry-card.tsx|EntryCard: an icon-only IconButton has no accessible name.",
+    "a11y-icon-button-label|src/components/kit/status.tsx|ErrorState: an icon-only button has no accessible name.",
+    "a11y-icon-button-label|src/components/skeleton.tsx|Skeleton: an icon-only button has no accessible name.",
+    "a11y-icon-button-label|src/routes/program.$slug.day.$day.tsx|Route~routes: an icon-only IconButton has no accessible name.",
+    "a11y-icon-button-label|src/routes/program.$slug.tool.$step.tsx|Route~routes: an icon-only IconButton has no accessible name.",
+    "ramp-not-monotonic|--chart-2|color/chart: lightness goes the wrong way at --chart-#, --chart-#, --chart-#."
+  ]
+}
