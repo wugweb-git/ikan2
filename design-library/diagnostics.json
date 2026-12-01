@@ -1,0 +1,101 @@
+{
+  "generated": "2026-12-01T20:47:17.312Z",
+  "summary": {
+    "error": 0,
+    "warning": 8,
+    "info": 0,
+    "structural": 0,
+    "new": {
+      "error": 0,
+      "warning": 0
+    },
+    "fixed": 0
+  },
+  "baseline": {
+    "file": "design-library.baseline.json",
+    "source": "baseline file",
+    "created": "2026-12-01T15:18:07.476Z",
+    "failOn": "new-errors"
+  },
+  "diagnostics": [
+    {
+      "severity": "warning",
+      "code": "a11y-icon-button-label",
+      "message": "Footer: an icon-only IconButton has no accessible name.",
+      "fix": "A button with only an icon has no name for screen readers. Add aria-label, or visually hidden text.",
+      "file": "src/components/equip/steps.tsx",
+      "line": 71,
+      "fingerprint": "a11y-icon-button-label|src/components/equip/steps.tsx|Footer: an icon-only IconButton has no accessible name.",
+      "new": false
+    },
+    {
+      "severity": "warning",
+      "code": "a11y-icon-button-label",
+      "message": "InfoShell: an icon-only IconButton has no accessible name.",
+      "fix": "A button with only an icon has no name for screen readers. Add aria-label, or visually hidden text.",
+      "file": "src/components/info-shell.tsx",
+      "line": 28,
+      "fingerprint": "a11y-icon-button-label|src/components/info-shell.tsx|InfoShell: an icon-only IconButton has no accessible name.",
+      "new": false
+    },
+    {
+      "severity": "warning",
+      "code": "a11y-icon-button-label",
+      "message": "EntryCard: an icon-only IconButton has no accessible name.",
+      "fix": "A button with only an icon has no name for screen readers. Add aria-label, or visually hidden text.",
+      "file": "src/components/journal/entry-card.tsx",
+      "line": 65,
+      "fingerprint": "a11y-icon-button-label|src/components/journal/entry-card.tsx|EntryCard: an icon-only IconButton has no accessible name.",
+      "new": false
+    },
+    {
+      "severity": "warning",
+      "code": "a11y-icon-button-label",
+      "message": "ErrorState: an icon-only button has no accessible name.",
+      "fix": "A button with only an icon has no name for screen readers. Add aria-label, or visually hidden text.",
+      "file": "src/components/kit/status.tsx",
+      "line": 53,
+      "fingerprint": "a11y-icon-button-label|src/components/kit/status.tsx|ErrorState: an icon-only button has no accessible name.",
+      "new": false
+    },
+    {
+      "severity": "warning",
+      "code": "a11y-icon-button-label",
+      "message": "Skeleton: an icon-only button has no accessible name.",
+      "fix": "A button with only an icon has no name for screen readers. Add aria-label, or visually hidden text.",
+      "file": "src/components/skeleton.tsx",
+      "line": 175,
+      "fingerprint": "a11y-icon-button-label|src/components/skeleton.tsx|Skeleton: an icon-only button has no accessible name.",
+      "new": false
+    },
+    {
+      "severity": "warning",
+      "code": "a11y-icon-button-label",
+      "message": "Route~routes: an icon-only IconButton has no accessible name.",
+      "fix": "A button with only an icon has no name for screen readers. Add aria-label, or visually hidden text.",
+      "file": "src/routes/program.$slug.day.$day.tsx",
+      "line": 161,
+      "fingerprint": "a11y-icon-button-label|src/routes/program.$slug.day.$day.tsx|Route~routes: an icon-only IconButton has no accessible name.",
+      "new": false
+    },
+    {
+      "severity": "warning",
+      "code": "a11y-icon-button-label",
+      "message": "Route~routes: an icon-only IconButton has no accessible name.",
+      "fix": "A button with only an icon has no name for screen readers. Add aria-label, or visually hidden text.",
+      "file": "src/routes/program.$slug.tool.$step.tsx",
+      "line": 42,
+      "fingerprint": "a11y-icon-button-label|src/routes/program.$slug.tool.$step.tsx|Route~routes: an icon-only IconButton has no accessible name.",
+      "new": false
+    },
+    {
+      "severity": "warning",
+      "code": "ramp-not-monotonic",
+      "message": "color/chart: lightness goes the wrong way at --chart-2, --chart-3, --chart-5.",
+      "fix": "Steps in a colour ramp should get steadily lighter or darker. One step breaks the order.",
+      "token": "--chart-2",
+      "fingerprint": "ramp-not-monotonic|--chart-2|color/chart: lightness goes the wrong way at --chart-#, --chart-#, --chart-#.",
+      "new": false
+    }
+  ]
+}

@@ -1,0 +1,2690 @@
+{
+  "color": {
+    "action": {
+      "accent": {
+        "$value": "oklch(0.968 0.007 247.896)",
+        "$type": "color",
+        "$extensions": {
+          "design-library": {
+            "source": "--accent",
+            "kind": "css-var",
+            "category": "color.action",
+            "tier": "semantic",
+            "surfaces": [
+              "shared"
+            ],
+            "modes": {
+              "dark": "oklch(0.279 0.041 260.031)"
+            },
+            "resolved": {
+              "default": "oklch(0.968 0.007 247.896)",
+              "dark": "oklch(0.279 0.041 260.031)"
+            }
+          }
+        }
+      },
+      "brand": {
+        "amber": {
+          "$value": "{color.action.brand.amber}",
+          "$type": "color",
+          "$extensions": {
+            "design-library": {
+              "source": "--color-brand-amber",
+              "kind": "css-var",
+              "category": "color.action",
+              "tier": "semantic",
+              "surfaces": [
+                "shared"
+              ],
+              "resolved": {
+                "default": "oklch(0.782 0.151 74.7)"
+              }
+            }
+          }
+        },
+        "amber_": {
+          "$value": "oklch(0.782 0.151 74.7)",
+          "$type": "color",
+          "$extensions": {
+            "design-library": {
+              "source": "--brand-amber",
+              "kind": "css-var",
+              "category": "color.action",
+              "tier": "semantic",
+              "surfaces": [
+                "shared"
+              ],
+              "resolved": {
+                "default": "oklch(0.782 0.151 74.7)"
+              }
+            }
+          }
+        },
+        "coral": {
+          "$value": "{color.action.brand.coral}",
+          "$type": "color",
+          "$extensions": {
+            "design-library": {
+              "source": "--color-brand-coral",
+              "kind": "css-var",
+              "category": "color.action",
+              "tier": "semantic",
+              "surfaces": [
+                "shared"
+              ],
+              "resolved": {
+                "default": "oklch(0.705 0.135 21.1)"
+              }
+            }
+          }
+        },
+        "coral_": {
+          "$value": "oklch(0.705 0.135 21.1)",
+          "$type": "color",
+          "$extensions": {
+            "design-library": {
+              "source": "--brand-coral",
+              "kind": "css-var",
+              "category": "color.action",
+              "tier": "semantic",
+              "surfaces": [
+                "shared"
+              ],
+              "resolved": {
+                "default": "oklch(0.705 0.135 21.1)"
+              }
+            }
+          }
+        },
+        "slate": {
+          "$value": "{color.action.brand.slate}",
+          "$type": "color",
+          "$extensions": {
+            "design-library": {
+              "source": "--color-brand-slate",
+              "kind": "css-var",
+              "category": "color.action",
+              "tier": "semantic",
+              "surfaces": [
+                "shared"
+              ],
+              "resolved": {
+                "default": "oklch(0.674 0.111 269.3)"
+              }
+            }
+          }
+        },
+        "slate_": {
+          "$value": "oklch(0.674 0.111 269.3)",
+          "$type": "color",
+          "$extensions": {
+            "design-library": {
+              "source": "--brand-slate",
+              "kind": "css-var",
+              "category": "color.action",
+              "tier": "semantic",
+              "surfaces": [
+                "shared"
+              ],
+              "resolved": {
+                "default": "oklch(0.674 0.111 269.3)"
+              }
+            }
+          }
+        },
+        "teal": {
+          "$value": "{color.action.brand.teal}",
+          "$type": "color",
+          "$extensions": {
+            "design-library": {
+              "source": "--color-brand-teal",
+              "kind": "css-var",
+              "category": "color.action",
+              "tier": "semantic",
+              "surfaces": [
+                "shared"
+              ],
+              "resolved": {
+                "default": "oklch(0.729 0.106 181.8)"
+              }
+            }
+          }
+        },
+        "teal_": {
+          "$value": "oklch(0.729 0.106 181.8)",
+          "$type": "color",
+          "$extensions": {
+            "design-library": {
+              "source": "--brand-teal",
+              "kind": "css-var",
+              "category": "color.action",
+              "tier": "semantic",
+              "surfaces": [
+                "shared"
+              ],
+              "resolved": {
+                "default": "oklch(0.729 0.106 181.8)"
+              }
+            }
+          }
+        }
+      },
+      "primary": {
+        "$value": "{color.action.primary}",
+        "$type": "color",
+        "$extensions": {
+          "design-library": {
+            "source": "--color-primary",
+            "kind": "css-var",
+            "category": "color.action",
+            "tier": "semantic",
+            "surfaces": [
+              "shared"
+            ],
+            "resolved": {
+              "default": "oklch(0.18 0.012 255)",
+              "dark": "oklch(0.929 0.013 255.508)"
+            }
+          }
+        }
+      },
+      "primary_": {
+        "$value": "oklch(0.18 0.012 255)",
+        "$type": "color",
+        "$extensions": {
+          "design-library": {
+            "source": "--primary",
+            "kind": "css-var",
+            "category": "color.action",
+            "tier": "semantic",
+            "surfaces": [
+              "shared"
+            ],
+            "modes": {
+              "dark": "oklch(0.929 0.013 255.508)"
+            },
+            "resolved": {
+              "default": "oklch(0.18 0.012 255)",
+              "dark": "oklch(0.929 0.013 255.508)"
+            }
+          }
+        }
+      },
+      "secondary": {
+        "$value": "{color.action.secondary}",
+        "$type": "color",
+        "$extensions": {
+          "design-library": {
+            "source": "--color-secondary",
+            "kind": "css-var",
+            "category": "color.action",
+            "tier": "semantic",
+            "surfaces": [
+              "shared"
+            ],
+            "resolved": {
+              "default": "oklch(0.955 0.006 250)",
+              "dark": "oklch(0.279 0.041 260.031)"
+            }
+          }
+        }
+      },
+      "secondary_": {
+        "$value": "oklch(0.955 0.006 250)",
+        "$type": "color",
+        "$extensions": {
+          "design-library": {
+            "source": "--secondary",
+            "kind": "css-var",
+            "category": "color.action",
+            "tier": "semantic",
+            "surfaces": [
+              "shared"
+            ],
+            "modes": {
+              "dark": "oklch(0.279 0.041 260.031)"
+            },
+            "resolved": {
+              "default": "oklch(0.955 0.006 250)",
+              "dark": "oklch(0.279 0.041 260.031)"
+            }
+          }
+        }
+      }
+    },
+    "background": {
+      "accent": {
+        "$value": "{color.action.accent}",
+        "$type": "color",
+        "$extensions": {
+          "design-library": {
+            "source": "--color-accent",
+            "kind": "css-var",
+            "category": "color.background",
+            "tier": "semantic",
+            "surfaces": [
+              "shared"
+            ],
+            "resolved": {
+              "default": "oklch(0.968 0.007 247.896)",
+              "dark": "oklch(0.279 0.041 260.031)"
+            }
+          }
+        }
+      },
+      "background": {
+        "$value": "{color.background.background}",
+        "$type": "color",
+        "$extensions": {
+          "design-library": {
+            "source": "--color-background",
+            "kind": "css-var",
+            "category": "color.background",
+            "tier": "semantic",
+            "surfaces": [
+              "shared"
+            ],
+            "resolved": {
+              "default": "oklch(0.995 0.002 240)",
+              "dark": "oklch(0.129 0.042 264.695)"
+            }
+          }
+        }
+      },
+      "background_": {
+        "$value": "oklch(0.995 0.002 240)",
+        "$type": "color",
+        "$extensions": {
+          "design-library": {
+            "source": "--background",
+            "kind": "css-var",
+            "category": "color.background",
+            "tier": "semantic",
+            "surfaces": [
+              "shared"
+            ],
+            "modes": {
+              "dark": "oklch(0.129 0.042 264.695)"
+            },
+            "resolved": {
+              "default": "oklch(0.995 0.002 240)",
+              "dark": "oklch(0.129 0.042 264.695)"
+            }
+          }
+        }
+      },
+      "canvas": {
+        "$value": "{color.background.canvas}",
+        "$type": "color",
+        "$extensions": {
+          "design-library": {
+            "source": "--color-canvas",
+            "kind": "css-var",
+            "category": "color.background",
+            "tier": "semantic",
+            "surfaces": [
+              "shared"
+            ],
+            "resolved": {
+              "default": "oklch(0.955 0.006 250)"
+            }
+          }
+        }
+      },
+      "canvas_": {
+        "$value": "oklch(0.955 0.006 250)",
+        "$type": "color",
+        "$extensions": {
+          "design-library": {
+            "source": "--canvas",
+            "kind": "css-var",
+            "category": "color.background",
+            "tier": "semantic",
+            "surfaces": [
+              "shared"
+            ],
+            "resolved": {
+              "default": "oklch(0.955 0.006 250)"
+            }
+          }
+        }
+      },
+      "card": {
+        "$value": "{color.background.card}",
+        "$type": "color",
+        "$extensions": {
+          "design-library": {
+            "source": "--color-card",
+            "kind": "css-var",
+            "category": "color.background",
+            "tier": "semantic",
+            "surfaces": [
+              "shared"
+            ],
+            "resolved": {
+              "default": "oklch(1 0 0)",
+              "dark": "oklch(0.208 0.042 265.755)"
+            }
+          }
+        }
+      },
+      "card_": {
+        "$value": "oklch(1 0 0)",
+        "$type": "color",
+        "$extensions": {
+          "design-library": {
+            "source": "--card",
+            "kind": "css-var",
+            "category": "color.background",
+            "tier": "semantic",
+            "surfaces": [
+              "shared"
+            ],
+            "modes": {
+              "dark": "oklch(0.208 0.042 265.755)"
+            },
+            "resolved": {
+              "default": "oklch(1 0 0)",
+              "dark": "oklch(0.208 0.042 265.755)"
+            }
+          }
+        }
+      },
+      "muted": {
+        "$value": "{color.background.muted}",
+        "$type": "color",
+        "$extensions": {
+          "design-library": {
+            "source": "--color-muted",
+            "kind": "css-var",
+            "category": "color.background",
+            "tier": "semantic",
+            "surfaces": [
+              "shared"
+            ],
+            "resolved": {
+              "default": "oklch(0.96 0.005 250)",
+              "dark": "oklch(0.279 0.041 260.031)"
+            }
+          }
+        }
+      },
+      "muted_": {
+        "$value": "oklch(0.96 0.005 250)",
+        "$type": "color",
+        "$extensions": {
+          "design-library": {
+            "source": "--muted",
+            "kind": "css-var",
+            "category": "color.background",
+            "tier": "semantic",
+            "surfaces": [
+              "shared"
+            ],
+            "modes": {
+              "dark": "oklch(0.279 0.041 260.031)"
+            },
+            "resolved": {
+              "default": "oklch(0.96 0.005 250)",
+              "dark": "oklch(0.279 0.041 260.031)"
+            }
+          }
+        }
+      },
+      "popover": {
+        "$value": "{color.background.popover}",
+        "$type": "color",
+        "$extensions": {
+          "design-library": {
+            "source": "--color-popover",
+            "kind": "css-var",
+            "category": "color.background",
+            "tier": "semantic",
+            "surfaces": [
+              "shared"
+            ],
+            "resolved": {
+              "default": "oklch(1 0 0)",
+              "dark": "oklch(0.208 0.042 265.755)"
+            }
+          }
+        }
+      },
+      "popover_": {
+        "$value": "oklch(1 0 0)",
+        "$type": "color",
+        "$extensions": {
+          "design-library": {
+            "source": "--popover",
+            "kind": "css-var",
+            "category": "color.background",
+            "tier": "semantic",
+            "surfaces": [
+              "shared"
+            ],
+            "modes": {
+              "dark": "oklch(0.208 0.042 265.755)"
+            },
+            "resolved": {
+              "default": "oklch(1 0 0)",
+              "dark": "oklch(0.208 0.042 265.755)"
+            }
+          }
+        }
+      },
+      "ring": {
+        "offset": {
+          "$value": "{color.background.background}",
+          "$type": "color",
+          "$extensions": {
+            "design-library": {
+              "source": "--color-ring-offset-background",
+              "kind": "css-var",
+              "category": "color.background",
+              "tier": "semantic",
+              "surfaces": [
+                "shared"
+              ],
+              "resolved": {
+                "default": "oklch(0.995 0.002 240)",
+                "dark": "oklch(0.129 0.042 264.695)"
+              }
+            }
+          }
+        }
+      },
+      "sidebar": {
+        "$value": "{color.background.sidebar}",
+        "$type": "color",
+        "$extensions": {
+          "design-library": {
+            "source": "--color-sidebar",
+            "kind": "css-var",
+            "category": "color.background",
+            "tier": "semantic",
+            "surfaces": [
+              "shared"
+            ],
+            "resolved": {
+              "default": "oklch(0.984 0.003 247.858)",
+              "dark": "oklch(0.208 0.042 265.755)"
+            }
+          }
+        },
+        "accent": {
+          "$value": "{color.background.sidebar.accent}",
+          "$type": "color",
+          "$extensions": {
+            "design-library": {
+              "source": "--color-sidebar-accent",
+              "kind": "css-var",
+              "category": "color.background",
+              "tier": "semantic",
+              "surfaces": [
+                "shared"
+              ],
+              "resolved": {
+                "default": "oklch(0.968 0.007 247.896)",
+                "dark": "oklch(0.279 0.041 260.031)"
+              }
+            }
+          }
+        },
+        "accent_": {
+          "$value": "oklch(0.968 0.007 247.896)",
+          "$type": "color",
+          "$extensions": {
+            "design-library": {
+              "source": "--sidebar-accent",
+              "kind": "css-var",
+              "category": "color.background",
+              "tier": "component",
+              "surfaces": [
+                "shared"
+              ],
+              "modes": {
+                "dark": "oklch(0.279 0.041 260.031)"
+              },
+              "resolved": {
+                "default": "oklch(0.968 0.007 247.896)",
+                "dark": "oklch(0.279 0.041 260.031)"
+              }
+            }
+          }
+        },
+        "primary": {
+          "$value": "{color.background.sidebar.primary}",
+          "$type": "color",
+          "$extensions": {
+            "design-library": {
+              "source": "--color-sidebar-primary",
+              "kind": "css-var",
+              "category": "color.background",
+              "tier": "semantic",
+              "surfaces": [
+                "shared"
+              ],
+              "resolved": {
+                "default": "oklch(0.208 0.042 265.755)",
+                "dark": "oklch(0.488 0.243 264.376)"
+              }
+            }
+          }
+        },
+        "primary_": {
+          "$value": "oklch(0.208 0.042 265.755)",
+          "$type": "color",
+          "$extensions": {
+            "design-library": {
+              "source": "--sidebar-primary",
+              "kind": "css-var",
+              "category": "color.background",
+              "tier": "component",
+              "surfaces": [
+                "shared"
+              ],
+              "modes": {
+                "dark": "oklch(0.488 0.243 264.376)"
+              },
+              "resolved": {
+                "default": "oklch(0.208 0.042 265.755)",
+                "dark": "oklch(0.488 0.243 264.376)"
+              }
+            }
+          }
+        }
+      },
+      "sidebar_": {
+        "$value": "oklch(0.984 0.003 247.858)",
+        "$type": "color",
+        "$extensions": {
+          "design-library": {
+            "source": "--sidebar",
+            "kind": "css-var",
+            "category": "color.background",
+            "tier": "semantic",
+            "surfaces": [
+              "shared"
+            ],
+            "modes": {
+              "dark": "oklch(0.208 0.042 265.755)"
+            },
+            "resolved": {
+              "default": "oklch(0.984 0.003 247.858)",
+              "dark": "oklch(0.208 0.042 265.755)"
+            }
+          }
+        }
+      }
+    },
+    "border": {
+      "border": {
+        "$value": "{color.border.border}",
+        "$type": "color",
+        "$extensions": {
+          "design-library": {
+            "source": "--color-border",
+            "kind": "css-var",
+            "category": "color.border",
+            "tier": "semantic",
+            "surfaces": [
+              "shared"
+            ],
+            "resolved": {
+              "default": "oklch(0.9 0.009 250)",
+              "dark": "oklch(1 0 0 / 10%)"
+            }
+          }
+        }
+      },
+      "border_": {
+        "$value": "oklch(0.9 0.009 250)",
+        "$type": "color",
+        "$extensions": {
+          "design-library": {
+            "source": "--border",
+            "kind": "css-var",
+            "category": "color.border",
+            "tier": "semantic",
+            "surfaces": [
+              "shared"
+            ],
+            "modes": {
+              "dark": "oklch(1 0 0 / 10%)"
+            },
+            "resolved": {
+              "default": "oklch(0.9 0.009 250)",
+              "dark": "oklch(1 0 0 / 10%)"
+            }
+          }
+        }
+      },
+      "input": {
+        "$value": "{color.border.input}",
+        "$type": "color",
+        "$extensions": {
+          "design-library": {
+            "source": "--color-input",
+            "kind": "css-var",
+            "category": "color.border",
+            "tier": "semantic",
+            "surfaces": [
+              "shared"
+            ],
+            "resolved": {
+              "default": "oklch(0.9 0.009 250)",
+              "dark": "oklch(1 0 0 / 15%)"
+            }
+          }
+        }
+      },
+      "input_": {
+        "$value": "oklch(0.9 0.009 250)",
+        "$type": "color",
+        "$extensions": {
+          "design-library": {
+            "source": "--input",
+            "kind": "css-var",
+            "category": "color.border",
+            "tier": "semantic",
+            "surfaces": [
+              "shared"
+            ],
+            "modes": {
+              "dark": "oklch(1 0 0 / 15%)"
+            },
+            "resolved": {
+              "default": "oklch(0.9 0.009 250)",
+              "dark": "oklch(1 0 0 / 15%)"
+            }
+          }
+        }
+      },
+      "sidebar": {
+        "$value": "{color.border.sidebar}",
+        "$type": "color",
+        "$extensions": {
+          "design-library": {
+            "source": "--color-sidebar-border",
+            "kind": "css-var",
+            "category": "color.border",
+            "tier": "semantic",
+            "surfaces": [
+              "shared"
+            ],
+            "resolved": {
+              "default": "oklch(0.929 0.013 255.508)",
+              "dark": "oklch(1 0 0 / 10%)"
+            }
+          }
+        }
+      },
+      "sidebar_": {
+        "$value": "oklch(0.929 0.013 255.508)",
+        "$type": "color",
+        "$extensions": {
+          "design-library": {
+            "source": "--sidebar-border",
+            "kind": "css-var",
+            "category": "color.border",
+            "tier": "component",
+            "surfaces": [
+              "shared"
+            ],
+            "modes": {
+              "dark": "oklch(1 0 0 / 10%)"
+            },
+            "resolved": {
+              "default": "oklch(0.929 0.013 255.508)",
+              "dark": "oklch(1 0 0 / 10%)"
+            }
+          }
+        }
+      }
+    },
+    "chart": {
+      "1": {
+        "$value": "{color.chart.1}",
+        "$type": "color",
+        "$extensions": {
+          "design-library": {
+            "source": "--color-chart-1",
+            "kind": "css-var",
+            "category": "color.chart",
+            "tier": "semantic",
+            "surfaces": [
+              "shared"
+            ],
+            "resolved": {
+              "default": "oklch(0.646 0.222 41.116)",
+              "dark": "oklch(0.488 0.243 264.376)"
+            }
+          }
+        }
+      },
+      "2": {
+        "$value": "{color.chart.2}",
+        "$type": "color",
+        "$extensions": {
+          "design-library": {
+            "source": "--color-chart-2",
+            "kind": "css-var",
+            "category": "color.chart",
+            "tier": "semantic",
+            "surfaces": [
+              "shared"
+            ],
+            "resolved": {
+              "default": "oklch(0.6 0.118 184.704)",
+              "dark": "oklch(0.696 0.17 162.48)"
+            }
+          }
+        }
+      },
+      "3": {
+        "$value": "{color.chart.3}",
+        "$type": "color",
+        "$extensions": {
+          "design-library": {
+            "source": "--color-chart-3",
+            "kind": "css-var",
+            "category": "color.chart",
+            "tier": "semantic",
+            "surfaces": [
+              "shared"
+            ],
+            "resolved": {
+              "default": "oklch(0.398 0.07 227.392)",
+              "dark": "oklch(0.769 0.188 70.08)"
+            }
+          }
+        }
+      },
+      "4": {
+        "$value": "{color.chart.4}",
+        "$type": "color",
+        "$extensions": {
+          "design-library": {
+            "source": "--color-chart-4",
+            "kind": "css-var",
+            "category": "color.chart",
+            "tier": "semantic",
+            "surfaces": [
+              "shared"
+            ],
+            "resolved": {
+              "default": "oklch(0.828 0.189 84.429)",
+              "dark": "oklch(0.627 0.265 303.9)"
+            }
+          }
+        }
+      },
+      "5": {
+        "$value": "{color.chart.5}",
+        "$type": "color",
+        "$extensions": {
+          "design-library": {
+            "source": "--color-chart-5",
+            "kind": "css-var",
+            "category": "color.chart",
+            "tier": "semantic",
+            "surfaces": [
+              "shared"
+            ],
+            "resolved": {
+              "default": "oklch(0.769 0.188 70.08)",
+              "dark": "oklch(0.645 0.246 16.439)"
+            }
+          }
+        }
+      },
+      "1_": {
+        "$value": "oklch(0.646 0.222 41.116)",
+        "$type": "color",
+        "$extensions": {
+          "design-library": {
+            "source": "--chart-1",
+            "kind": "css-var",
+            "category": "color.chart",
+            "tier": "semantic",
+            "surfaces": [
+              "shared"
+            ],
+            "modes": {
+              "dark": "oklch(0.488 0.243 264.376)"
+            },
+            "resolved": {
+              "default": "oklch(0.646 0.222 41.116)",
+              "dark": "oklch(0.488 0.243 264.376)"
+            }
+          }
+        }
+      },
+      "2_": {
+        "$value": "oklch(0.6 0.118 184.704)",
+        "$type": "color",
+        "$extensions": {
+          "design-library": {
+            "source": "--chart-2",
+            "kind": "css-var",
+            "category": "color.chart",
+            "tier": "semantic",
+            "surfaces": [
+              "shared"
+            ],
+            "modes": {
+              "dark": "oklch(0.696 0.17 162.48)"
+            },
+            "resolved": {
+              "default": "oklch(0.6 0.118 184.704)",
+              "dark": "oklch(0.696 0.17 162.48)"
+            }
+          }
+        }
+      },
+      "3_": {
+        "$value": "oklch(0.398 0.07 227.392)",
+        "$type": "color",
+        "$extensions": {
+          "design-library": {
+            "source": "--chart-3",
+            "kind": "css-var",
+            "category": "color.chart",
+            "tier": "semantic",
+            "surfaces": [
+              "shared"
+            ],
+            "modes": {
+              "dark": "oklch(0.769 0.188 70.08)"
+            },
+            "resolved": {
+              "default": "oklch(0.398 0.07 227.392)",
+              "dark": "oklch(0.769 0.188 70.08)"
+            }
+          }
+        }
+      },
+      "4_": {
+        "$value": "oklch(0.828 0.189 84.429)",
+        "$type": "color",
+        "$extensions": {
+          "design-library": {
+            "source": "--chart-4",
+            "kind": "css-var",
+            "category": "color.chart",
+            "tier": "semantic",
+            "surfaces": [
+              "shared"
+            ],
+            "modes": {
+              "dark": "oklch(0.627 0.265 303.9)"
+            },
+            "resolved": {
+              "default": "oklch(0.828 0.189 84.429)",
+              "dark": "oklch(0.627 0.265 303.9)"
+            }
+          }
+        }
+      },
+      "5_": {
+        "$value": "oklch(0.769 0.188 70.08)",
+        "$type": "color",
+        "$extensions": {
+          "design-library": {
+            "source": "--chart-5",
+            "kind": "css-var",
+            "category": "color.chart",
+            "tier": "semantic",
+            "surfaces": [
+              "shared"
+            ],
+            "modes": {
+              "dark": "oklch(0.645 0.246 16.439)"
+            },
+            "resolved": {
+              "default": "oklch(0.769 0.188 70.08)",
+              "dark": "oklch(0.645 0.246 16.439)"
+            }
+          }
+        }
+      }
+    },
+    "focus": {
+      "ring": {
+        "$value": "{color.focus.ring}",
+        "$type": "color",
+        "$extensions": {
+          "design-library": {
+            "source": "--color-ring",
+            "kind": "css-var",
+            "category": "color.focus",
+            "tier": "semantic",
+            "surfaces": [
+              "shared"
+            ],
+            "resolved": {
+              "default": "oklch(0.704 0.04 256.788)",
+              "dark": "oklch(0.551 0.027 264.364)"
+            }
+          }
+        }
+      },
+      "ring_": {
+        "$value": "oklch(0.704 0.04 256.788)",
+        "$type": "color",
+        "$extensions": {
+          "design-library": {
+            "source": "--ring",
+            "kind": "css-var",
+            "category": "color.focus",
+            "tier": "semantic",
+            "surfaces": [
+              "shared"
+            ],
+            "modes": {
+              "dark": "oklch(0.551 0.027 264.364)"
+            },
+            "resolved": {
+              "default": "oklch(0.704 0.04 256.788)",
+              "dark": "oklch(0.551 0.027 264.364)"
+            }
+          }
+        }
+      },
+      "sidebar": {
+        "$value": "{color.focus.sidebar}",
+        "$type": "color",
+        "$extensions": {
+          "design-library": {
+            "source": "--color-sidebar-ring",
+            "kind": "css-var",
+            "category": "color.focus",
+            "tier": "semantic",
+            "surfaces": [
+              "shared"
+            ],
+            "resolved": {
+              "default": "oklch(0.704 0.04 256.788)",
+              "dark": "oklch(0.551 0.027 264.364)"
+            }
+          }
+        }
+      },
+      "sidebar_": {
+        "$value": "oklch(0.704 0.04 256.788)",
+        "$type": "color",
+        "$extensions": {
+          "design-library": {
+            "source": "--sidebar-ring",
+            "kind": "css-var",
+            "category": "color.focus",
+            "tier": "component",
+            "surfaces": [
+              "shared"
+            ],
+            "modes": {
+              "dark": "oklch(0.551 0.027 264.364)"
+            },
+            "resolved": {
+              "default": "oklch(0.704 0.04 256.788)",
+              "dark": "oklch(0.551 0.027 264.364)"
+            }
+          }
+        }
+      }
+    },
+    "palette": {
+      "alert": {
+        "$value": "{color.palette.alert}",
+        "$type": "color",
+        "$extensions": {
+          "design-library": {
+            "source": "--color-alert",
+            "kind": "css-var",
+            "category": "color.palette",
+            "tier": "semantic",
+            "surfaces": [
+              "shared"
+            ],
+            "resolved": {
+              "default": "oklch(0.7 0.15 25)"
+            }
+          }
+        },
+        "soft": {
+          "$value": "{color.palette.alert.soft}",
+          "$type": "color",
+          "$extensions": {
+            "design-library": {
+              "source": "--color-alert-soft",
+              "kind": "css-var",
+              "category": "color.palette",
+              "tier": "semantic",
+              "surfaces": [
+                "shared"
+              ],
+              "resolved": {
+                "default": "oklch(0.96 0.035 25)"
+              }
+            }
+          }
+        },
+        "soft_": {
+          "$value": "oklch(0.96 0.035 25)",
+          "$type": "color",
+          "$extensions": {
+            "design-library": {
+              "source": "--alert-soft",
+              "kind": "css-var",
+              "category": "color.palette",
+              "tier": "component",
+              "surfaces": [
+                "shared"
+              ],
+              "resolved": {
+                "default": "oklch(0.96 0.035 25)"
+              }
+            }
+          }
+        },
+        "strong": {
+          "$value": "{color.palette.alert.strong}",
+          "$type": "color",
+          "$extensions": {
+            "design-library": {
+              "source": "--color-alert-strong",
+              "kind": "css-var",
+              "category": "color.palette",
+              "tier": "semantic",
+              "surfaces": [
+                "shared"
+              ],
+              "resolved": {
+                "default": "oklch(0.52 0.17 25)"
+              }
+            }
+          }
+        },
+        "strong_": {
+          "$value": "oklch(0.52 0.17 25)",
+          "$type": "color",
+          "$extensions": {
+            "design-library": {
+              "source": "--alert-strong",
+              "kind": "css-var",
+              "category": "color.palette",
+              "tier": "component",
+              "surfaces": [
+                "shared"
+              ],
+              "resolved": {
+                "default": "oklch(0.52 0.17 25)"
+              }
+            }
+          }
+        }
+      },
+      "alert_": {
+        "$value": "oklch(0.7 0.15 25)",
+        "$type": "color",
+        "$extensions": {
+          "design-library": {
+            "source": "--alert",
+            "kind": "css-var",
+            "category": "color.palette",
+            "tier": "primitive",
+            "surfaces": [
+              "shared"
+            ],
+            "resolved": {
+              "default": "oklch(0.7 0.15 25)"
+            }
+          }
+        }
+      },
+      "calm": {
+        "$value": "{color.palette.calm}",
+        "$type": "color",
+        "$extensions": {
+          "design-library": {
+            "source": "--color-calm",
+            "kind": "css-var",
+            "category": "color.palette",
+            "tier": "semantic",
+            "surfaces": [
+              "shared"
+            ],
+            "resolved": {
+              "default": "oklch(0.76 0.095 165)"
+            }
+          }
+        },
+        "soft": {
+          "$value": "{color.palette.calm.soft}",
+          "$type": "color",
+          "$extensions": {
+            "design-library": {
+              "source": "--color-calm-soft",
+              "kind": "css-var",
+              "category": "color.palette",
+              "tier": "semantic",
+              "surfaces": [
+                "shared"
+              ],
+              "resolved": {
+                "default": "oklch(0.95 0.035 165)"
+              }
+            }
+          }
+        },
+        "soft_": {
+          "$value": "oklch(0.95 0.035 165)",
+          "$type": "color",
+          "$extensions": {
+            "design-library": {
+              "source": "--calm-soft",
+              "kind": "css-var",
+              "category": "color.palette",
+              "tier": "primitive",
+              "surfaces": [
+                "shared"
+              ],
+              "resolved": {
+                "default": "oklch(0.95 0.035 165)"
+              }
+            }
+          }
+        },
+        "strong": {
+          "$value": "{color.palette.calm.strong}",
+          "$type": "color",
+          "$extensions": {
+            "design-library": {
+              "source": "--color-calm-strong",
+              "kind": "css-var",
+              "category": "color.palette",
+              "tier": "semantic",
+              "surfaces": [
+                "shared"
+              ],
+              "resolved": {
+                "default": "oklch(0.47 0.095 165)"
+              }
+            }
+          }
+        },
+        "strong_": {
+          "$value": "oklch(0.47 0.095 165)",
+          "$type": "color",
+          "$extensions": {
+            "design-library": {
+              "source": "--calm-strong",
+              "kind": "css-var",
+              "category": "color.palette",
+              "tier": "primitive",
+              "surfaces": [
+                "shared"
+              ],
+              "resolved": {
+                "default": "oklch(0.47 0.095 165)"
+              }
+            }
+          }
+        }
+      },
+      "calm_": {
+        "$value": "oklch(0.76 0.095 165)",
+        "$type": "color",
+        "$extensions": {
+          "design-library": {
+            "source": "--calm",
+            "kind": "css-var",
+            "category": "color.palette",
+            "tier": "primitive",
+            "surfaces": [
+              "shared"
+            ],
+            "resolved": {
+              "default": "oklch(0.76 0.095 165)"
+            }
+          }
+        }
+      },
+      "mind": {
+        "$value": "{color.palette.mind}",
+        "$type": "color",
+        "$extensions": {
+          "design-library": {
+            "source": "--color-mind",
+            "kind": "css-var",
+            "category": "color.palette",
+            "tier": "semantic",
+            "surfaces": [
+              "shared"
+            ],
+            "resolved": {
+              "default": "oklch(0.78 0.08 245)"
+            }
+          }
+        },
+        "soft": {
+          "$value": "{color.palette.mind.soft}",
+          "$type": "color",
+          "$extensions": {
+            "design-library": {
+              "source": "--color-mind-soft",
+              "kind": "css-var",
+              "category": "color.palette",
+              "tier": "semantic",
+              "surfaces": [
+                "shared"
+              ],
+              "resolved": {
+                "default": "oklch(0.95 0.03 245)"
+              }
+            }
+          }
+        },
+        "soft_": {
+          "$value": "oklch(0.95 0.03 245)",
+          "$type": "color",
+          "$extensions": {
+            "design-library": {
+              "source": "--mind-soft",
+              "kind": "css-var",
+              "category": "color.palette",
+              "tier": "primitive",
+              "surfaces": [
+                "shared"
+              ],
+              "resolved": {
+                "default": "oklch(0.95 0.03 245)"
+              }
+            }
+          }
+        },
+        "strong": {
+          "$value": "{color.palette.mind.strong}",
+          "$type": "color",
+          "$extensions": {
+            "design-library": {
+              "source": "--color-mind-strong",
+              "kind": "css-var",
+              "category": "color.palette",
+              "tier": "semantic",
+              "surfaces": [
+                "shared"
+              ],
+              "resolved": {
+                "default": "oklch(0.48 0.1 245)"
+              }
+            }
+          }
+        },
+        "strong_": {
+          "$value": "oklch(0.48 0.1 245)",
+          "$type": "color",
+          "$extensions": {
+            "design-library": {
+              "source": "--mind-strong",
+              "kind": "css-var",
+              "category": "color.palette",
+              "tier": "primitive",
+              "surfaces": [
+                "shared"
+              ],
+              "resolved": {
+                "default": "oklch(0.48 0.1 245)"
+              }
+            }
+          }
+        }
+      },
+      "mind_": {
+        "$value": "oklch(0.78 0.08 245)",
+        "$type": "color",
+        "$extensions": {
+          "design-library": {
+            "source": "--mind",
+            "kind": "css-var",
+            "category": "color.palette",
+            "tier": "primitive",
+            "surfaces": [
+              "shared"
+            ],
+            "resolved": {
+              "default": "oklch(0.78 0.08 245)"
+            }
+          }
+        }
+      },
+      "rest": {
+        "$value": "{color.palette.rest}",
+        "$type": "color",
+        "$extensions": {
+          "design-library": {
+            "source": "--color-rest",
+            "kind": "css-var",
+            "category": "color.palette",
+            "tier": "semantic",
+            "surfaces": [
+              "shared"
+            ],
+            "resolved": {
+              "default": "oklch(0.82 0.12 83)"
+            }
+          }
+        },
+        "soft": {
+          "$value": "{color.palette.rest.soft}",
+          "$type": "color",
+          "$extensions": {
+            "design-library": {
+              "source": "--color-rest-soft",
+              "kind": "css-var",
+              "category": "color.palette",
+              "tier": "semantic",
+              "surfaces": [
+                "shared"
+              ],
+              "resolved": {
+                "default": "oklch(0.96 0.045 83)"
+              }
+            }
+          }
+        },
+        "soft_": {
+          "$value": "oklch(0.96 0.045 83)",
+          "$type": "color",
+          "$extensions": {
+            "design-library": {
+              "source": "--rest-soft",
+              "kind": "css-var",
+              "category": "color.palette",
+              "tier": "primitive",
+              "surfaces": [
+                "shared"
+              ],
+              "resolved": {
+                "default": "oklch(0.96 0.045 83)"
+              }
+            }
+          }
+        },
+        "strong": {
+          "$value": "{color.palette.rest.strong}",
+          "$type": "color",
+          "$extensions": {
+            "design-library": {
+              "source": "--color-rest-strong",
+              "kind": "css-var",
+              "category": "color.palette",
+              "tier": "semantic",
+              "surfaces": [
+                "shared"
+              ],
+              "resolved": {
+                "default": "oklch(0.52 0.11 75)"
+              }
+            }
+          }
+        },
+        "strong_": {
+          "$value": "oklch(0.52 0.11 75)",
+          "$type": "color",
+          "$extensions": {
+            "design-library": {
+              "source": "--rest-strong",
+              "kind": "css-var",
+              "category": "color.palette",
+              "tier": "primitive",
+              "surfaces": [
+                "shared"
+              ],
+              "resolved": {
+                "default": "oklch(0.52 0.11 75)"
+              }
+            }
+          }
+        }
+      },
+      "rest_": {
+        "$value": "oklch(0.82 0.12 83)",
+        "$type": "color",
+        "$extensions": {
+          "design-library": {
+            "source": "--rest",
+            "kind": "css-var",
+            "category": "color.palette",
+            "tier": "primitive",
+            "surfaces": [
+              "shared"
+            ],
+            "resolved": {
+              "default": "oklch(0.82 0.12 83)"
+            }
+          }
+        }
+      }
+    },
+    "status": {
+      "destructive": {
+        "$value": "{color.status.destructive}",
+        "$type": "color",
+        "$extensions": {
+          "design-library": {
+            "source": "--color-destructive",
+            "kind": "css-var",
+            "category": "color.status",
+            "tier": "semantic",
+            "surfaces": [
+              "shared"
+            ],
+            "resolved": {
+              "default": "oklch(0.577 0.245 27.325)",
+              "dark": "oklch(0.704 0.191 22.216)"
+            }
+          }
+        }
+      },
+      "destructive_": {
+        "$value": "oklch(0.577 0.245 27.325)",
+        "$type": "color",
+        "$extensions": {
+          "design-library": {
+            "source": "--destructive",
+            "kind": "css-var",
+            "category": "color.status",
+            "tier": "semantic",
+            "surfaces": [
+              "shared"
+            ],
+            "modes": {
+              "dark": "oklch(0.704 0.191 22.216)"
+            },
+            "resolved": {
+              "default": "oklch(0.577 0.245 27.325)",
+              "dark": "oklch(0.704 0.191 22.216)"
+            }
+          }
+        }
+      },
+      "error": {
+        "$value": "{color.status.error}",
+        "$type": "color",
+        "$extensions": {
+          "design-library": {
+            "source": "--color-error",
+            "kind": "css-var",
+            "category": "color.status",
+            "tier": "semantic",
+            "surfaces": [
+              "shared"
+            ],
+            "resolved": {
+              "default": "oklch(0.501 0.178 28.7)",
+              "dark": "oklch(0.63 0.2 27)"
+            }
+          }
+        },
+        "container": {
+          "$value": "{color.status.error.container}",
+          "$type": "color",
+          "$extensions": {
+            "design-library": {
+              "source": "--color-error-container",
+              "kind": "css-var",
+              "category": "color.status",
+              "tier": "semantic",
+              "surfaces": [
+                "shared"
+              ],
+              "resolved": {
+                "default": "oklch(0.922 0.03 22.8)",
+                "dark": "oklch(0.29 0.08 27)"
+              }
+            }
+          }
+        },
+        "container_": {
+          "$value": "oklch(0.922 0.03 22.8)",
+          "$type": "color",
+          "$extensions": {
+            "design-library": {
+              "source": "--error-container",
+              "kind": "css-var",
+              "category": "color.status",
+              "tier": "semantic",
+              "surfaces": [
+                "shared"
+              ],
+              "modes": {
+                "dark": "oklch(0.29 0.08 27)"
+              },
+              "resolved": {
+                "default": "oklch(0.922 0.03 22.8)",
+                "dark": "oklch(0.29 0.08 27)"
+              }
+            }
+          }
+        }
+      },
+      "error_": {
+        "$value": "oklch(0.501 0.178 28.7)",
+        "$type": "color",
+        "$description": "M3 error, used by notification badges and destructive rows",
+        "$extensions": {
+          "design-library": {
+            "source": "--error",
+            "kind": "css-var",
+            "category": "color.status",
+            "tier": "semantic",
+            "surfaces": [
+              "shared"
+            ],
+            "modes": {
+              "dark": "oklch(0.63 0.2 27)"
+            },
+            "resolved": {
+              "default": "oklch(0.501 0.178 28.7)",
+              "dark": "oklch(0.63 0.2 27)"
+            }
+          }
+        }
+      }
+    },
+    "text": {
+      "accent": {
+        "$value": "{color.text.accent}",
+        "$type": "color",
+        "$extensions": {
+          "design-library": {
+            "source": "--color-accent-foreground",
+            "kind": "css-var",
+            "category": "color.text",
+            "tier": "semantic",
+            "surfaces": [
+              "shared"
+            ],
+            "resolved": {
+              "default": "oklch(0.208 0.042 265.755)",
+              "dark": "oklch(0.984 0.003 247.858)"
+            }
+          }
+        }
+      },
+      "accent_": {
+        "$value": "oklch(0.208 0.042 265.755)",
+        "$type": "color",
+        "$extensions": {
+          "design-library": {
+            "source": "--accent-foreground",
+            "kind": "css-var",
+            "category": "color.text",
+            "tier": "semantic",
+            "surfaces": [
+              "shared"
+            ],
+            "modes": {
+              "dark": "oklch(0.984 0.003 247.858)"
+            },
+            "resolved": {
+              "default": "oklch(0.208 0.042 265.755)",
+              "dark": "oklch(0.984 0.003 247.858)"
+            }
+          }
+        }
+      },
+      "alert": {
+        "$value": "{color.text.alert}",
+        "$type": "color",
+        "$extensions": {
+          "design-library": {
+            "source": "--color-alert-foreground",
+            "kind": "css-var",
+            "category": "color.text",
+            "tier": "semantic",
+            "surfaces": [
+              "shared"
+            ],
+            "resolved": {
+              "default": "oklch(0.99 0 0)"
+            }
+          }
+        }
+      },
+      "alert_": {
+        "$value": "oklch(0.99 0 0)",
+        "$type": "color",
+        "$extensions": {
+          "design-library": {
+            "source": "--alert-foreground",
+            "kind": "css-var",
+            "category": "color.text",
+            "tier": "component",
+            "surfaces": [
+              "shared"
+            ],
+            "resolved": {
+              "default": "oklch(0.99 0 0)"
+            }
+          }
+        }
+      },
+      "brand": {
+        "amber": {
+          "ink": {
+            "$value": "{color.text.brand.amber.ink}",
+            "$type": "color",
+            "$extensions": {
+              "design-library": {
+                "source": "--color-brand-amber-ink",
+                "kind": "css-var",
+                "category": "color.text",
+                "tier": "semantic",
+                "surfaces": [
+                  "shared"
+                ],
+                "resolved": {
+                  "default": "oklch(0.508 0.108 73.3)",
+                  "dark": "oklch(0.84 0.13 77)"
+                }
+              }
+            }
+          },
+          "ink_": {
+            "$value": "oklch(0.508 0.108 73.3)",
+            "$type": "color",
+            "$extensions": {
+              "design-library": {
+                "source": "--brand-amber-ink",
+                "kind": "css-var",
+                "category": "color.text",
+                "tier": "semantic",
+                "surfaces": [
+                  "shared"
+                ],
+                "modes": {
+                  "dark": "oklch(0.84 0.13 77)"
+                },
+                "resolved": {
+                  "default": "oklch(0.508 0.108 73.3)",
+                  "dark": "oklch(0.84 0.13 77)"
+                }
+              }
+            }
+          }
+        },
+        "coral": {
+          "ink": {
+            "$value": "{color.text.brand.coral.ink}",
+            "$type": "color",
+            "$extensions": {
+              "design-library": {
+                "source": "--color-brand-coral-ink",
+                "kind": "css-var",
+                "category": "color.text",
+                "tier": "semantic",
+                "surfaces": [
+                  "shared"
+                ],
+                "resolved": {
+                  "default": "oklch(0.511 0.141 26.5)",
+                  "dark": "oklch(0.78 0.12 22)"
+                }
+              }
+            }
+          },
+          "ink_": {
+            "$value": "oklch(0.511 0.141 26.5)",
+            "$type": "color",
+            "$extensions": {
+              "design-library": {
+                "source": "--brand-coral-ink",
+                "kind": "css-var",
+                "category": "color.text",
+                "tier": "semantic",
+                "surfaces": [
+                  "shared"
+                ],
+                "modes": {
+                  "dark": "oklch(0.78 0.12 22)"
+                },
+                "resolved": {
+                  "default": "oklch(0.511 0.141 26.5)",
+                  "dark": "oklch(0.78 0.12 22)"
+                }
+              }
+            }
+          }
+        },
+        "slate": {
+          "ink": {
+            "$value": "{color.text.brand.slate.ink}",
+            "$type": "color",
+            "$extensions": {
+              "design-library": {
+                "source": "--color-brand-slate-ink",
+                "kind": "css-var",
+                "category": "color.text",
+                "tier": "semantic",
+                "surfaces": [
+                  "shared"
+                ],
+                "resolved": {
+                  "default": "oklch(0.487 0.111 268.4)",
+                  "dark": "oklch(0.78 0.09 269)"
+                }
+              }
+            }
+          },
+          "ink_": {
+            "$value": "oklch(0.487 0.111 268.4)",
+            "$type": "color",
+            "$extensions": {
+              "design-library": {
+                "source": "--brand-slate-ink",
+                "kind": "css-var",
+                "category": "color.text",
+                "tier": "semantic",
+                "surfaces": [
+                  "shared"
+                ],
+                "modes": {
+                  "dark": "oklch(0.78 0.09 269)"
+                },
+                "resolved": {
+                  "default": "oklch(0.487 0.111 268.4)",
+                  "dark": "oklch(0.78 0.09 269)"
+                }
+              }
+            }
+          }
+        },
+        "teal": {
+          "ink": {
+            "$value": "{color.text.brand.teal.ink}",
+            "$type": "color",
+            "$extensions": {
+              "design-library": {
+                "source": "--color-brand-teal-ink",
+                "kind": "css-var",
+                "category": "color.text",
+                "tier": "semantic",
+                "surfaces": [
+                  "shared"
+                ],
+                "resolved": {
+                  "default": "oklch(0.485 0.064 170.8)",
+                  "dark": "oklch(0.8 0.09 178)"
+                }
+              }
+            }
+          },
+          "ink_": {
+            "$value": "oklch(0.485 0.064 170.8)",
+            "$type": "color",
+            "$description": "On a dark ground the roles swap: the hue itself is now the readable one and\nthe -ink shade is too dark, so -ink lightens to sit above the surface.",
+            "$extensions": {
+              "design-library": {
+                "source": "--brand-teal-ink",
+                "kind": "css-var",
+                "category": "color.text",
+                "tier": "semantic",
+                "surfaces": [
+                  "shared"
+                ],
+                "modes": {
+                  "dark": "oklch(0.8 0.09 178)"
+                },
+                "resolved": {
+                  "default": "oklch(0.485 0.064 170.8)",
+                  "dark": "oklch(0.8 0.09 178)"
+                }
+              }
+            }
+          }
+        }
+      },
+      "card": {
+        "$value": "{color.text.card}",
+        "$type": "color",
+        "$extensions": {
+          "design-library": {
+            "source": "--color-card-foreground",
+            "kind": "css-var",
+            "category": "color.text",
+            "tier": "semantic",
+            "surfaces": [
+              "shared"
+            ],
+            "resolved": {
+              "default": "oklch(0.129 0.042 264.695)",
+              "dark": "oklch(0.984 0.003 247.858)"
+            }
+          }
+        }
+      },
+      "card_": {
+        "$value": "oklch(0.129 0.042 264.695)",
+        "$type": "color",
+        "$extensions": {
+          "design-library": {
+            "source": "--card-foreground",
+            "kind": "css-var",
+            "category": "color.text",
+            "tier": "component",
+            "surfaces": [
+              "shared"
+            ],
+            "modes": {
+              "dark": "oklch(0.984 0.003 247.858)"
+            },
+            "resolved": {
+              "default": "oklch(0.129 0.042 264.695)",
+              "dark": "oklch(0.984 0.003 247.858)"
+            }
+          }
+        }
+      },
+      "destructive": {
+        "$value": "{color.text.destructive}",
+        "$type": "color",
+        "$extensions": {
+          "design-library": {
+            "source": "--color-destructive-foreground",
+            "kind": "css-var",
+            "category": "color.text",
+            "tier": "semantic",
+            "surfaces": [
+              "shared"
+            ],
+            "resolved": {
+              "default": "oklch(0.984 0.003 247.858)",
+              "dark": "oklch(0.984 0.003 247.858)"
+            }
+          }
+        }
+      },
+      "destructive_": {
+        "$value": "oklch(0.984 0.003 247.858)",
+        "$type": "color",
+        "$extensions": {
+          "design-library": {
+            "source": "--destructive-foreground",
+            "kind": "css-var",
+            "category": "color.text",
+            "tier": "semantic",
+            "surfaces": [
+              "shared"
+            ],
+            "modes": {
+              "dark": "oklch(0.984 0.003 247.858)"
+            },
+            "resolved": {
+              "default": "oklch(0.984 0.003 247.858)",
+              "dark": "oklch(0.984 0.003 247.858)"
+            }
+          }
+        }
+      },
+      "foreground": {
+        "$value": "{color.text.foreground}",
+        "$type": "color",
+        "$extensions": {
+          "design-library": {
+            "source": "--color-foreground",
+            "kind": "css-var",
+            "category": "color.text",
+            "tier": "semantic",
+            "surfaces": [
+              "shared"
+            ],
+            "resolved": {
+              "default": "oklch(0.16 0.012 255)",
+              "dark": "oklch(0.984 0.003 247.858)"
+            }
+          }
+        }
+      },
+      "foreground_": {
+        "$value": "oklch(0.16 0.012 255)",
+        "$type": "color",
+        "$extensions": {
+          "design-library": {
+            "source": "--foreground",
+            "kind": "css-var",
+            "category": "color.text",
+            "tier": "semantic",
+            "surfaces": [
+              "shared"
+            ],
+            "modes": {
+              "dark": "oklch(0.984 0.003 247.858)"
+            },
+            "resolved": {
+              "default": "oklch(0.16 0.012 255)",
+              "dark": "oklch(0.984 0.003 247.858)"
+            }
+          }
+        }
+      },
+      "muted": {
+        "$value": "{color.text.muted}",
+        "$type": "color",
+        "$extensions": {
+          "design-library": {
+            "source": "--color-muted-foreground",
+            "kind": "css-var",
+            "category": "color.text",
+            "tier": "semantic",
+            "surfaces": [
+              "shared"
+            ],
+            "resolved": {
+              "default": "oklch(0.5 0.018 255)",
+              "dark": "oklch(0.704 0.04 256.788)"
+            }
+          }
+        }
+      },
+      "muted_": {
+        "$value": "oklch(0.5 0.018 255)",
+        "$type": "color",
+        "$extensions": {
+          "design-library": {
+            "source": "--muted-foreground",
+            "kind": "css-var",
+            "category": "color.text",
+            "tier": "semantic",
+            "surfaces": [
+              "shared"
+            ],
+            "modes": {
+              "dark": "oklch(0.704 0.04 256.788)"
+            },
+            "resolved": {
+              "default": "oklch(0.5 0.018 255)",
+              "dark": "oklch(0.704 0.04 256.788)"
+            }
+          }
+        }
+      },
+      "on": {
+        "error": {
+          "$value": "{color.text.on.error}",
+          "$type": "color",
+          "$extensions": {
+            "design-library": {
+              "source": "--color-on-error",
+              "kind": "css-var",
+              "category": "color.text",
+              "tier": "semantic",
+              "surfaces": [
+                "shared"
+              ],
+              "resolved": {
+                "default": "oklch(1 0 0)",
+                "dark": "oklch(0.145 0.02 27)"
+              }
+            }
+          },
+          "container": {
+            "$value": "{color.text.on.error.container}",
+            "$type": "color",
+            "$extensions": {
+              "design-library": {
+                "source": "--color-on-error-container",
+                "kind": "css-var",
+                "category": "color.text",
+                "tier": "semantic",
+                "surfaces": [
+                  "shared"
+                ],
+                "resolved": {
+                  "default": "oklch(0.42 0.147 28.1)",
+                  "dark": "oklch(0.92 0.04 24)"
+                }
+              }
+            }
+          },
+          "container_": {
+            "$value": "oklch(0.42 0.147 28.1)",
+            "$type": "color",
+            "$extensions": {
+              "design-library": {
+                "source": "--on-error-container",
+                "kind": "css-var",
+                "category": "color.text",
+                "tier": "semantic",
+                "surfaces": [
+                  "shared"
+                ],
+                "modes": {
+                  "dark": "oklch(0.92 0.04 24)"
+                },
+                "resolved": {
+                  "default": "oklch(0.42 0.147 28.1)",
+                  "dark": "oklch(0.92 0.04 24)"
+                }
+              }
+            }
+          }
+        },
+        "error_": {
+          "$value": "oklch(1 0 0)",
+          "$type": "color",
+          "$extensions": {
+            "design-library": {
+              "source": "--on-error",
+              "kind": "css-var",
+              "category": "color.text",
+              "tier": "semantic",
+              "surfaces": [
+                "shared"
+              ],
+              "modes": {
+                "dark": "oklch(0.145 0.02 27)"
+              },
+              "resolved": {
+                "default": "oklch(1 0 0)",
+                "dark": "oklch(0.145 0.02 27)"
+              }
+            }
+          }
+        }
+      },
+      "popover": {
+        "$value": "{color.text.popover}",
+        "$type": "color",
+        "$extensions": {
+          "design-library": {
+            "source": "--color-popover-foreground",
+            "kind": "css-var",
+            "category": "color.text",
+            "tier": "semantic",
+            "surfaces": [
+              "shared"
+            ],
+            "resolved": {
+              "default": "oklch(0.129 0.042 264.695)",
+              "dark": "oklch(0.984 0.003 247.858)"
+            }
+          }
+        }
+      },
+      "popover_": {
+        "$value": "oklch(0.129 0.042 264.695)",
+        "$type": "color",
+        "$extensions": {
+          "design-library": {
+            "source": "--popover-foreground",
+            "kind": "css-var",
+            "category": "color.text",
+            "tier": "component",
+            "surfaces": [
+              "shared"
+            ],
+            "modes": {
+              "dark": "oklch(0.984 0.003 247.858)"
+            },
+            "resolved": {
+              "default": "oklch(0.129 0.042 264.695)",
+              "dark": "oklch(0.984 0.003 247.858)"
+            }
+          }
+        }
+      },
+      "primary": {
+        "$value": "{color.text.primary}",
+        "$type": "color",
+        "$extensions": {
+          "design-library": {
+            "source": "--color-primary-foreground",
+            "kind": "css-var",
+            "category": "color.text",
+            "tier": "semantic",
+            "surfaces": [
+              "shared"
+            ],
+            "resolved": {
+              "default": "oklch(0.984 0.003 247.858)",
+              "dark": "oklch(0.208 0.042 265.755)"
+            }
+          }
+        }
+      },
+      "primary_": {
+        "$value": "oklch(0.984 0.003 247.858)",
+        "$type": "color",
+        "$extensions": {
+          "design-library": {
+            "source": "--primary-foreground",
+            "kind": "css-var",
+            "category": "color.text",
+            "tier": "semantic",
+            "surfaces": [
+              "shared"
+            ],
+            "modes": {
+              "dark": "oklch(0.208 0.042 265.755)"
+            },
+            "resolved": {
+              "default": "oklch(0.984 0.003 247.858)",
+              "dark": "oklch(0.208 0.042 265.755)"
+            }
+          }
+        }
+      },
+      "secondary": {
+        "$value": "{color.text.secondary}",
+        "$type": "color",
+        "$extensions": {
+          "design-library": {
+            "source": "--color-secondary-foreground",
+            "kind": "css-var",
+            "category": "color.text",
+            "tier": "semantic",
+            "surfaces": [
+              "shared"
+            ],
+            "resolved": {
+              "default": "oklch(0.208 0.042 265.755)",
+              "dark": "oklch(0.984 0.003 247.858)"
+            }
+          }
+        }
+      },
+      "secondary_": {
+        "$value": "oklch(0.208 0.042 265.755)",
+        "$type": "color",
+        "$extensions": {
+          "design-library": {
+            "source": "--secondary-foreground",
+            "kind": "css-var",
+            "category": "color.text",
+            "tier": "semantic",
+            "surfaces": [
+              "shared"
+            ],
+            "modes": {
+              "dark": "oklch(0.984 0.003 247.858)"
+            },
+            "resolved": {
+              "default": "oklch(0.208 0.042 265.755)",
+              "dark": "oklch(0.984 0.003 247.858)"
+            }
+          }
+        }
+      },
+      "sidebar": {
+        "$value": "{color.text.sidebar}",
+        "$type": "color",
+        "$extensions": {
+          "design-library": {
+            "source": "--color-sidebar-foreground",
+            "kind": "css-var",
+            "category": "color.text",
+            "tier": "semantic",
+            "surfaces": [
+              "shared"
+            ],
+            "resolved": {
+              "default": "oklch(0.129 0.042 264.695)",
+              "dark": "oklch(0.984 0.003 247.858)"
+            }
+          }
+        },
+        "accent": {
+          "$value": "{color.text.sidebar.accent}",
+          "$type": "color",
+          "$extensions": {
+            "design-library": {
+              "source": "--color-sidebar-accent-foreground",
+              "kind": "css-var",
+              "category": "color.text",
+              "tier": "semantic",
+              "surfaces": [
+                "shared"
+              ],
+              "resolved": {
+                "default": "oklch(0.208 0.042 265.755)",
+                "dark": "oklch(0.984 0.003 247.858)"
+              }
+            }
+          }
+        },
+        "accent_": {
+          "$value": "oklch(0.208 0.042 265.755)",
+          "$type": "color",
+          "$extensions": {
+            "design-library": {
+              "source": "--sidebar-accent-foreground",
+              "kind": "css-var",
+              "category": "color.text",
+              "tier": "component",
+              "surfaces": [
+                "shared"
+              ],
+              "modes": {
+                "dark": "oklch(0.984 0.003 247.858)"
+              },
+              "resolved": {
+                "default": "oklch(0.208 0.042 265.755)",
+                "dark": "oklch(0.984 0.003 247.858)"
+              }
+            }
+          }
+        },
+        "primary": {
+          "$value": "{color.text.sidebar.primary}",
+          "$type": "color",
+          "$extensions": {
+            "design-library": {
+              "source": "--color-sidebar-primary-foreground",
+              "kind": "css-var",
+              "category": "color.text",
+              "tier": "semantic",
+              "surfaces": [
+                "shared"
+              ],
+              "resolved": {
+                "default": "oklch(0.984 0.003 247.858)",
+                "dark": "oklch(0.984 0.003 247.858)"
+              }
+            }
+          }
+        },
+        "primary_": {
+          "$value": "oklch(0.984 0.003 247.858)",
+          "$type": "color",
+          "$extensions": {
+            "design-library": {
+              "source": "--sidebar-primary-foreground",
+              "kind": "css-var",
+              "category": "color.text",
+              "tier": "component",
+              "surfaces": [
+                "shared"
+              ],
+              "modes": {
+                "dark": "oklch(0.984 0.003 247.858)"
+              },
+              "resolved": {
+                "default": "oklch(0.984 0.003 247.858)",
+                "dark": "oklch(0.984 0.003 247.858)"
+              }
+            }
+          }
+        }
+      },
+      "sidebar_": {
+        "$value": "oklch(0.129 0.042 264.695)",
+        "$type": "color",
+        "$extensions": {
+          "design-library": {
+            "source": "--sidebar-foreground",
+            "kind": "css-var",
+            "category": "color.text",
+            "tier": "component",
+            "surfaces": [
+              "shared"
+            ],
+            "modes": {
+              "dark": "oklch(0.984 0.003 247.858)"
+            },
+            "resolved": {
+              "default": "oklch(0.129 0.042 264.695)",
+              "dark": "oklch(0.984 0.003 247.858)"
+            }
+          }
+        }
+      }
+    }
+  },
+  "elevation": {
+    "shadow": {
+      "app": {
+        "$value": "0 0 45px oklch(0.2 0.01 255 / 0.08)",
+        "$type": "shadow",
+        "$extensions": {
+          "design-library": {
+            "source": "--shadow-app",
+            "kind": "css-var",
+            "category": "elevation.shadow",
+            "tier": "primitive",
+            "surfaces": [
+              "shared"
+            ],
+            "resolved": {
+              "default": "0 0 45px oklch(0.2 0.01 255 / 0.08)"
+            }
+          }
+        }
+      },
+      "card": {
+        "$value": "0 10px 30px oklch(0.2 0.01 255 / 0.06)",
+        "$type": "shadow",
+        "$extensions": {
+          "design-library": {
+            "source": "--shadow-card",
+            "kind": "css-var",
+            "category": "elevation.shadow",
+            "tier": "primitive",
+            "surfaces": [
+              "shared"
+            ],
+            "resolved": {
+              "default": "0 10px 30px oklch(0.2 0.01 255 / 0.06)"
+            }
+          }
+        }
+      },
+      "dock": {
+        "$value": "0 12px 35px oklch(0.18 0.01 255 / 0.14)",
+        "$type": "shadow",
+        "$extensions": {
+          "design-library": {
+            "source": "--shadow-dock",
+            "kind": "css-var",
+            "category": "elevation.shadow",
+            "tier": "primitive",
+            "surfaces": [
+              "shared"
+            ],
+            "resolved": {
+              "default": "0 12px 35px oklch(0.18 0.01 255 / 0.14)"
+            }
+          }
+        }
+      }
+    }
+  },
+  "motion": {
+    "duration": {
+      "dur": {
+        "base": {
+          "$value": "200ms",
+          "$type": "duration",
+          "$extensions": {
+            "design-library": {
+              "source": "--dur-base",
+              "kind": "css-var",
+              "category": "motion.duration",
+              "tier": "primitive",
+              "surfaces": [
+                "shared"
+              ],
+              "resolved": {
+                "default": "200ms"
+              }
+            }
+          }
+        },
+        "fast": {
+          "$value": "120ms",
+          "$type": "duration",
+          "$description": "Motion. Three durations and two easings cover every state change in the app.\n`--ease-out` is the standard decelerate curve: fast to start, settling at the end, which\nis what a thing arriving should do. `--ease-spring` overshoots very slightly and is for\na press releasing.",
+          "$extensions": {
+            "design-library": {
+              "source": "--dur-fast",
+              "kind": "css-var",
+              "category": "motion.duration",
+              "tier": "primitive",
+              "surfaces": [
+                "shared"
+              ],
+              "resolved": {
+                "default": "120ms"
+              }
+            }
+          }
+        },
+        "slow": {
+          "$value": "320ms",
+          "$type": "duration",
+          "$extensions": {
+            "design-library": {
+              "source": "--dur-slow",
+              "kind": "css-var",
+              "category": "motion.duration",
+              "tier": "primitive",
+              "surfaces": [
+                "shared"
+              ],
+              "resolved": {
+                "default": "320ms"
+              }
+            }
+          }
+        }
+      }
+    },
+    "easing": {
+      "out": {
+        "$value": "cubic-bezier(0.32, 0.72, 0, 1)",
+        "$type": "cubicBezier",
+        "$extensions": {
+          "design-library": {
+            "source": "--ease-out",
+            "kind": "css-var",
+            "category": "motion.easing",
+            "tier": "primitive",
+            "surfaces": [
+              "shared"
+            ],
+            "resolved": {
+              "default": "cubic-bezier(0.32, 0.72, 0, 1)"
+            }
+          }
+        }
+      },
+      "spring": {
+        "$value": "cubic-bezier(0.34, 1.26, 0.64, 1)",
+        "$type": "cubicBezier",
+        "$extensions": {
+          "design-library": {
+            "source": "--ease-spring",
+            "kind": "css-var",
+            "category": "motion.easing",
+            "tier": "primitive",
+            "surfaces": [
+              "shared"
+            ],
+            "resolved": {
+              "default": "cubic-bezier(0.34, 1.26, 0.64, 1)"
+            }
+          }
+        }
+      }
+    }
+  },
+  "radius": {
+    "scale": {
+      "2xl": {
+        "$value": "calc({radius.scale.radius} + 8px)",
+        "$type": "dimension",
+        "$extensions": {
+          "design-library": {
+            "source": "--radius-2xl",
+            "kind": "css-var",
+            "category": "radius.scale",
+            "tier": "semantic",
+            "surfaces": [
+              "shared"
+            ],
+            "resolved": {
+              "default": "calc(0.75rem + 8px)"
+            }
+          }
+        }
+      },
+      "3xl": {
+        "$value": "calc({radius.scale.radius} + 12px)",
+        "$type": "dimension",
+        "$extensions": {
+          "design-library": {
+            "source": "--radius-3xl",
+            "kind": "css-var",
+            "category": "radius.scale",
+            "tier": "semantic",
+            "surfaces": [
+              "shared"
+            ],
+            "resolved": {
+              "default": "calc(0.75rem + 12px)"
+            }
+          }
+        }
+      },
+      "4xl": {
+        "$value": "calc({radius.scale.radius} + 16px)",
+        "$type": "dimension",
+        "$extensions": {
+          "design-library": {
+            "source": "--radius-4xl",
+            "kind": "css-var",
+            "category": "radius.scale",
+            "tier": "semantic",
+            "surfaces": [
+              "shared"
+            ],
+            "resolved": {
+              "default": "calc(0.75rem + 16px)"
+            }
+          }
+        }
+      },
+      "lg": {
+        "$value": "{radius.scale.radius}",
+        "$type": "dimension",
+        "$extensions": {
+          "design-library": {
+            "source": "--radius-lg",
+            "kind": "css-var",
+            "category": "radius.scale",
+            "tier": "semantic",
+            "surfaces": [
+              "shared"
+            ],
+            "resolved": {
+              "default": "0.75rem"
+            }
+          }
+        }
+      },
+      "md": {
+        "$value": "calc({radius.scale.radius} - 2px)",
+        "$type": "dimension",
+        "$extensions": {
+          "design-library": {
+            "source": "--radius-md",
+            "kind": "css-var",
+            "category": "radius.scale",
+            "tier": "semantic",
+            "surfaces": [
+              "shared"
+            ],
+            "resolved": {
+              "default": "calc(0.75rem - 2px)"
+            }
+          }
+        }
+      },
+      "radius": {
+        "$value": "0.75rem",
+        "$type": "dimension",
+        "$extensions": {
+          "design-library": {
+            "source": "--radius",
+            "kind": "css-var",
+            "category": "radius.scale",
+            "tier": "primitive",
+            "surfaces": [
+              "shared"
+            ],
+            "resolved": {
+              "default": "0.75rem"
+            }
+          }
+        }
+      },
+      "sm": {
+        "$value": "calc({radius.scale.radius} - 4px)",
+        "$type": "dimension",
+        "$extensions": {
+          "design-library": {
+            "source": "--radius-sm",
+            "kind": "css-var",
+            "category": "radius.scale",
+            "tier": "semantic",
+            "surfaces": [
+              "shared"
+            ],
+            "resolved": {
+              "default": "calc(0.75rem - 4px)"
+            }
+          }
+        }
+      },
+      "xl": {
+        "$value": "calc({radius.scale.radius} + 4px)",
+        "$type": "dimension",
+        "$extensions": {
+          "design-library": {
+            "source": "--radius-xl",
+            "kind": "css-var",
+            "category": "radius.scale",
+            "tier": "semantic",
+            "surfaces": [
+              "shared"
+            ],
+            "resolved": {
+              "default": "calc(0.75rem + 4px)"
+            }
+          }
+        }
+      }
+    }
+  },
+  "typography": {
+    "fontFamily": {
+      "display": {
+        "$value": "\"Sora\", ui-sans-serif, system-ui, sans-serif",
+        "$type": "fontFamily",
+        "$extensions": {
+          "design-library": {
+            "source": "--font-display",
+            "kind": "css-var",
+            "category": "typography.fontFamily",
+            "tier": "primitive",
+            "surfaces": [
+              "shared"
+            ],
+            "resolved": {
+              "default": "\"Sora\", ui-sans-serif, system-ui, sans-serif"
+            }
+          }
+        }
+      },
+      "sans": {
+        "$value": "\"Manrope\", ui-sans-serif, system-ui, sans-serif",
+        "$type": "fontFamily",
+        "$extensions": {
+          "design-library": {
+            "source": "--font-sans",
+            "kind": "css-var",
+            "category": "typography.fontFamily",
+            "tier": "primitive",
+            "surfaces": [
+              "shared"
+            ],
+            "resolved": {
+              "default": "\"Manrope\", ui-sans-serif, system-ui, sans-serif"
+            }
+          }
+        }
+      }
+    }
+  }
+}
