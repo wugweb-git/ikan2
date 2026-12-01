@@ -97,16 +97,16 @@ jobs:
     steps:
       # 1. Sync: full checkout (history too, for git metadata). Committed outputs from the last good
       #    run come with it, so the save policy can keep them if this run finds structural errors.
-      - uses: actions/checkout@v4.2.2
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 0
 
-      - uses: actions/setup-node@v4.4.0
+      - uses: actions/setup-node@v7.1.0
         with:
           node-version: 22.18.0 # pinned; 22.18+ can also import tailwind.config.ts. Bump deliberately.
 
       # Incremental scans: parsed files are cached by content hash; the key changes when the scanner changes.
-      - uses: actions/cache@v4.2.3
+      - uses: actions/cache@v6.1.0
         with:
           path: design-library/.cache
           key: design-library-${{ runner.os }}-${{ hashFiles('scripts/design-library/*.mjs') }}-${{ github.sha }}
@@ -142,7 +142,7 @@ jobs:
           echo "Design library run status: **$s**" >> "$GITHUB_STEP_SUMMARY"
 
       # Always upload, even when the build step failed, so the diagnostics and partial result can be read.
-      - uses: actions/upload-artifact@v4.6.2
+      - uses: actions/upload-artifact@v7
         if: always()
         with:
           name: design-library
@@ -155,7 +155,7 @@ jobs:
 
       - name: Comment on PR
         if: always() && github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository
-        uses: actions/github-script@v7.0.1
+        uses: actions/github-script@v9.0.0
         with:
           script: |
             const fs = require('fs');
@@ -196,7 +196,7 @@ jobs:
           cp -r index.html *.json *.md exports ../_site/ 2>/dev/null || true
           rm -f ../_site/status.json.tmp
           test -s ../_site/index.html
-      - uses: actions/upload-pages-artifact@v3.0.1
+      - uses: actions/upload-pages-artifact@v5.0.0
         if: vars.DESIGN_LIBRARY_PAGES == 'true' && github.event_name != 'pull_request' && github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
         with:
           path: _site
@@ -213,4 +213,4 @@ jobs:
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - id: deploy
-        uses: actions/deploy-pages@v4.0.5
+        uses: actions/deploy-pages@v5.0.1
