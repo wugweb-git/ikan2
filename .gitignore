@@ -57,3 +57,11 @@ dump.sql
 .env
 .env.*
 !.env.example
+
+# design-library (generated)
+design-library/index.html
+design-library/partial/
+design-library/.staging/
+design-library/.last-good/
+design-library/.cache/
+design-library/status.json

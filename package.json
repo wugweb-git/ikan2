@@ -14,7 +14,12 @@
     "storybook": "storybook dev -p 6006",
     "build:storybook": "storybook build",
     "sitemap": "bun run scripts/gen-sitemap.ts",
-    "check:safelist": "node scripts/check-safelist.mjs"
+    "check:safelist": "node scripts/check-safelist.mjs",
+    "design-library": "node scripts/design-library/build-model.mjs",
+    "design-library:strict": "node scripts/design-library/build-model.mjs --strict",
+    "design-library:test": "node scripts/design-library/test.mjs",
+    "design-library:baseline": "node scripts/design-library/build-model.mjs --update-baseline",
+    "design-library:restore": "node scripts/design-library/build-model.mjs --restore"
   },
   "overrides": {
     "rolldown": "1.2.1"
