@@ -36,7 +36,8 @@
   "overrides": {
     "category": {
       "--muted": "color.background",
-      "--color-muted": "color.background"
+      "--color-muted": "color.background",
+      "--color-accent": "color.background"
     },
     "tier": {}
   },
