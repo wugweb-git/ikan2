@@ -2,9 +2,14 @@
   "outDir": "design-library",
   "ignoreDirs": [
     "__snapshots__",
-    "legacy"
+    "legacy",
+    ".design-sync",
+    ".ds-sync",
+    "android"
   ],
-  "ignorePaths": [],
+  "ignorePaths": [
+    "src/lib/auth.tsx"
+  ],
   "breakpoints": {
     "tablet": 768,
     "desktop": 1024
@@ -17,37 +22,19 @@
     "2xl": 1536
   },
   "layers": {
-    "primitives": [
-      "foundation",
-      "base"
-    ],
-    "blocks": [
-      "sections"
-    ],
     "patterns": [
-      "features"
+      "equip",
+      "journal",
+      "assessment"
     ]
   },
-  "surfaces": {
-    "admin": [
-      "admin",
-      "dashboard",
-      "backoffice"
-    ],
-    "user": [
-      "storefront",
-      "customer",
-      "account"
-    ]
-  },
+  "surfaces": {},
   "overrides": {
     "category": {
-      "--brand-*": "color",
-      "--elevation-*": "shadow"
+      "--muted": "color.background",
+      "--color-muted": "color.background"
     },
-    "tier": {
-      "--legacy-*": "primitive"
-    }
+    "tier": {}
   },
   "tokenModules": [],
   "maxHardcoded": 400,
