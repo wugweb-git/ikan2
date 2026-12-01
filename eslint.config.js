@@ -8,6 +8,9 @@ import tseslint from "typescript-eslint";
 export default tseslint.config(
   {
     ignores: [
+      // design-library kit: its own code and generated output.
+      "scripts/design-library/",
+      "design-library/",
       "dist",
       ".output",
       ".vinxi",

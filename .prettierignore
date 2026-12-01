@@ -6,3 +6,7 @@ pnpm-lock.yaml
 package-lock.json
 bun.lock
 routeTree.gen.ts
+
+# design-library kit (its own code and generated output)
+scripts/design-library/
+design-library/
