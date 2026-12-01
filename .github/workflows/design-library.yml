@@ -5,7 +5,7 @@ name: Design library
 # either keep the check optional, or remove the `paths:` blocks.
 on:
   push:
-    branches: [main, dev]       # main is the default branch (outputs are committed there); dev for the dev line
+    branches: [main, dev]
     paths:
       - '**/*.css'
       - '**/*.scss'

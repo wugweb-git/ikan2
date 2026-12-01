@@ -15,7 +15,9 @@ node scripts/design-library/build-model.mjs             # scan; add --strict to 
 node scripts/design-library/build-model.mjs --impact --color-primary   # what moves if a token changes
 node scripts/design-library/build-model.mjs --restore   # put back the last clean output
 node scripts/design-library/build-model.mjs --update-baseline   # accept current problems (only when the user asks)
-node scripts/design-library/install.mjs --dry-run       # first-time setup: npm scripts, .gitignore, optional --hook
+npx github:wugweb-git/tokenweb#design-library-kit . --update   # upgrade the kit, keeping config, docs and baseline
+node scripts/design-library/tune.mjs --dry-run                  # setup hints: which are safe, which need the user's decision
+node scripts/design-library/doctor.mjs                          # health check with a fix for each problem
 ```
 
 Exit codes: 0 ok · 1 new errors with `--strict` (compared with `design-library.baseline.json`), coverage below `minCoverage`, or `onError: fail` · 2 crash.

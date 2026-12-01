@@ -19,7 +19,9 @@
     "design-library:strict": "node scripts/design-library/build-model.mjs --strict",
     "design-library:test": "node scripts/design-library/test.mjs",
     "design-library:baseline": "node scripts/design-library/build-model.mjs --update-baseline",
-    "design-library:restore": "node scripts/design-library/build-model.mjs --restore"
+    "design-library:restore": "node scripts/design-library/build-model.mjs --restore",
+    "design-library:tune": "node scripts/design-library/tune.mjs",
+    "design-library:doctor": "node scripts/design-library/doctor.mjs"
   },
   "overrides": {
     "rolldown": "1.2.1"

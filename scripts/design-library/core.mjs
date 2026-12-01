@@ -48,13 +48,14 @@ const BP = cfg.breakpoints;
 /* ---- surfaces (UI kits such as admin / user) and brands ---- */
 const COLOR_MODES = new Set(['default', 'light', 'dark', 'high-contrast', 'dim', 'contrast']);
 const ADMIN_WORDS = /^(admin|dashboard|backoffice|back-office|cms|console|internal|staff|ops|manage|management)$/i;
-const USER_WORDS = /^(user|users|customer|customers|client|storefront|shop|store|portal|consumer|account|member|members|public)$/i;
+const USER_WORDS = /^(user|users|customer|customers|client|storefront|shop|store|portal|consumer|account|member|members)$/i;
+let WORD_KITS = null; // set after the file list is known: admin/user kits only when both kinds of folder exist
 function surfaceOf(rp) {
   const segs = rp.split('/');
   for (const [name, dirs] of Object.entries(cfg.surfaces || {})) if (segs.some((s) => dirs.includes(s)) || dirs.some((d) => d.includes('/') && rp.startsWith(d))) return name;
   const ai = segs.findIndex((s) => s === 'apps' || s === 'sites' || s === 'packages');
   if (ai >= 0 && segs[ai + 1] && ai + 1 < segs.length - 1 && !/^(ui|design-system|ds|tokens|theme|config|core|shared|common|utils|lib|components)$/i.test(segs[ai + 1])) return segs[ai + 1];
-  for (const s of segs.slice(0, -1)) { if (ADMIN_WORDS.test(s)) return 'admin'; if (USER_WORDS.test(s)) return 'user'; }
+  if (WORD_KITS !== false) for (const s of segs.slice(0, -1)) { if (ADMIN_WORDS.test(s)) return 'admin'; if (USER_WORDS.test(s)) return 'user'; }
   return 'shared';
 }
 function surfaceOfSelector(sel) {
@@ -73,19 +74,41 @@ const warn = (m, code = 'scan-warning', extra = {}) => { warnings.push(m); repor
 /* ====================================================================== 1. SYNC / WALK */
 const IGNORE = new Set(['node_modules', '.git', 'dist', 'build', '.next', '.nuxt', '.svelte-kit', 'out', 'coverage', '.turbo', '.cache', 'vendor', 'storybook-static', '.output', '.vercel', '.parcel-cache', '.angular']);
 const files = [];
-(function walk(dir) {
-  let ents; try { ents = fs.readdirSync(dir, { withFileTypes: true }); } catch { return; }
-  for (const e of ents) {
-    const abs = path.join(dir, e.name);
-    if (e.isSymbolicLink()) continue;
-    if (e.isDirectory()) { if (IGNORE.has(e.name) || cfg.ignoreDirs.includes(e.name) || abs === OUT || EXCLUDE.some((x) => abs === x || abs.startsWith(x + path.sep)) || ((fs.existsSync(path.join(abs, 'status.json')) || fs.existsSync(path.join(abs, 'diagnostics.json'))) && fs.existsSync(path.join(abs, 'design-library.json')))) continue; walk(abs); continue; }
-    const r = rel(abs);
-    if (cfg.ignorePaths.some((p) => r.includes(p)) || /\.min\.|\.map$/.test(e.name)) continue;
-    let st; try { st = fs.statSync(abs); } catch { continue; }
-    if (st.size > 1_500_000) continue;
-    files.push({ abs, rel: r, ext: path.extname(e.name).toLowerCase(), base: e.name });
+const skipDir = (abs, name) => IGNORE.has(name) || cfg.ignoreDirs.includes(name) || abs === OUT || EXCLUDE.some((x) => abs === x || abs.startsWith(x + path.sep));
+const addFile = (abs) => {
+  const r = rel(abs); const base = path.basename(abs);
+  if (cfg.ignorePaths.some((p) => r.includes(p)) || /\.min\.|\.map$/.test(base)) return;
+  let st; try { st = fs.statSync(abs); } catch { return; }
+  if (!st.isFile() || st.size > 1_500_000) return;
+  files.push({ abs, rel: r, ext: path.extname(base).toLowerCase(), base });
+};
+// Inside a git repo, read only the files git knows about (tracked, plus new files that are not ignored),
+// so build output and anything in .gitignore is skipped without listing it in ignoreDirs.
+let gitListed = null;
+if (cfg.useGit !== false && !argv.includes('--no-git')) {
+  try { gitListed = execSync('git ls-files -z --cached --others --exclude-standard', { cwd: ROOT, stdio: ['ignore', 'pipe', 'ignore'], maxBuffer: 256 * 1024 * 1024 }).toString().split('\0').filter(Boolean); } catch { gitListed = null; }
+}
+if (gitListed) {
+  const outDirs = new Set();
+  for (const r of gitListed) {
+    const abs = path.join(ROOT, r); const segs = r.split('/');
+    let skip = false; let cur = ROOT;
+    for (const s of segs.slice(0, -1)) { cur = path.join(cur, s); if (skipDir(cur, s) || outDirs.has(cur)) { skip = true; break; } }
+    if (!skip) addFile(abs);
   }
-})(ROOT);
+} else {
+  (function walk(dir) {
+    let ents; try { ents = fs.readdirSync(dir, { withFileTypes: true }); } catch { return; }
+    for (const e of ents) {
+      const abs = path.join(dir, e.name);
+      if (e.isSymbolicLink()) continue;
+      if (e.isDirectory()) { if (skipDir(abs, e.name) || ((fs.existsSync(path.join(abs, 'status.json')) || fs.existsSync(path.join(abs, 'diagnostics.json'))) && fs.existsSync(path.join(abs, 'design-library.json')))) continue; walk(abs); continue; }
+      addFile(abs);
+    }
+  })(ROOT);
+}
+const fileSource = gitListed ? 'git' : 'folder walk';
+{ const dirs = new Set(files.flatMap((f) => f.rel.split('/').slice(0, -1))); WORD_KITS = [...dirs].some((d) => ADMIN_WORDS.test(d)) && [...dirs].some((d) => USER_WORDS.test(d)) ? null : false; }
 const txt = (f) => (f._t ??= fs.readFileSync(f.abs, 'utf8'));
 const byRel = new Map(files.map((f) => [f.rel, f]));
 
@@ -310,6 +333,12 @@ for (const f of files.filter((x) => ['.tsx', '.jsx', '.vue', '.svelte', '.astro'
   const ex = exportsOf(t);
   const isJsx = f.ext === '.tsx' || f.ext === '.jsx';
   if (isJsx && !(ex.length && /<[A-Za-z][\w.]*[\s>/]/.test(t))) continue;
+  { // a file that only wraps children in providers renders no UI of its own: not a component
+    const intrinsic = /<(?!\/)(?:[a-z][a-z0-9]*(?:-[a-z0-9]+)*)[\s>/]/.test(t.replace(/<(script|style)[\s\S]*?<\/\1>/g, ''));
+    const onlyProviders = [...t.matchAll(/<([A-Z][\w.]*)/g)].every((m) => /Provider$|\.Provider$|Context|Fragment|Suspense|ErrorBoundary|Router|Outlet|Slot$/.test(m[1]));
+    const nonUiDir = /(^|\/)(lib|libs|utils|util|hooks|providers|context|contexts|services|api|server|store|stores|state|helpers)\//.test(f.rel);
+    if (isJsx && !intrinsic && (onlyProviders || nonUiDir)) { report('info', 'skipped-non-ui', `${f.rel} renders no UI of its own (providers or logic only), so it is not listed as a component.`, { file: f.rel }); continue; }
+  }
   let base = f.base.replace(/\.[^.]+$/, '');
   const dir = path.basename(path.dirname(f.rel));
   let name;
@@ -989,6 +1018,45 @@ safe('token validation', () => {
     if (t.fallbacks.length) report('info', 'uses-fallback', `${t.name} has a fallback: ${t.fallbacks.join('; ')}`, { token: t.name, file: t.values[0].file, line: t.values[0].line });
   }
   guardrailResult = checkGuardrails([...tokens.values()], guardrailsFrom(cfg.guardrails, 'design-library.config.json'));
+  /* ---- setup hints: things a person decides once per repo; each carries the config to paste ---- */
+  const hint = (code, message, config) => report('info', code, message, { hint: true, config });
+  const mirrored = new Set();
+  { // #13a a top-level folder that mirrors the rest of the repo (.design-sync/src/... next to src/...)
+    const paths = comps.map((c) => c.file);
+    const tops = [...new Set(paths.map((f) => f.split('/')[0]).filter((t, _, a) => paths.some((f) => f.startsWith(t + '/'))))];
+    for (const top of tops) {
+      const inside = paths.filter((f) => f.startsWith(top + '/')).map((f) => f.slice(top.length + 1));
+      const outside = new Set(paths.filter((f) => !f.startsWith(top + '/')));
+      const both = inside.filter((f) => outside.has(f)).length;
+      if (inside.length >= 3 && both / inside.length >= 0.6) { mirrored.add(top); hint('hint-duplicate-folder', `${top}/ repeats ${both} of ${inside.length} component files found elsewhere in the repo, at the same paths. If it is a copy, exclude it so nothing is counted twice.`, { ignoreDirs: [top] }); }
+    }
+  }
+  { // #13b folders that repeat another folder's components (sync copies, previews)
+    const byDir = new Map(); for (const c of comps) { const d = path.posix.dirname(c.file); if (!byDir.has(d)) byDir.set(d, new Set()); byDir.get(d).add(c.name.split('~')[0]); }
+    const dirs = [...byDir].filter(([, s]) => s.size >= 3); const done = new Set();
+    for (const [a, sa] of dirs) for (const [b2, sb] of dirs) {
+      if (a >= b2 || done.has(a + b2)) continue; done.add(a + b2);
+      const both = [...sa].filter((x) => sb.has(x)).length; if (both / Math.min(sa.size, sb.size) < 0.6) continue;
+      const copy = /sync|preview|copy|backup|dist|build|storybook|\.\w/.test(b2) ? b2 : /sync|preview|copy|backup|dist|build|storybook|\.\w/.test(a) ? a : (sa.size >= sb.size ? b2 : a);
+      const top = copy.split('/')[0]; if (mirrored.has(top)) continue;
+      hint('hint-duplicate-folder', `${copy} repeats ${both} of the components in ${copy === a ? b2 : a}. If it is a copy, exclude it so nothing is counted twice.`, { ignoreDirs: [top] });
+    }
+  }
+  { // #14 native shells that hold only platform defaults
+    for (const [prefix, dir] of [['android.', 'android'], ['ios.', 'ios']]) { const l = [...tokens.values()].filter((t) => t.name.startsWith(prefix)); if (l.length && l.length <= 5 && files.some((f) => f.rel.startsWith(dir + '/'))) hint('hint-native-shell', `${dir}/ has only ${l.length} token${l.length > 1 ? 's' : ''} (${l.map((t) => t.name).join(', ')}). If it is a native shell with default values, exclude it.`, { ignoreDirs: [dir] }); }
+  }
+  { // #18 folders whose components got no layer from their folder name
+    const by = new Map(); for (const c of comps.filter((x) => x.layerSource !== 'path')) { const d = path.posix.basename(path.posix.dirname(c.file)); if (!by.has(d)) by.set(d, []); by.get(d).push(c); }
+    for (const [d, l] of by) if (l.length >= 2 && d !== '.' && !/^(src|app)$/.test(d)) { const guess = l.filter((c) => c.layer === 'blocks').length > l.length / 2 ? 'patterns' : 'components'; hint('hint-unplaced-folder', `${l.length} components in "${d}/" got their layer from what they contain (${[...new Set(l.map((c) => c.layer))].join(', ')}), not from the folder name. Decide which layer "${d}" is.`, { layers: { [guess]: [d] } }); }
+  }
+  { // #19 colours filed as actions or brand but used only as backgrounds
+    const BG = /^(background|background-color|bg)$/;
+    for (const t of tokens.values()) {
+      if (t.category !== 'color.action') continue;
+      const props = [...(usage.get(t.name) || []).map((u) => u.prop), ...comps.flatMap((c) => (c.tokenUse[t.name] || []).map((u) => u.prop)), ...(textUse.get(t.name) || []).map((u) => u.prop)];
+      if (props.length >= 2 && props.every((p) => BG.test(p))) hint('hint-role-by-usage', `${t.name} is filed as an action colour, but all ${props.length} uses are backgrounds. If it is a surface colour, file it under background.`, { overrides: { category: { [t.name]: 'color.background' } } });
+    }
+  }
   if ((keyframes.length || transitions.length) && !reducedMotion.length) report('warning', 'a11y-reduced-motion', `${keyframes.length} keyframes and ${transitions.length} transitions, no prefers-reduced-motion override.`);
 });
 /* ---- icons ---- */
@@ -1209,6 +1277,7 @@ if (prev?.tokens?.list) safe('change diff', () => {
   sect('Components added', cAdded); sect('Components removed', cRemoved);
 });
 writeAtomic(path.join(OUT, 'CHANGES.md'), (changes.length ? changes.join('\n') : '# Design library changes\n\nFirst run: no previous design-library.json to compare with.\n') + '\n');
+model.meta.fileSource = fileSource;
 model.meta.git = git; model.meta.generated = new Date().toISOString();
 cache.save(); model.meta.cache = cache.stats;
 // diagnostics last, so the report and JSON include problems found while writing
@@ -1234,6 +1303,7 @@ const lines = [
   `| ${S.tokens} | ${S.byTier.primitive} | ${S.byTier.semantic} | ${S.byTier.component} | ${S.components} | ${S.textStyles} | ${S.keyframes} | ${S.coverage}% |`, '',
   `Validation: ${S.diagnostics.error} errors (${S.diagnostics.structural} structural) · ${S.diagnostics.warning} warnings · new since baseline: ${S.diagnostics.new?.error ?? 0} errors, ${S.diagnostics.new?.warning ?? 0} warnings · fixed: ${S.diagnostics.fixed ?? 0}`, '',
   `Issues: ${S.issues.hardcoded} hardcoded values · ${S.issues.hardcodedInComponents} in component source · ${S.issues.unused} unused tokens · ${S.issues.undefinedRefs} undefined var() refs · ${S.issues.layerSkips} layer skips · ${S.issues.duplicates} duplicate-value groups`, '',
+  ...(diagnostics.some((d) => d.hint) ? ['', `Setup hints (${diagnostics.filter((d) => d.hint).length}), each with config to paste into design-library.config.json:`, ...diagnostics.filter((d) => d.hint).slice(0, 12).map((d) => `- ${d.message}\n  ${JSON.stringify(d.config)}`)] : []),
   ...(changes.length ? ['<details><summary>Changes since last run</summary>', '', ...changes.slice(2), '</details>'] : []),
 ];
 if (!argv.includes('--quiet')) console.log(lines.join('\n'));

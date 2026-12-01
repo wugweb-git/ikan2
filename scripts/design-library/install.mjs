@@ -6,12 +6,13 @@
  *   node scripts/design-library/install.mjs --hook     also add a pre-commit hook
  *   node scripts/design-library/install.mjs --dry-run  show what would change
  *
- * npm scripts:  design-library · design-library:strict · design-library:test · design-library:baseline · design-library:restore
+ * npm scripts:  design-library · design-library:strict · design-library:test · design-library:baseline · design-library:restore · design-library:tune · design-library:doctor
  * Hook: when scanner files are staged, runs the self-test; when design files are staged, runs a quick strict scan
  *       (new errors only). Uses Husky if .husky/ exists, otherwise .git/hooks/pre-commit. Skip once with --no-verify.
  */
 import fs from 'node:fs';
 import path from 'node:path';
+import { execSync } from 'node:child_process';
 
 const argv = process.argv.slice(2);
 const dry = argv.includes('--dry-run');
@@ -28,6 +29,8 @@ const SCRIPTS = {
   'design-library:test': `node ${S}/test.mjs`,
   'design-library:baseline': `node ${S}/build-model.mjs --update-baseline`,
   'design-library:restore': `node ${S}/build-model.mjs --restore`,
+  'design-library:tune': `node ${S}/tune.mjs`,
+  'design-library:doctor': `node ${S}/doctor.mjs`,
 };
 if (fs.existsSync(pkgFile)) {
   const raw = fs.readFileSync(pkgFile, 'utf8'); let pkg;
@@ -55,9 +58,11 @@ if echo "$files" | grep -Eq '\\.(css|scss|less|pcss)$|tokens?.*\\.(json|ya?ml)$|
 fi
 `;
   const husky = path.join(root, '.husky');
-  const gitDir = path.join(root, '.git');
-  const target = fs.existsSync(husky) ? path.join(husky, 'pre-commit') : fs.existsSync(gitDir) && fs.statSync(gitDir).isDirectory() ? path.join(gitDir, 'hooks', 'pre-commit') : null;
-  if (!target) skipped.push('no .husky/ or .git/ folder found, so no hook was added');
+  // Ask git where hooks live: works in normal clones, worktrees (where .git is a file) and with core.hooksPath.
+  let hooksDir = null;
+  try { const p = execSync('git rev-parse --git-path hooks', { cwd: root, stdio: ['ignore', 'pipe', 'ignore'] }).toString().trim(); hooksDir = path.resolve(root, p); } catch { /* not a git repo */ }
+  const target = fs.existsSync(husky) ? path.join(husky, 'pre-commit') : hooksDir ? path.join(hooksDir, 'pre-commit') : null;
+  if (!target) skipped.push('not a git repository (and no .husky/ folder), so no hook was added');
   else if (fs.existsSync(target) && fs.readFileSync(target, 'utf8').includes('design-library')) skipped.push(`${path.relative(root, target)} already runs design-library`);
   else if (fs.existsSync(target)) { changes.push(`${path.relative(root, target)}: appended the design-library check`); if (!dry) fs.appendFileSync(target, '\n' + body); }
   else { if (!dry) fs.mkdirSync(path.dirname(target), { recursive: true }); write(target, '#!/bin/sh\n' + body, `${path.relative(root, target)}: created`); if (!dry) fs.chmodSync(target, 0o755); }

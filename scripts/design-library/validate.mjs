@@ -57,6 +57,11 @@ export const RULES = {
   'a11y-icon-button-label': 'A button with only an icon has no name for screen readers. Add aria-label, or visually hidden text.',
   'a11y-icon-motion': 'Icons animate but there is no prefers-reduced-motion override.',
   'icon-unsafe': 'The SVG contains content that cannot be shown safely (or is too large), so it is not drawn in the report.',
+  'skipped-non-ui': 'Providers, hooks and logic files are not UI components. If this one is, render an element in it or move it out of lib/.',
+  'hint-duplicate-folder': 'Two folders hold mostly the same components. Exclude the copy so nothing is counted twice.',
+  'hint-native-shell': 'A native app folder holds only platform defaults. Exclude it unless it carries real brand values.',
+  'hint-unplaced-folder': 'A folder name did not match any layer, so its layer was guessed from content. Decide it once in the config.',
+  'hint-role-by-usage': 'The token name says action or brand, but it is only used as a background.',
   'fatal': 'The scan stopped. No new output was written; the last good output was kept.',
 };
 
@@ -112,7 +117,7 @@ export const CONFIG_SCHEMA = {
   minCoverage: (v) => typeof v === 'number' && v >= 0 && v <= 100,
   docsFile: (v) => typeof v === 'string', docsDir: (v) => typeof v === 'string',
   onError: (v) => ['keep-last-good', 'write-partial', 'fail'].includes(v),
-  strict: (v) => typeof v === 'boolean', autoImportTokenModules: (v) => typeof v === 'boolean', exportFallbacks: (v) => typeof v === 'boolean',
+  strict: (v) => typeof v === 'boolean', useGit: (v) => typeof v === 'boolean', autoImportTokenModules: (v) => typeof v === 'boolean', exportFallbacks: (v) => typeof v === 'boolean',
   $schema: () => true, $comment: () => true,
 };
 export function validateConfig(user, file, knownCategories) {
