@@ -2,7 +2,7 @@
   "meta": {
     "generator": "design-library@1.0.0",
     "root": "ikan2",
-    "filesScanned": 449,
+    "filesScanned": 450,
     "warnings": [],
     "sources": [
       {
@@ -88,7 +88,7 @@
       {
         "id": "components",
         "title": "Components (React, Vue, Svelte, Astro)",
-        "files": 131,
+        "files": 132,
         "sample": [
           "src/components/about.tsx",
           "src/components/add-to-calendar.tsx",
@@ -98,7 +98,7 @@
           "src/components/auth-ui.tsx"
         ],
         "tokens": 0,
-        "components": 131
+        "components": 132
       },
       {
         "id": "stories",
@@ -175,14 +175,14 @@
     ],
     "fileSource": "git",
     "git": {
-      "sha": "d979a7e85119319757d8403a12844785f6c1a671",
+      "sha": "97f743b76fe58337818530639071f135689457b7",
       "branch": "main",
       "repo": "wugweb-git/ikan2"
     },
-    "generated": "2026-12-07T13:46:29.795Z",
+    "generated": "2026-12-07T22:18:51.617Z",
     "cache": {
-      "hits": 135,
-      "misses": 0,
+      "hits": 134,
+      "misses": 2,
       "enabled": true
     },
     "largeRepo": false
@@ -209,7 +209,7 @@
       "radius.scale": 8,
       "typography.fontFamily": 2
     },
-    "components": 131,
+    "components": 132,
     "byLayer": {
       "icons": 0,
       "primitives": 0,
@@ -218,11 +218,11 @@
       "blocks": 0,
       "patterns": 11,
       "layouts": 0,
-      "pages": 44,
+      "pages": 45,
       "unclassified": 0
     },
     "surfaces": {
-      "shared": 131
+      "shared": 132
     },
     "brands": [],
     "textStyles": 32,
@@ -243,9 +243,9 @@
       "crossSurfaceDuplicates": 0,
       "tokenCandidates": 47,
       "contrastFailures": 17,
-      "hardcodedComponentTokens": 340
+      "hardcodedComponentTokens": 344
     },
-    "componentTokens": 1676,
+    "componentTokens": 1688,
     "diagnostics": {
       "error": 0,
       "warning": 8,
@@ -9154,7 +9154,7 @@
         },
         "valueType": "reference",
         "resolvedType": "color",
-        "score": 70,
+        "score": 71,
         "color": {
           "hex": "#0a0e12",
           "alpha": 1,
@@ -9259,6 +9259,7 @@
             "Route~routes",
             "Route~routes",
             "Route~routes",
+            "Route~routes",
             "Route~routes"
           ],
           "aliasedBy": 0
@@ -9321,7 +9322,7 @@
             "via": "--color-foreground"
           }
         ],
-        "score": 95,
+        "score": 96,
         "color": {
           "hex": "#0a0e12",
           "alpha": 1,
@@ -9409,7 +9410,7 @@
         },
         "valueType": "reference",
         "resolvedType": "color",
-        "score": 86,
+        "score": 87,
         "color": {
           "hex": "#5c646e",
           "alpha": 1,
@@ -9531,6 +9532,7 @@
             "Route~routes",
             "Route~routes",
             "Route~routes",
+            "Route~routes",
             "Route~routes"
           ],
           "aliasedBy": 0
@@ -9593,7 +9595,7 @@
             "via": "--color-muted-foreground"
           }
         ],
-        "score": 107,
+        "score": 108,
         "color": {
           "hex": "#5c646e",
           "alpha": 1,
@@ -12143,7 +12145,7 @@
         },
         "valueType": "list",
         "resolvedType": "list",
-        "score": 97,
+        "score": 98,
         "usage": {
           "styles": 25,
           "components": [
@@ -12172,6 +12174,7 @@
             "SupportCard",
             "Avatar",
             "Route",
+            "Route~routes",
             "Route~routes",
             "Route~routes",
             "Route~routes",
@@ -18377,6 +18380,19 @@
             "strokes": []
           },
           {
+            "icon": "Trash2",
+            "uses": 3,
+            "components": [
+              "EntryCard",
+              "Route~routes"
+            ],
+            "sizes": [
+              20,
+              16
+            ],
+            "strokes": []
+          },
+          {
             "icon": "BookOpen",
             "uses": 3,
             "components": [
@@ -18469,19 +18485,6 @@
             ],
             "sizes": [
               20
-            ],
-            "strokes": []
-          },
-          {
-            "icon": "Trash2",
-            "uses": 2,
-            "components": [
-              "EntryCard",
-              "Route~routes"
-            ],
-            "sizes": [
-              20,
-              16
             ],
             "strokes": []
           },
@@ -20783,6 +20786,7 @@
             "Route~routes",
             "Route~routes",
             "Route~routes",
+            "Route~routes",
             "Route~routes"
           ]
         },
@@ -22228,6 +22232,7 @@
       "pages": [
         "SITE_URL",
         "Route",
+        "Route~routes",
         "Route~routes",
         "Route~routes",
         "Route~routes",
@@ -90446,6 +90451,599 @@
         "docs": null
       },
       {
+        "id": "src/routes/delete-data.tsx",
+        "name": "Route~routes",
+        "file": "src/routes/delete-data.tsx",
+        "layer": "pages",
+        "layerSource": "path",
+        "exports": [
+          "Route"
+        ],
+        "parts": [],
+        "framework": "tsx",
+        "surface": "shared",
+        "uses": [
+          "InfoShell",
+          "Button"
+        ],
+        "usedBy": [],
+        "props": [],
+        "variants": {},
+        "defaults": {},
+        "stories": [],
+        "twClasses": [
+          "px-5",
+          "pb-16",
+          "pt-6",
+          "mt-3",
+          "text-[16px]",
+          "leading-7",
+          "text-muted-foreground",
+          "mt-8",
+          "space-y-2",
+          "flex",
+          "gap-2.5",
+          "mt-1",
+          "h-4",
+          "w-4",
+          "rounded-[20px]",
+          "border",
+          "border-foreground/15",
+          "p-5",
+          "mt-2",
+          "text-[14px]",
+          "leading-6",
+          "mt-4",
+          "inline-block",
+          "underline"
+        ],
+        "cssClasses": [
+          "type-headline-sm",
+          "type-title-md",
+          "type-body",
+          "type-action",
+          "type-body-sm"
+        ],
+        "states": {
+          "default": [
+            {
+              "prop": "font-family",
+              "value": "var(--font-display)",
+              "tokens": [
+                "--font-display"
+              ],
+              "resolved": "\"Sora\", ui-sans-serif, system-ui, sans-serif",
+              "selector": ".type-headline-sm",
+              "file": "src/styles.css",
+              "line": 424,
+              "source": "css"
+            },
+            {
+              "prop": "font-size",
+              "value": "24px",
+              "tokens": [],
+              "selector": ".type-headline-sm",
+              "file": "src/styles.css",
+              "line": 425,
+              "source": "css"
+            },
+            {
+              "prop": "line-height",
+              "value": "32px",
+              "tokens": [],
+              "selector": ".type-headline-sm",
+              "file": "src/styles.css",
+              "line": 426,
+              "source": "css"
+            },
+            {
+              "prop": "font-weight",
+              "value": "600",
+              "tokens": [],
+              "selector": ".type-headline-sm",
+              "file": "src/styles.css",
+              "line": 427,
+              "source": "css"
+            },
+            {
+              "prop": "letter-spacing",
+              "value": "normal",
+              "tokens": [],
+              "selector": ".type-headline-sm",
+              "file": "src/styles.css",
+              "line": 430,
+              "source": "css"
+            },
+            {
+              "prop": "font-family",
+              "value": "var(--font-display)",
+              "tokens": [
+                "--font-display"
+              ],
+              "resolved": "\"Sora\", ui-sans-serif, system-ui, sans-serif",
+              "selector": ".type-title-md",
+              "file": "src/styles.css",
+              "line": 463,
+              "source": "css"
+            },
+            {
+              "prop": "font-size",
+              "value": "16px",
+              "tokens": [],
+              "selector": ".type-title-md",
+              "file": "src/styles.css",
+              "line": 464,
+              "source": "css"
+            },
+            {
+              "prop": "line-height",
+              "value": "24px",
+              "tokens": [],
+              "selector": ".type-title-md",
+              "file": "src/styles.css",
+              "line": 465,
+              "source": "css"
+            },
+            {
+              "prop": "font-weight",
+              "value": "600",
+              "tokens": [],
+              "selector": ".type-title-md",
+              "file": "src/styles.css",
+              "line": 466,
+              "source": "css"
+            },
+            {
+              "prop": "letter-spacing",
+              "value": "0.01em",
+              "tokens": [],
+              "selector": ".type-title-md",
+              "file": "src/styles.css",
+              "line": 467,
+              "source": "css"
+            },
+            {
+              "prop": "font-size",
+              "value": "15px",
+              "tokens": [],
+              "selector": ".type-body",
+              "file": "src/styles.css",
+              "line": 476,
+              "source": "css"
+            },
+            {
+              "prop": "line-height",
+              "value": "24px",
+              "tokens": [],
+              "selector": ".type-body",
+              "file": "src/styles.css",
+              "line": 477,
+              "source": "css"
+            },
+            {
+              "prop": "font-weight",
+              "value": "400",
+              "tokens": [],
+              "selector": ".type-body",
+              "file": "src/styles.css",
+              "line": 478,
+              "source": "css"
+            },
+            {
+              "prop": "letter-spacing",
+              "value": "normal",
+              "tokens": [],
+              "selector": ".type-body",
+              "file": "src/styles.css",
+              "line": 479,
+              "source": "css"
+            },
+            {
+              "prop": "font-size",
+              "value": "13px",
+              "tokens": [],
+              "selector": ".type-body-sm",
+              "file": "src/styles.css",
+              "line": 506,
+              "source": "css"
+            },
+            {
+              "prop": "line-height",
+              "value": "20px",
+              "tokens": [],
+              "selector": ".type-body-sm",
+              "file": "src/styles.css",
+              "line": 507,
+              "source": "css"
+            },
+            {
+              "prop": "font-weight",
+              "value": "400",
+              "tokens": [],
+              "selector": ".type-body-sm",
+              "file": "src/styles.css",
+              "line": 508,
+              "source": "css"
+            },
+            {
+              "prop": "letter-spacing",
+              "value": "normal",
+              "tokens": [],
+              "selector": ".type-body-sm",
+              "file": "src/styles.css",
+              "line": 509,
+              "source": "css"
+            },
+            {
+              "prop": "font-size",
+              "value": "15px",
+              "tokens": [],
+              "selector": ".type-action",
+              "file": "src/styles.css",
+              "line": 514,
+              "source": "css"
+            },
+            {
+              "prop": "line-height",
+              "value": "22px",
+              "tokens": [],
+              "selector": ".type-action",
+              "file": "src/styles.css",
+              "line": 515,
+              "source": "css"
+            },
+            {
+              "prop": "font-weight",
+              "value": "600",
+              "tokens": [],
+              "selector": ".type-action",
+              "file": "src/styles.css",
+              "line": 516,
+              "source": "css"
+            },
+            {
+              "prop": "letter-spacing",
+              "value": "0.01em",
+              "tokens": [],
+              "selector": ".type-action",
+              "file": "src/styles.css",
+              "line": 517,
+              "source": "css"
+            },
+            {
+              "prop": "padding-inline",
+              "value": "px-5",
+              "tokens": [],
+              "resolved": "1.25rem",
+              "framework": "tailwind",
+              "frameworkCategory": "spacing.scale",
+              "source": "tailwind"
+            },
+            {
+              "prop": "padding-bottom",
+              "value": "pb-16",
+              "tokens": [],
+              "resolved": "4rem",
+              "framework": "tailwind",
+              "frameworkCategory": "spacing.scale",
+              "source": "tailwind"
+            },
+            {
+              "prop": "padding-top",
+              "value": "pt-6",
+              "tokens": [],
+              "resolved": "1.5rem",
+              "framework": "tailwind",
+              "frameworkCategory": "spacing.scale",
+              "source": "tailwind"
+            },
+            {
+              "prop": "margin-top",
+              "value": "mt-3",
+              "tokens": [],
+              "resolved": "0.75rem",
+              "framework": "tailwind",
+              "frameworkCategory": "spacing.scale",
+              "source": "tailwind"
+            },
+            {
+              "prop": "text",
+              "value": "text-muted-foreground",
+              "tokens": [
+                "--color-muted-foreground"
+              ],
+              "resolved": "oklch(0.5 0.018 255)",
+              "source": "tailwind"
+            },
+            {
+              "prop": "margin-top",
+              "value": "mt-8",
+              "tokens": [],
+              "resolved": "2rem",
+              "framework": "tailwind",
+              "frameworkCategory": "spacing.scale",
+              "source": "tailwind"
+            },
+            {
+              "prop": "row-gap",
+              "value": "space-y-2",
+              "tokens": [],
+              "resolved": "0.5rem",
+              "framework": "tailwind",
+              "frameworkCategory": "spacing.scale",
+              "source": "tailwind"
+            },
+            {
+              "prop": "gap",
+              "value": "gap-2.5",
+              "tokens": [],
+              "resolved": "0.625rem",
+              "framework": "tailwind",
+              "frameworkCategory": "spacing.scale",
+              "source": "tailwind"
+            },
+            {
+              "prop": "margin-top",
+              "value": "mt-1",
+              "tokens": [],
+              "resolved": "0.25rem",
+              "framework": "tailwind",
+              "frameworkCategory": "spacing.scale",
+              "source": "tailwind"
+            },
+            {
+              "prop": "height",
+              "value": "h-4",
+              "tokens": [],
+              "resolved": "1rem",
+              "framework": "tailwind",
+              "frameworkCategory": "spacing.scale",
+              "source": "tailwind"
+            },
+            {
+              "prop": "width",
+              "value": "w-4",
+              "tokens": [],
+              "resolved": "1rem",
+              "framework": "tailwind",
+              "frameworkCategory": "spacing.scale",
+              "source": "tailwind"
+            },
+            {
+              "prop": "border",
+              "value": "border-foreground/15",
+              "tokens": [
+                "--color-foreground"
+              ],
+              "resolved": "oklch(0.16 0.012 255)",
+              "source": "tailwind"
+            },
+            {
+              "prop": "padding",
+              "value": "p-5",
+              "tokens": [],
+              "resolved": "1.25rem",
+              "framework": "tailwind",
+              "frameworkCategory": "spacing.scale",
+              "source": "tailwind"
+            },
+            {
+              "prop": "margin-top",
+              "value": "mt-2",
+              "tokens": [],
+              "resolved": "0.5rem",
+              "framework": "tailwind",
+              "frameworkCategory": "spacing.scale",
+              "source": "tailwind"
+            },
+            {
+              "prop": "margin-top",
+              "value": "mt-4",
+              "tokens": [],
+              "resolved": "1rem",
+              "framework": "tailwind",
+              "frameworkCategory": "spacing.scale",
+              "source": "tailwind"
+            }
+          ]
+        },
+        "tokenUse": {
+          "--font-display": [
+            {
+              "state": "default",
+              "prop": "font-family",
+              "source": "css"
+            },
+            {
+              "state": "default",
+              "prop": "font-family",
+              "source": "css"
+            }
+          ],
+          "--color-muted-foreground": [
+            {
+              "state": "default",
+              "prop": "text",
+              "source": "tailwind"
+            }
+          ],
+          "--color-foreground": [
+            {
+              "state": "default",
+              "prop": "border",
+              "source": "tailwind"
+            }
+          ]
+        },
+        "responsive": [],
+        "tw": {
+          "base": [
+            {
+              "class": "px-5",
+              "token": null,
+              "prop": "padding-inline"
+            },
+            {
+              "class": "pb-16",
+              "token": null,
+              "prop": "padding-bottom"
+            },
+            {
+              "class": "pt-6",
+              "token": null,
+              "prop": "padding-top"
+            },
+            {
+              "class": "mt-3",
+              "token": null,
+              "prop": "margin-top"
+            },
+            {
+              "class": "text-[16px]",
+              "token": null,
+              "prop": "text"
+            },
+            {
+              "class": "leading-7",
+              "token": null,
+              "prop": "leading"
+            },
+            {
+              "class": "text-muted-foreground",
+              "token": "--color-muted-foreground",
+              "prop": "text"
+            },
+            {
+              "class": "mt-8",
+              "token": null,
+              "prop": "margin-top"
+            },
+            {
+              "class": "space-y-2",
+              "token": null,
+              "prop": "row-gap"
+            },
+            {
+              "class": "flex",
+              "token": null,
+              "prop": "flex"
+            },
+            {
+              "class": "gap-2.5",
+              "token": null,
+              "prop": "gap"
+            },
+            {
+              "class": "mt-1",
+              "token": null,
+              "prop": "margin-top"
+            },
+            {
+              "class": "h-4",
+              "token": null,
+              "prop": "height"
+            },
+            {
+              "class": "w-4",
+              "token": null,
+              "prop": "width"
+            },
+            {
+              "class": "rounded-[20px]",
+              "token": null,
+              "prop": "rounded"
+            },
+            {
+              "class": "border",
+              "token": null,
+              "prop": "border"
+            },
+            {
+              "class": "border-foreground/15",
+              "token": "--color-foreground",
+              "prop": "border"
+            },
+            {
+              "class": "p-5",
+              "token": null,
+              "prop": "padding"
+            },
+            {
+              "class": "mt-2",
+              "token": null,
+              "prop": "margin-top"
+            },
+            {
+              "class": "text-[14px]",
+              "token": null,
+              "prop": "text"
+            },
+            {
+              "class": "leading-6",
+              "token": null,
+              "prop": "leading"
+            },
+            {
+              "class": "mt-4",
+              "token": null,
+              "prop": "margin-top"
+            },
+            {
+              "class": "inline-block",
+              "token": null,
+              "prop": "inline"
+            },
+            {
+              "class": "underline",
+              "token": null,
+              "prop": "underline"
+            }
+          ],
+          "states": {},
+          "responsive": {},
+          "dark": [],
+          "motion": {},
+          "other": {}
+        },
+        "platform": {
+          "mobile": [],
+          "tablet": [],
+          "desktop": [],
+          "pwa": [],
+          "touch": [],
+          "pointer": [],
+          "js": []
+        },
+        "tokens": [
+          "--font-display",
+          "--color-muted-foreground",
+          "--color-foreground"
+        ],
+        "icons": {
+          "libs": [
+            "Lucide"
+          ],
+          "uses": [
+            {
+              "lib": "Lucide",
+              "icon": "Trash2",
+              "line": 39,
+              "size": 16,
+              "strokeWidth": null,
+              "colour": [],
+              "motion": [],
+              "effects": [],
+              "ariaHidden": true,
+              "label": false
+            }
+          ],
+          "buttons": [],
+          "slotProps": []
+        },
+        "missingStates": [],
+        "docs": null
+      },
+      {
         "id": "src/routes/diaries.$slug.tsx",
         "name": "Route~routes",
         "file": "src/routes/diaries.$slug.tsx",
@@ -131501,6 +132099,16 @@
         "mobile": 0,
         "tablet": 0,
         "desktop": 0,
+        "pwa": 0,
+        "touch": 0,
+        "adaptive": false
+      },
+      {
+        "component": "Route~routes",
+        "layer": "pages",
+        "mobile": 0,
+        "tablet": 0,
+        "desktop": 0,
         "pwa": 1,
         "touch": 0,
         "adaptive": true
@@ -132761,6 +133369,21 @@
                 "prop": "font-family",
                 "source": "css"
               },
+              {
+                "state": "default",
+                "prop": "font-family",
+                "source": "css"
+              },
+              {
+                "state": "default",
+                "prop": "font-family",
+                "source": "css"
+              }
+            ]
+          },
+          {
+            "component": "Route~routes",
+            "uses": [
               {
                 "state": "default",
                 "prop": "font-family",
@@ -135544,6 +136167,16 @@
             "uses": [
               {
                 "state": "default",
+                "prop": "border",
+                "source": "tailwind"
+              }
+            ]
+          },
+          {
+            "component": "Route~routes",
+            "uses": [
+              {
+                "state": "default",
                 "prop": "bg",
                 "source": "tailwind"
               },
@@ -137716,6 +138349,16 @@
           },
           {
             "component": "Route",
+            "uses": [
+              {
+                "state": "default",
+                "prop": "text",
+                "source": "tailwind"
+              }
+            ]
+          },
+          {
+            "component": "Route~routes",
             "uses": [
               {
                 "state": "default",
@@ -150567,7 +151210,7 @@
         "source": "css",
         "file": "src/styles.css",
         "line": 447,
-        "refUses": 94
+        "refUses": 95
       },
       {
         "component": "Group",
@@ -150755,7 +151398,7 @@
         "resolved": "oklch(0.16 0.012 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 72
+        "refUses": 73
       },
       {
         "component": "Group",
@@ -150946,7 +151589,7 @@
         "resolved": "oklch(0.5 0.018 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 73
+        "refUses": 74
       },
       {
         "component": "AddToCalendar",
@@ -151037,7 +151680,7 @@
         "resolved": "oklch(0.16 0.012 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 72
+        "refUses": 73
       },
       {
         "component": "AddToCalendar",
@@ -151110,7 +151753,7 @@
         "source": "css",
         "file": "src/styles.css",
         "line": 364,
-        "refUses": 94
+        "refUses": 95
       },
       {
         "component": "Illustration",
@@ -151147,7 +151790,7 @@
         "resolved": "\"Sora\", ui-sans-serif, system-ui, sans-serif",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 94
+        "refUses": 95
       },
       {
         "component": "Illustration",
@@ -151264,7 +151907,7 @@
         "resolved": "oklch(0.5 0.018 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 73
+        "refUses": 74
       },
       {
         "component": "BandChip",
@@ -151286,7 +151929,7 @@
         "source": "css",
         "file": "src/styles.css",
         "line": 447,
-        "refUses": 94
+        "refUses": 95
       },
       {
         "component": "BandChip",
@@ -151491,7 +152134,7 @@
         "resolved": "oklch(0.5 0.018 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 73
+        "refUses": 74
       },
       {
         "component": "BandChip",
@@ -151548,7 +152191,7 @@
         "resolved": "oklch(0.16 0.012 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 72
+        "refUses": 73
       },
       {
         "component": "BandChip",
@@ -151587,7 +152230,7 @@
         "source": "css",
         "file": "src/styles.css",
         "line": 364,
-        "refUses": 94
+        "refUses": 95
       },
       {
         "component": "AuthGate",
@@ -151831,7 +152474,7 @@
         "resolved": "\"Sora\", ui-sans-serif, system-ui, sans-serif",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 94
+        "refUses": 95
       },
       {
         "component": "AuthGate",
@@ -151851,7 +152494,7 @@
         "resolved": "oklch(0.5 0.018 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 73
+        "refUses": 74
       },
       {
         "component": "AuthGate",
@@ -151908,7 +152551,7 @@
         "resolved": "oklch(0.5 0.018 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 73
+        "refUses": 74
       },
       {
         "component": "AuthGate",
@@ -151928,7 +152571,7 @@
         "resolved": "oklch(0.16 0.012 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 72
+        "refUses": 73
       },
       {
         "component": "AuthGate",
@@ -151985,7 +152628,7 @@
         "resolved": "oklch(0.5 0.018 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 73
+        "refUses": 74
       },
       {
         "component": "DateText",
@@ -152136,7 +152779,7 @@
         "resolved": "oklch(0.16 0.012 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 72
+        "refUses": 73
       },
       {
         "component": "EntriesStep",
@@ -152190,7 +152833,7 @@
         "resolved": "oklch(0.5 0.018 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 73
+        "refUses": 74
       },
       {
         "component": "EntriesStep",
@@ -152463,7 +153106,7 @@
         "resolved": "oklch(0.16 0.012 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 72
+        "refUses": 73
       },
       {
         "component": "DayCard",
@@ -152520,7 +153163,7 @@
         "resolved": "oklch(0.16 0.012 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 72
+        "refUses": 73
       },
       {
         "component": "DayCard",
@@ -152576,7 +153219,7 @@
         "source": "css",
         "file": "src/styles.css",
         "line": 440,
-        "refUses": 94
+        "refUses": 95
       },
       {
         "component": "DayCheckIn",
@@ -152676,7 +153319,7 @@
         "resolved": "oklch(0.16 0.012 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 72
+        "refUses": 73
       },
       {
         "component": "DayCheckIn",
@@ -152801,7 +153444,7 @@
         "resolved": "oklch(0.5 0.018 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 73
+        "refUses": 74
       },
       {
         "component": "IconButton",
@@ -152823,7 +153466,7 @@
         "source": "css",
         "file": "src/styles.css",
         "line": 447,
-        "refUses": 94
+        "refUses": 95
       },
       {
         "component": "IconButton",
@@ -153003,7 +153646,7 @@
         "resolved": "oklch(0.5 0.018 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 73
+        "refUses": 74
       },
       {
         "component": "IconButton",
@@ -153108,7 +153751,7 @@
         "resolved": "oklch(0.16 0.012 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 72
+        "refUses": 73
       },
       {
         "component": "IconButton",
@@ -153179,7 +153822,7 @@
         "resolved": "oklch(0.16 0.012 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 72
+        "refUses": 73
       },
       {
         "component": "IconButton",
@@ -153199,7 +153842,7 @@
         "resolved": "oklch(0.5 0.018 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 73
+        "refUses": 74
       },
       {
         "component": "IconButton",
@@ -153219,7 +153862,7 @@
         "resolved": "oklch(0.16 0.012 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 72
+        "refUses": 73
       },
       {
         "component": "IconButton",
@@ -153239,7 +153882,7 @@
         "resolved": "oklch(0.16 0.012 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 72
+        "refUses": 73
       },
       {
         "component": "ProgramHeader",
@@ -153261,7 +153904,7 @@
         "source": "css",
         "file": "src/styles.css",
         "line": 364,
-        "refUses": 94
+        "refUses": 95
       },
       {
         "component": "ProgramHeader",
@@ -153366,7 +154009,7 @@
         "resolved": "\"Sora\", ui-sans-serif, system-ui, sans-serif",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 94
+        "refUses": 95
       },
       {
         "component": "ProgramHeader",
@@ -153405,7 +154048,7 @@
         "source": "css",
         "file": "src/styles.css",
         "line": 447,
-        "refUses": 94
+        "refUses": 95
       },
       {
         "component": "ProgrammeCard",
@@ -153539,7 +154182,7 @@
         "resolved": "oklch(0.5 0.018 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 73
+        "refUses": 74
       },
       {
         "component": "ProgrammeCard",
@@ -153632,7 +154275,7 @@
         "source": "css",
         "file": "src/styles.css",
         "line": 364,
-        "refUses": 94
+        "refUses": 95
       },
       {
         "component": "Footer",
@@ -153749,7 +154392,7 @@
         "resolved": "oklch(0.16 0.012 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 72
+        "refUses": 73
       },
       {
         "component": "Footer",
@@ -153806,7 +154449,7 @@
         "resolved": "oklch(0.5 0.018 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 73
+        "refUses": 74
       },
       {
         "component": "Footer",
@@ -153894,7 +154537,7 @@
         "resolved": "\"Sora\", ui-sans-serif, system-ui, sans-serif",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 94
+        "refUses": 95
       },
       {
         "component": "Footer",
@@ -154287,7 +154930,7 @@
         "source": "css",
         "file": "src/styles.css",
         "line": 364,
-        "refUses": 94
+        "refUses": 95
       },
       {
         "component": "IkanShell",
@@ -154489,7 +155132,7 @@
         "resolved": "oklch(0.16 0.012 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 72
+        "refUses": 73
       },
       {
         "component": "IkanShell",
@@ -154614,7 +155257,7 @@
         "resolved": "\"Sora\", ui-sans-serif, system-ui, sans-serif",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 94
+        "refUses": 95
       },
       {
         "component": "IkanShell",
@@ -154785,7 +155428,7 @@
         "resolved": "oklch(0.16 0.012 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 72
+        "refUses": 73
       },
       {
         "component": "BlockHeader",
@@ -154807,7 +155450,7 @@
         "source": "css",
         "file": "src/styles.css",
         "line": 364,
-        "refUses": 94
+        "refUses": 95
       },
       {
         "component": "BlockHeader",
@@ -155029,7 +155672,7 @@
         "resolved": "\"Sora\", ui-sans-serif, system-ui, sans-serif",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 94
+        "refUses": 95
       },
       {
         "component": "BlockHeader",
@@ -155049,7 +155692,7 @@
         "resolved": "oklch(0.5 0.018 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 73
+        "refUses": 74
       },
       {
         "component": "BlockHeader",
@@ -155069,7 +155712,7 @@
         "resolved": "oklch(0.16 0.012 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 72
+        "refUses": 73
       },
       {
         "component": "EntryCard",
@@ -155091,7 +155734,7 @@
         "source": "css",
         "file": "src/styles.css",
         "line": 463,
-        "refUses": 94
+        "refUses": 95
       },
       {
         "component": "EntryCard",
@@ -155191,7 +155834,7 @@
         "resolved": "oklch(0.16 0.012 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 72
+        "refUses": 73
       },
       {
         "component": "EntryCard",
@@ -155282,7 +155925,7 @@
         "resolved": "oklch(0.5 0.018 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 73
+        "refUses": 74
       },
       {
         "component": "EntryCard",
@@ -155336,7 +155979,7 @@
         "resolved": "oklch(0.16 0.012 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 72
+        "refUses": 73
       },
       {
         "component": "EntryCard",
@@ -155702,7 +156345,7 @@
         "source": "css",
         "file": "src/styles.css",
         "line": 364,
-        "refUses": 94
+        "refUses": 95
       },
       {
         "component": "Card",
@@ -155927,7 +156570,7 @@
         "resolved": "oklch(0.16 0.012 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 72
+        "refUses": 73
       },
       {
         "component": "Card",
@@ -155967,7 +156610,7 @@
         "resolved": "\"Sora\", ui-sans-serif, system-ui, sans-serif",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 94
+        "refUses": 95
       },
       {
         "component": "Sparkline",
@@ -155989,7 +156632,7 @@
         "source": "css",
         "file": "src/styles.css",
         "line": 364,
-        "refUses": 94
+        "refUses": 95
       },
       {
         "component": "Sparkline",
@@ -156083,7 +156726,7 @@
         "resolved": "\"Sora\", ui-sans-serif, system-ui, sans-serif",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 94
+        "refUses": 95
       },
       {
         "component": "Sparkline",
@@ -156122,7 +156765,7 @@
         "source": "css",
         "file": "src/styles.css",
         "line": 364,
-        "refUses": 94
+        "refUses": 95
       },
       {
         "component": "Chip",
@@ -156217,7 +156860,7 @@
         "resolved": "\"Sora\", ui-sans-serif, system-ui, sans-serif",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 94
+        "refUses": 95
       },
       {
         "component": "Chip",
@@ -156419,7 +157062,7 @@
         "resolved": "oklch(0.5 0.018 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 73
+        "refUses": 74
       },
       {
         "component": "Disclosure",
@@ -156541,7 +157184,7 @@
         "resolved": "oklch(0.16 0.012 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 72
+        "refUses": 73
       },
       {
         "component": "Disclosure",
@@ -156580,7 +157223,7 @@
         "source": "css",
         "file": "src/styles.css",
         "line": 364,
-        "refUses": 94
+        "refUses": 95
       },
       {
         "component": "EmptyState",
@@ -156731,7 +157374,7 @@
         "resolved": "oklch(0.5 0.018 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 73
+        "refUses": 74
       },
       {
         "component": "EmptyState",
@@ -156751,7 +157394,7 @@
         "resolved": "oklch(0.16 0.012 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 72
+        "refUses": 73
       },
       {
         "component": "EmptyState",
@@ -156825,7 +157468,7 @@
         "resolved": "\"Sora\", ui-sans-serif, system-ui, sans-serif",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 94
+        "refUses": 95
       },
       {
         "component": "ExternalLink",
@@ -156925,7 +157568,7 @@
         "resolved": "oklch(0.5 0.018 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 73
+        "refUses": 74
       },
       {
         "component": "SearchField",
@@ -156979,7 +157622,7 @@
         "resolved": "oklch(0.16 0.012 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 72
+        "refUses": 73
       },
       {
         "component": "SearchField",
@@ -157016,7 +157659,7 @@
         "resolved": "oklch(0.5 0.018 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 73
+        "refUses": 74
       },
       {
         "component": "SearchField",
@@ -157036,7 +157679,7 @@
         "resolved": "oklch(0.16 0.012 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 72
+        "refUses": 73
       },
       {
         "component": "ErrorState",
@@ -157058,7 +157701,7 @@
         "source": "css",
         "file": "src/styles.css",
         "line": 440,
-        "refUses": 94
+        "refUses": 95
       },
       {
         "component": "ErrorState",
@@ -157270,7 +157913,7 @@
         "resolved": "oklch(0.16 0.012 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 72
+        "refUses": 73
       },
       {
         "component": "ErrorState",
@@ -157441,7 +158084,7 @@
         "resolved": "oklch(0.16 0.012 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 72
+        "refUses": 73
       },
       {
         "component": "MediaPlayer",
@@ -157592,7 +158235,7 @@
         "resolved": "oklch(0.16 0.012 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 72
+        "refUses": 73
       },
       {
         "component": "MediaPlayer",
@@ -157680,7 +158323,7 @@
         "resolved": "oklch(0.16 0.012 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 72
+        "refUses": 73
       },
       {
         "component": "MoodCheckinCard",
@@ -157702,7 +158345,7 @@
         "source": "css",
         "file": "src/styles.css",
         "line": 440,
-        "refUses": 94
+        "refUses": 95
       },
       {
         "component": "MoodCheckinCard",
@@ -157905,7 +158548,7 @@
         "resolved": "oklch(0.5 0.018 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 73
+        "refUses": 74
       },
       {
         "component": "MoodCheckinCard",
@@ -158141,7 +158784,7 @@
         "resolved": "oklch(0.5 0.018 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 73
+        "refUses": 74
       },
       {
         "component": "PhoneField",
@@ -158178,7 +158821,7 @@
         "resolved": "oklch(0.16 0.012 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 72
+        "refUses": 73
       },
       {
         "component": "PhoneField",
@@ -158235,7 +158878,7 @@
         "resolved": "oklch(0.5 0.018 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 73
+        "refUses": 74
       },
       {
         "component": "PhoneField",
@@ -158255,7 +158898,7 @@
         "resolved": "oklch(0.16 0.012 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 72
+        "refUses": 73
       },
       {
         "component": "PhoneField",
@@ -158392,7 +159035,7 @@
         "resolved": "oklch(0.16 0.012 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 72
+        "refUses": 73
       },
       {
         "component": "ResourceRow",
@@ -158497,7 +159140,7 @@
         "resolved": "oklch(0.5 0.018 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 73
+        "refUses": 74
       },
       {
         "component": "ResourceRow",
@@ -158553,7 +159196,7 @@
         "source": "css",
         "file": "src/styles.css",
         "line": 440,
-        "refUses": 94
+        "refUses": 95
       },
       {
         "component": "BrandTitle",
@@ -158687,7 +159330,7 @@
         "resolved": "oklch(0.16 0.012 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 72
+        "refUses": 73
       },
       {
         "component": "BrandTitle",
@@ -158724,7 +159367,7 @@
         "resolved": "oklch(0.5 0.018 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 73
+        "refUses": 74
       },
       {
         "component": "BrandTitle",
@@ -158860,7 +159503,7 @@
         "source": "css",
         "file": "src/styles.css",
         "line": 364,
-        "refUses": 94
+        "refUses": 95
       },
       {
         "component": "Skeleton",
@@ -159130,7 +159773,7 @@
         "resolved": "oklch(0.5 0.018 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 73
+        "refUses": 74
       },
       {
         "component": "Skeleton",
@@ -159150,7 +159793,7 @@
         "resolved": "\"Sora\", ui-sans-serif, system-ui, sans-serif",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 94
+        "refUses": 95
       },
       {
         "component": "Skeleton",
@@ -159287,7 +159930,7 @@
         "resolved": "oklch(0.5 0.018 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 73
+        "refUses": 74
       },
       {
         "component": "SocialLinks",
@@ -159377,7 +160020,7 @@
         "source": "css",
         "file": "src/styles.css",
         "line": 463,
-        "refUses": 94
+        "refUses": 95
       },
       {
         "component": "SourceCard",
@@ -159494,7 +160137,7 @@
         "resolved": "oklch(0.5 0.018 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 73
+        "refUses": 74
       },
       {
         "component": "SourceCard",
@@ -159638,7 +160281,7 @@
         "source": "css",
         "file": "src/styles.css",
         "line": 364,
-        "refUses": 94
+        "refUses": 95
       },
       {
         "component": "Splash",
@@ -159903,7 +160546,7 @@
         "resolved": "\"Sora\", ui-sans-serif, system-ui, sans-serif",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 94
+        "refUses": 95
       },
       {
         "component": "SupportCard",
@@ -159925,7 +160568,7 @@
         "source": "css",
         "file": "src/styles.css",
         "line": 463,
-        "refUses": 94
+        "refUses": 95
       },
       {
         "component": "SupportCard",
@@ -160224,7 +160867,7 @@
         "resolved": "oklch(0.5 0.018 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 73
+        "refUses": 74
       },
       {
         "component": "Accordion",
@@ -160472,7 +161115,7 @@
         "resolved": "oklch(0.5 0.018 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 73
+        "refUses": 74
       },
       {
         "component": "Alert",
@@ -160563,7 +161206,7 @@
         "resolved": "oklch(0.16 0.012 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 72
+        "refUses": 73
       },
       {
         "component": "Alert",
@@ -160603,7 +161246,7 @@
         "resolved": "oklch(0.16 0.012 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 72
+        "refUses": 73
       },
       {
         "component": "Alert",
@@ -160819,7 +161462,7 @@
         "source": "css",
         "file": "src/styles.css",
         "line": 639,
-        "refUses": 94
+        "refUses": 95
       },
       {
         "component": "Avatar",
@@ -161121,7 +161764,7 @@
         "resolved": "oklch(0.16 0.012 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 72
+        "refUses": 73
       },
       {
         "component": "Badge~ui",
@@ -161289,7 +161932,7 @@
         "resolved": "oklch(0.5 0.018 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 73
+        "refUses": 74
       },
       {
         "component": "Breadcrumb",
@@ -161344,7 +161987,7 @@
         "resolved": "oklch(0.16 0.012 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 72
+        "refUses": 73
       },
       {
         "component": "Button",
@@ -162295,7 +162938,7 @@
         "resolved": "oklch(0.5 0.018 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 73
+        "refUses": 74
       },
       {
         "component": "Calendar",
@@ -162406,7 +163049,7 @@
         "resolved": "oklch(0.5 0.018 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 73
+        "refUses": 74
       },
       {
         "component": "Calendar",
@@ -162947,7 +163590,7 @@
         "resolved": "oklch(0.5 0.018 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 73
+        "refUses": 74
       },
       {
         "component": "ChartContainer",
@@ -163035,7 +163678,7 @@
         "resolved": "oklch(0.5 0.018 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 73
+        "refUses": 74
       },
       {
         "component": "ChartContainer",
@@ -163405,7 +164048,7 @@
         "resolved": "oklch(0.5 0.018 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 73
+        "refUses": 74
       },
       {
         "component": "Command",
@@ -163567,7 +164210,7 @@
         "resolved": "oklch(0.5 0.018 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 73
+        "refUses": 74
       },
       {
         "component": "Command",
@@ -164185,7 +164828,7 @@
         "resolved": "oklch(0.5 0.018 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 73
+        "refUses": 74
       },
       {
         "component": "Dialog",
@@ -164245,7 +164888,7 @@
         "resolved": "oklch(0.5 0.018 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 73
+        "refUses": 74
       },
       {
         "component": "Drawer",
@@ -164438,7 +165081,7 @@
         "resolved": "oklch(0.5 0.018 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 73
+        "refUses": 74
       },
       {
         "component": "DropdownMenu",
@@ -164964,7 +165607,7 @@
         "resolved": "oklch(0.16 0.012 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 72
+        "refUses": 73
       },
       {
         "component": "InputOTP",
@@ -165326,7 +165969,7 @@
         "resolved": "oklch(0.16 0.012 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 72
+        "refUses": 73
       },
       {
         "component": "Input",
@@ -165346,7 +165989,7 @@
         "resolved": "oklch(0.5 0.018 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 73
+        "refUses": 74
       },
       {
         "component": "Input",
@@ -166984,7 +167627,7 @@
         "resolved": "oklch(0.5 0.018 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 73
+        "refUses": 74
       },
       {
         "component": "Select",
@@ -167277,7 +167920,7 @@
         "resolved": "oklch(0.16 0.012 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 72
+        "refUses": 73
       },
       {
         "component": "Sheet",
@@ -168761,7 +169404,7 @@
         "resolved": "oklch(0.5 0.018 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 73
+        "refUses": 74
       },
       {
         "component": "Table",
@@ -168912,7 +169555,7 @@
         "resolved": "oklch(0.5 0.018 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 73
+        "refUses": 74
       },
       {
         "component": "Tabs",
@@ -169040,7 +169683,7 @@
         "resolved": "oklch(0.16 0.012 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 72
+        "refUses": 73
       },
       {
         "component": "Tabs",
@@ -169203,7 +169846,7 @@
         "resolved": "oklch(0.5 0.018 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 73
+        "refUses": 74
       },
       {
         "component": "Textarea",
@@ -169541,7 +170184,7 @@
         "resolved": "oklch(0.5 0.018 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 73
+        "refUses": 74
       },
       {
         "component": "Toggle",
@@ -169791,7 +170434,7 @@
         "source": "css",
         "file": "src/styles.css",
         "line": 364,
-        "refUses": 94
+        "refUses": 95
       },
       {
         "component": "Route",
@@ -169908,7 +170551,7 @@
         "resolved": "\"Sora\", ui-sans-serif, system-ui, sans-serif",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 94
+        "refUses": 95
       },
       {
         "component": "Route",
@@ -169928,7 +170571,7 @@
         "resolved": "oklch(0.5 0.018 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 73
+        "refUses": 74
       },
       {
         "component": "Route",
@@ -170053,7 +170696,7 @@
         "resolved": "oklch(0.16 0.012 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 72
+        "refUses": 73
       },
       {
         "component": "Route~routes",
@@ -170075,7 +170718,7 @@
         "source": "css",
         "file": "src/styles.css",
         "line": 424,
-        "refUses": 94
+        "refUses": 95
       },
       {
         "component": "Route~routes",
@@ -170336,7 +170979,7 @@
         "resolved": "oklch(0.5 0.018 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 73
+        "refUses": 74
       },
       {
         "component": "Route~routes",
@@ -170373,7 +171016,7 @@
         "resolved": "oklch(0.16 0.012 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 72
+        "refUses": 73
       },
       {
         "component": "Route~routes",
@@ -170395,7 +171038,7 @@
         "source": "css",
         "file": "src/styles.css",
         "line": 364,
-        "refUses": 94
+        "refUses": 95
       },
       {
         "component": "Route~routes",
@@ -170512,7 +171155,7 @@
         "resolved": "\"Sora\", ui-sans-serif, system-ui, sans-serif",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 94
+        "refUses": 95
       },
       {
         "component": "Route~routes",
@@ -170566,7 +171209,7 @@
         "resolved": "oklch(0.16 0.012 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 72
+        "refUses": 73
       },
       {
         "component": "Route~routes",
@@ -170730,7 +171373,7 @@
         "source": "css",
         "file": "src/styles.css",
         "line": 364,
-        "refUses": 94
+        "refUses": 95
       },
       {
         "component": "Route~routes",
@@ -170881,7 +171524,7 @@
         "resolved": "oklch(0.5 0.018 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 73
+        "refUses": 74
       },
       {
         "component": "Route~routes",
@@ -170955,7 +171598,7 @@
         "resolved": "\"Sora\", ui-sans-serif, system-ui, sans-serif",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 94
+        "refUses": 95
       },
       {
         "component": "Route~routes",
@@ -171009,7 +171652,7 @@
         "resolved": "oklch(0.16 0.012 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 72
+        "refUses": 73
       },
       {
         "component": "Route~routes",
@@ -171048,7 +171691,7 @@
         "source": "css",
         "file": "src/styles.css",
         "line": 364,
-        "refUses": 94
+        "refUses": 95
       },
       {
         "component": "Route~routes",
@@ -171199,7 +171842,7 @@
         "resolved": "oklch(0.5 0.018 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 73
+        "refUses": 74
       },
       {
         "component": "Route~routes",
@@ -171270,7 +171913,7 @@
         "resolved": "\"Sora\", ui-sans-serif, system-ui, sans-serif",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 94
+        "refUses": 95
       },
       {
         "component": "Route~routes",
@@ -171329,7 +171972,7 @@
         "source": "css",
         "file": "src/styles.css",
         "line": 364,
-        "refUses": 94
+        "refUses": 95
       },
       {
         "component": "Route~routes",
@@ -171514,7 +172157,7 @@
         "resolved": "\"Sora\", ui-sans-serif, system-ui, sans-serif",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 94
+        "refUses": 95
       },
       {
         "component": "Route~routes",
@@ -171534,7 +172177,7 @@
         "resolved": "oklch(0.5 0.018 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 73
+        "refUses": 74
       },
       {
         "component": "Route~routes",
@@ -171554,7 +172197,7 @@
         "resolved": "oklch(0.16 0.012 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 72
+        "refUses": 73
       },
       {
         "component": "Route~routes",
@@ -171647,7 +172290,7 @@
         "source": "css",
         "file": "src/styles.css",
         "line": 364,
-        "refUses": 94
+        "refUses": 95
       },
       {
         "component": "Route~routes",
@@ -171764,7 +172407,7 @@
         "resolved": "oklch(0.5 0.018 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 73
+        "refUses": 74
       },
       {
         "component": "Route~routes",
@@ -171886,7 +172529,7 @@
         "resolved": "\"Sora\", ui-sans-serif, system-ui, sans-serif",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 94
+        "refUses": 95
       },
       {
         "component": "Route~routes",
@@ -171943,7 +172586,7 @@
         "resolved": "oklch(0.16 0.012 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 72
+        "refUses": 73
       },
       {
         "component": "Route~routes",
@@ -171965,7 +172608,7 @@
         "source": "css",
         "file": "src/styles.css",
         "line": 410,
-        "refUses": 94
+        "refUses": 95
       },
       {
         "component": "Route~routes",
@@ -172082,7 +172725,7 @@
         "resolved": "oklch(0.5 0.018 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 73
+        "refUses": 74
       },
       {
         "component": "Route~routes",
@@ -172244,7 +172887,7 @@
         "resolved": "oklch(0.16 0.012 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 72
+        "refUses": 73
       },
       {
         "component": "Route~routes",
@@ -172286,7 +172929,7 @@
         "source": "css",
         "file": "src/styles.css",
         "line": 424,
-        "refUses": 94
+        "refUses": 95
       },
       {
         "component": "Route~routes",
@@ -172474,7 +173117,7 @@
         "resolved": "oklch(0.5 0.018 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 73
+        "refUses": 74
       },
       {
         "component": "Route~routes",
@@ -172511,7 +173154,234 @@
         "resolved": "oklch(0.16 0.012 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 72
+        "refUses": 73
+      },
+      {
+        "component": "Route~routes",
+        "kit": "shared",
+        "layer": "pages",
+        "token": "route.padding",
+        "variant": "base",
+        "state": "default",
+        "prop": "padding",
+        "alias": "padding",
+        "ref": null,
+        "cssRef": null,
+        "refs": [],
+        "value": "p-5",
+        "resolved": "1.25rem",
+        "status": "framework",
+        "source": "tailwind"
+      },
+      {
+        "component": "Route~routes",
+        "kit": "shared",
+        "layer": "pages",
+        "token": "route.font-family",
+        "variant": "base",
+        "state": "default",
+        "prop": "font-family",
+        "alias": "font-family",
+        "ref": "--font-display",
+        "cssRef": "--font-display",
+        "refs": [
+          "--font-display"
+        ],
+        "value": "var(--font-display)",
+        "resolved": "\"Sora\", ui-sans-serif, system-ui, sans-serif",
+        "status": "aliased",
+        "source": "css",
+        "file": "src/styles.css",
+        "line": 424,
+        "refUses": 95
+      },
+      {
+        "component": "Route~routes",
+        "kit": "shared",
+        "layer": "pages",
+        "token": "route.font-size",
+        "variant": "base",
+        "state": "default",
+        "prop": "font-size",
+        "alias": "font-size",
+        "ref": null,
+        "cssRef": null,
+        "refs": [],
+        "value": "24px",
+        "resolved": "24px",
+        "status": "hardcoded",
+        "suggest": null,
+        "source": "css",
+        "file": "src/styles.css",
+        "line": 425
+      },
+      {
+        "component": "Route~routes",
+        "kit": "shared",
+        "layer": "pages",
+        "token": "route.line-height",
+        "variant": "base",
+        "state": "default",
+        "prop": "line-height",
+        "alias": "line-height",
+        "ref": null,
+        "cssRef": null,
+        "refs": [],
+        "value": "32px",
+        "resolved": "32px",
+        "status": "hardcoded",
+        "suggest": null,
+        "source": "css",
+        "file": "src/styles.css",
+        "line": 426
+      },
+      {
+        "component": "Route~routes",
+        "kit": "shared",
+        "layer": "pages",
+        "token": "route.font-weight",
+        "variant": "base",
+        "state": "default",
+        "prop": "font-weight",
+        "alias": "font-weight",
+        "ref": null,
+        "cssRef": null,
+        "refs": [],
+        "value": "600",
+        "resolved": "600",
+        "status": "hardcoded",
+        "suggest": null,
+        "source": "css",
+        "file": "src/styles.css",
+        "line": 427
+      },
+      {
+        "component": "Route~routes",
+        "kit": "shared",
+        "layer": "pages",
+        "token": "route.letter-spacing",
+        "variant": "base",
+        "state": "default",
+        "prop": "letter-spacing",
+        "alias": "letter-spacing",
+        "ref": null,
+        "cssRef": null,
+        "refs": [],
+        "value": "normal",
+        "resolved": "normal",
+        "status": "hardcoded",
+        "suggest": null,
+        "source": "css",
+        "file": "src/styles.css",
+        "line": 430
+      },
+      {
+        "component": "Route~routes",
+        "kit": "shared",
+        "layer": "pages",
+        "token": "route.padding-x",
+        "variant": "base",
+        "state": "default",
+        "prop": "padding-inline",
+        "alias": "padding-x",
+        "ref": null,
+        "cssRef": null,
+        "refs": [],
+        "value": "px-5",
+        "resolved": "1.25rem",
+        "status": "framework",
+        "source": "tailwind"
+      },
+      {
+        "component": "Route~routes",
+        "kit": "shared",
+        "layer": "pages",
+        "token": "route.fg",
+        "variant": "base",
+        "state": "default",
+        "prop": "text",
+        "alias": "fg",
+        "ref": "--color-muted-foreground",
+        "cssRef": "--color-muted-foreground",
+        "refs": [
+          "--color-muted-foreground"
+        ],
+        "value": "text-muted-foreground",
+        "resolved": "oklch(0.5 0.018 255)",
+        "status": "aliased",
+        "source": "tailwind",
+        "refUses": 74
+      },
+      {
+        "component": "Route~routes",
+        "kit": "shared",
+        "layer": "pages",
+        "token": "route.gap",
+        "variant": "base",
+        "state": "default",
+        "prop": "gap",
+        "alias": "gap",
+        "ref": null,
+        "cssRef": null,
+        "refs": [],
+        "value": "gap-2.5",
+        "resolved": "0.625rem",
+        "status": "framework",
+        "source": "tailwind"
+      },
+      {
+        "component": "Route~routes",
+        "kit": "shared",
+        "layer": "pages",
+        "token": "route.height",
+        "variant": "base",
+        "state": "default",
+        "prop": "height",
+        "alias": "height",
+        "ref": null,
+        "cssRef": null,
+        "refs": [],
+        "value": "h-4",
+        "resolved": "1rem",
+        "status": "framework",
+        "source": "tailwind"
+      },
+      {
+        "component": "Route~routes",
+        "kit": "shared",
+        "layer": "pages",
+        "token": "route.width",
+        "variant": "base",
+        "state": "default",
+        "prop": "width",
+        "alias": "width",
+        "ref": null,
+        "cssRef": null,
+        "refs": [],
+        "value": "w-4",
+        "resolved": "1rem",
+        "status": "framework",
+        "source": "tailwind"
+      },
+      {
+        "component": "Route~routes",
+        "kit": "shared",
+        "layer": "pages",
+        "token": "route.border",
+        "variant": "base",
+        "state": "default",
+        "prop": "border",
+        "alias": "border",
+        "ref": "--color-foreground",
+        "cssRef": "--color-foreground",
+        "refs": [
+          "--color-foreground"
+        ],
+        "value": "border-foreground/15",
+        "resolved": "oklch(0.16 0.012 255)",
+        "status": "aliased",
+        "source": "tailwind",
+        "refUses": 73
       },
       {
         "component": "Route~routes",
@@ -172550,7 +173420,7 @@
         "source": "css",
         "file": "src/styles.css",
         "line": 364,
-        "refUses": 94
+        "refUses": 95
       },
       {
         "component": "Route~routes",
@@ -172684,7 +173554,7 @@
         "resolved": "oklch(0.16 0.012 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 72
+        "refUses": 73
       },
       {
         "component": "Route~routes",
@@ -172758,7 +173628,7 @@
         "resolved": "\"Sora\", ui-sans-serif, system-ui, sans-serif",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 94
+        "refUses": 95
       },
       {
         "component": "Route~routes",
@@ -172812,7 +173682,7 @@
         "resolved": "oklch(0.16 0.012 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 72
+        "refUses": 73
       },
       {
         "component": "Route~routes",
@@ -172834,7 +173704,7 @@
         "source": "css",
         "file": "src/styles.css",
         "line": 364,
-        "refUses": 94
+        "refUses": 95
       },
       {
         "component": "Route~routes",
@@ -173022,7 +173892,7 @@
         "resolved": "oklch(0.16 0.012 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 72
+        "refUses": 73
       },
       {
         "component": "Route~routes",
@@ -173079,7 +173949,7 @@
         "resolved": "\"Sora\", ui-sans-serif, system-ui, sans-serif",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 94
+        "refUses": 95
       },
       {
         "component": "Route~routes",
@@ -173135,7 +174005,7 @@
         "source": "css",
         "file": "src/styles.css",
         "line": 364,
-        "refUses": 94
+        "refUses": 95
       },
       {
         "component": "Route~routes",
@@ -173252,7 +174122,7 @@
         "resolved": "oklch(0.5 0.018 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 73
+        "refUses": 74
       },
       {
         "component": "Route~routes",
@@ -173326,7 +174196,7 @@
         "resolved": "\"Sora\", ui-sans-serif, system-ui, sans-serif",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 94
+        "refUses": 95
       },
       {
         "component": "Route~routes",
@@ -173380,7 +174250,7 @@
         "resolved": "oklch(0.16 0.012 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 72
+        "refUses": 73
       },
       {
         "component": "Route~routes",
@@ -173587,7 +174457,7 @@
         "source": "css",
         "file": "src/styles.css",
         "line": 364,
-        "refUses": 94
+        "refUses": 95
       },
       {
         "component": "Route~routes",
@@ -173772,7 +174642,7 @@
         "resolved": "\"Sora\", ui-sans-serif, system-ui, sans-serif",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 94
+        "refUses": 95
       },
       {
         "component": "Route~routes",
@@ -173792,7 +174662,7 @@
         "resolved": "oklch(0.5 0.018 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 73
+        "refUses": 74
       },
       {
         "component": "Route~routes",
@@ -173868,7 +174738,7 @@
         "source": "css",
         "file": "src/styles.css",
         "line": 364,
-        "refUses": 94
+        "refUses": 95
       },
       {
         "component": "Route~routes",
@@ -174039,7 +174909,7 @@
         "resolved": "oklch(0.5 0.018 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 73
+        "refUses": 74
       },
       {
         "component": "Route~routes",
@@ -174127,7 +174997,7 @@
         "resolved": "\"Sora\", ui-sans-serif, system-ui, sans-serif",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 94
+        "refUses": 95
       },
       {
         "component": "Route~routes",
@@ -174169,7 +175039,7 @@
         "source": "css",
         "file": "src/styles.css",
         "line": 364,
-        "refUses": 94
+        "refUses": 95
       },
       {
         "component": "Route~routes",
@@ -174320,7 +175190,7 @@
         "resolved": "oklch(0.5 0.018 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 73
+        "refUses": 74
       },
       {
         "component": "Route~routes",
@@ -174340,7 +175210,7 @@
         "resolved": "oklch(0.16 0.012 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 72
+        "refUses": 73
       },
       {
         "component": "Route~routes",
@@ -174428,7 +175298,7 @@
         "resolved": "\"Sora\", ui-sans-serif, system-ui, sans-serif",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 94
+        "refUses": 95
       },
       {
         "component": "Route~routes",
@@ -174465,7 +175335,7 @@
         "resolved": "oklch(0.16 0.012 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 72
+        "refUses": 73
       },
       {
         "component": "Route~routes",
@@ -174519,7 +175389,7 @@
         "resolved": "oklch(0.16 0.012 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 72
+        "refUses": 73
       },
       {
         "component": "Route~routes",
@@ -174541,7 +175411,7 @@
         "source": "css",
         "file": "src/styles.css",
         "line": 440,
-        "refUses": 94
+        "refUses": 95
       },
       {
         "component": "Route~routes",
@@ -174712,7 +175582,7 @@
         "resolved": "oklch(0.5 0.018 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 73
+        "refUses": 74
       },
       {
         "component": "Route~routes",
@@ -174749,7 +175619,7 @@
         "resolved": "oklch(0.16 0.012 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 72
+        "refUses": 73
       },
       {
         "component": "Route~routes",
@@ -174837,7 +175707,7 @@
         "resolved": "oklch(0.16 0.012 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 72
+        "refUses": 73
       },
       {
         "component": "Route~routes",
@@ -174859,7 +175729,7 @@
         "source": "css",
         "file": "src/styles.css",
         "line": 364,
-        "refUses": 94
+        "refUses": 95
       },
       {
         "component": "Route~routes",
@@ -174993,7 +175863,7 @@
         "resolved": "\"Sora\", ui-sans-serif, system-ui, sans-serif",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 94
+        "refUses": 95
       },
       {
         "component": "Route~routes",
@@ -175067,7 +175937,7 @@
         "resolved": "oklch(0.5 0.018 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 73
+        "refUses": 74
       },
       {
         "component": "Route~routes",
@@ -175121,7 +175991,7 @@
         "resolved": "oklch(0.16 0.012 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 72
+        "refUses": 73
       },
       {
         "component": "Route~routes",
@@ -175177,7 +176047,7 @@
         "source": "css",
         "file": "src/styles.css",
         "line": 364,
-        "refUses": 94
+        "refUses": 95
       },
       {
         "component": "Route~routes",
@@ -175365,7 +176235,7 @@
         "resolved": "oklch(0.5 0.018 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 73
+        "refUses": 74
       },
       {
         "component": "Route~routes",
@@ -175419,7 +176289,7 @@
         "resolved": "\"Sora\", ui-sans-serif, system-ui, sans-serif",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 94
+        "refUses": 95
       },
       {
         "component": "Route~routes",
@@ -175473,7 +176343,7 @@
         "resolved": "oklch(0.16 0.012 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 72
+        "refUses": 73
       },
       {
         "component": "Route~routes",
@@ -175495,7 +176365,7 @@
         "source": "css",
         "file": "src/styles.css",
         "line": 364,
-        "refUses": 94
+        "refUses": 95
       },
       {
         "component": "Route~routes",
@@ -175843,7 +176713,7 @@
         "resolved": "\"Sora\", ui-sans-serif, system-ui, sans-serif",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 94
+        "refUses": 95
       },
       {
         "component": "Route~routes",
@@ -175988,7 +176858,7 @@
         "resolved": "oklch(0.16 0.012 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 72
+        "refUses": 73
       },
       {
         "component": "Route~routes",
@@ -176010,7 +176880,7 @@
         "source": "css",
         "file": "src/styles.css",
         "line": 417,
-        "refUses": 94
+        "refUses": 95
       },
       {
         "component": "Route~routes",
@@ -176161,7 +177031,7 @@
         "resolved": "oklch(0.5 0.018 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 73
+        "refUses": 74
       },
       {
         "component": "Route~routes",
@@ -176198,7 +177068,7 @@
         "resolved": "oklch(0.16 0.012 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 72
+        "refUses": 73
       },
       {
         "component": "Route~routes",
@@ -176271,7 +177141,7 @@
         "source": "css",
         "file": "src/styles.css",
         "line": 364,
-        "refUses": 94
+        "refUses": 95
       },
       {
         "component": "Route~routes",
@@ -176572,7 +177442,7 @@
         "resolved": "\"Sora\", ui-sans-serif, system-ui, sans-serif",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 94
+        "refUses": 95
       },
       {
         "component": "Route~routes",
@@ -176855,7 +177725,7 @@
         "source": "css",
         "file": "src/styles.css",
         "line": 410,
-        "refUses": 94
+        "refUses": 95
       },
       {
         "component": "Route~routes",
@@ -177060,7 +177930,7 @@
         "resolved": "oklch(0.5 0.018 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 73
+        "refUses": 74
       },
       {
         "component": "Route~routes",
@@ -177097,7 +177967,7 @@
         "resolved": "oklch(0.16 0.012 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 72
+        "refUses": 73
       },
       {
         "component": "Route~routes",
@@ -177153,7 +178023,7 @@
         "source": "css",
         "file": "src/styles.css",
         "line": 364,
-        "refUses": 94
+        "refUses": 95
       },
       {
         "component": "Route~routes",
@@ -177253,7 +178123,7 @@
         "resolved": "oklch(0.5 0.018 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 73
+        "refUses": 74
       },
       {
         "component": "Route~routes",
@@ -177327,7 +178197,7 @@
         "resolved": "\"Sora\", ui-sans-serif, system-ui, sans-serif",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 94
+        "refUses": 95
       },
       {
         "component": "Route~routes",
@@ -177381,7 +178251,7 @@
         "resolved": "oklch(0.16 0.012 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 72
+        "refUses": 73
       },
       {
         "component": "Route~routes",
@@ -177418,7 +178288,7 @@
         "resolved": "oklch(0.16 0.012 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 72
+        "refUses": 73
       },
       {
         "component": "Route~routes",
@@ -177458,7 +178328,7 @@
         "resolved": "oklch(0.5 0.018 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 73
+        "refUses": 74
       },
       {
         "component": "Route~routes",
@@ -177480,7 +178350,7 @@
         "source": "css",
         "file": "src/styles.css",
         "line": 364,
-        "refUses": 94
+        "refUses": 95
       },
       {
         "component": "Route~routes",
@@ -177688,7 +178558,7 @@
         "resolved": "oklch(0.16 0.012 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 72
+        "refUses": 73
       },
       {
         "component": "Route~routes",
@@ -177708,7 +178578,7 @@
         "resolved": "\"Sora\", ui-sans-serif, system-ui, sans-serif",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 94
+        "refUses": 95
       },
       {
         "component": "Route~routes",
@@ -177832,7 +178702,7 @@
         "source": "css",
         "file": "src/styles.css",
         "line": 364,
-        "refUses": 94
+        "refUses": 95
       },
       {
         "component": "Route~routes",
@@ -177949,7 +178819,7 @@
         "resolved": "\"Sora\", ui-sans-serif, system-ui, sans-serif",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 94
+        "refUses": 95
       },
       {
         "component": "Route~routes",
@@ -178003,7 +178873,7 @@
         "resolved": "oklch(0.16 0.012 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 72
+        "refUses": 73
       },
       {
         "component": "Route~routes",
@@ -178096,7 +178966,7 @@
         "source": "css",
         "file": "src/styles.css",
         "line": 364,
-        "refUses": 94
+        "refUses": 95
       },
       {
         "component": "Route~routes",
@@ -178304,7 +179174,7 @@
         "resolved": "\"Sora\", ui-sans-serif, system-ui, sans-serif",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 94
+        "refUses": 95
       },
       {
         "component": "Route~routes",
@@ -178375,7 +179245,7 @@
         "resolved": "oklch(0.5 0.018 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 73
+        "refUses": 74
       },
       {
         "component": "Route~routes",
@@ -178448,7 +179318,7 @@
         "source": "css",
         "file": "src/styles.css",
         "line": 463,
-        "refUses": 94
+        "refUses": 95
       },
       {
         "component": "Route~routes",
@@ -178670,7 +179540,7 @@
         "resolved": "oklch(0.5 0.018 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 73
+        "refUses": 74
       },
       {
         "component": "Route~routes",
@@ -178709,7 +179579,7 @@
         "source": "css",
         "file": "src/styles.css",
         "line": 403,
-        "refUses": 94
+        "refUses": 95
       },
       {
         "component": "Route~routes",
@@ -178860,7 +179730,7 @@
         "resolved": "oklch(0.5 0.018 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 73
+        "refUses": 74
       },
       {
         "component": "Route~routes",
@@ -179078,7 +179948,7 @@
         "source": "css",
         "file": "src/styles.css",
         "line": 410,
-        "refUses": 94
+        "refUses": 95
       },
       {
         "component": "Route~routes",
@@ -179229,7 +180099,7 @@
         "resolved": "oklch(0.5 0.018 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 73
+        "refUses": 74
       },
       {
         "component": "Route~routes",
@@ -179266,7 +180136,7 @@
         "resolved": "oklch(0.16 0.012 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 72
+        "refUses": 73
       },
       {
         "component": "Route~routes",
@@ -179417,7 +180287,7 @@
         "resolved": "oklch(0.16 0.012 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 72
+        "refUses": 73
       },
       {
         "component": "Route~routes",
@@ -179459,7 +180329,7 @@
         "source": "css",
         "file": "src/styles.css",
         "line": 417,
-        "refUses": 94
+        "refUses": 95
       },
       {
         "component": "Route~routes",
@@ -179926,7 +180796,7 @@
         "source": "css",
         "file": "src/styles.css",
         "line": 364,
-        "refUses": 94
+        "refUses": 95
       },
       {
         "component": "Route~routes",
@@ -180043,7 +180913,7 @@
         "resolved": "oklch(0.5 0.018 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 73
+        "refUses": 74
       },
       {
         "component": "Route~routes",
@@ -180165,7 +181035,7 @@
         "resolved": "\"Sora\", ui-sans-serif, system-ui, sans-serif",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 94
+        "refUses": 95
       },
       {
         "component": "Route~routes",
@@ -180185,7 +181055,7 @@
         "resolved": "oklch(0.16 0.012 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 72
+        "refUses": 73
       },
       {
         "component": "Route~routes",
@@ -180242,7 +181112,7 @@
         "resolved": "oklch(0.5 0.018 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 73
+        "refUses": 74
       },
       {
         "component": "Route~routes",
@@ -180461,7 +181331,7 @@
         "resolved": "oklch(0.5 0.018 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 73
+        "refUses": 74
       },
       {
         "component": "Route~routes",
@@ -180518,7 +181388,7 @@
         "resolved": "oklch(0.16 0.012 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 72
+        "refUses": 73
       },
       {
         "component": "Route~routes",
@@ -180745,7 +181615,7 @@
         "source": "css",
         "file": "src/styles.css",
         "line": 364,
-        "refUses": 94
+        "refUses": 95
       },
       {
         "component": "Route~routes",
@@ -180993,7 +181863,7 @@
         "resolved": "\"Sora\", ui-sans-serif, system-ui, sans-serif",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 94
+        "refUses": 95
       },
       {
         "component": "Route~routes",
@@ -181232,7 +182102,7 @@
         "resolved": "oklch(0.5 0.018 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 73
+        "refUses": 74
       },
       {
         "component": "Route~routes",
@@ -181252,7 +182122,7 @@
         "resolved": "oklch(0.16 0.012 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 72
+        "refUses": 73
       },
       {
         "component": "Route~routes",
@@ -181274,7 +182144,7 @@
         "source": "css",
         "file": "src/styles.css",
         "line": 364,
-        "refUses": 94
+        "refUses": 95
       },
       {
         "component": "Route~routes",
@@ -181484,7 +182354,7 @@
         "resolved": "oklch(0.5 0.018 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 73
+        "refUses": 74
       },
       {
         "component": "Route~routes",
@@ -181504,7 +182374,7 @@
         "resolved": "oklch(0.16 0.012 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 72
+        "refUses": 73
       },
       {
         "component": "Route~routes",
@@ -181558,7 +182428,7 @@
         "resolved": "\"Sora\", ui-sans-serif, system-ui, sans-serif",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 94
+        "refUses": 95
       },
       {
         "component": "Route~routes",
@@ -181614,7 +182484,7 @@
         "source": "css",
         "file": "src/styles.css",
         "line": 364,
-        "refUses": 94
+        "refUses": 95
       },
       {
         "component": "Route~routes",
@@ -181765,7 +182635,7 @@
         "resolved": "oklch(0.5 0.018 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 73
+        "refUses": 74
       },
       {
         "component": "Route~routes",
@@ -181839,7 +182709,7 @@
         "resolved": "oklch(0.16 0.012 255)",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 72
+        "refUses": 73
       },
       {
         "component": "Route~routes",
@@ -181947,7 +182817,7 @@
         "resolved": "\"Sora\", ui-sans-serif, system-ui, sans-serif",
         "status": "aliased",
         "source": "tailwind",
-        "refUses": 94
+        "refUses": 95
       },
       {
         "component": "Route~routes",
@@ -183660,10 +184530,10 @@
       }
     ],
     "summary": {
-      "componentTokens": 1676,
-      "aliased": 547,
+      "componentTokens": 1688,
+      "aliased": 550,
       "composite": 16,
-      "hardcoded": 340
+      "hardcoded": 344
     }
   },
   "diagnostics": {
