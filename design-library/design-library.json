@@ -175,14 +175,14 @@
     ],
     "fileSource": "git",
     "git": {
-      "sha": "97f743b76fe58337818530639071f135689457b7",
+      "sha": "18f4f119b44f2424ec8947444975af80811ffdb4",
       "branch": "main",
       "repo": "wugweb-git/ikan2"
     },
-    "generated": "2026-12-07T22:18:51.617Z",
+    "generated": "2026-12-07T22:25:03.328Z",
     "cache": {
-      "hits": 134,
-      "misses": 2,
+      "hits": 135,
+      "misses": 1,
       "enabled": true
     },
     "largeRepo": false
@@ -19461,7 +19461,7 @@
         "buttons": [
           {
             "tag": "button",
-            "line": 227,
+            "line": 228,
             "iconOnly": false,
             "named": true,
             "position": "trailing"
@@ -27222,7 +27222,7 @@
             {
               "lib": "Lucide",
               "icon": "EyeOff",
-              "line": 233,
+              "line": 234,
               "size": 20,
               "strokeWidth": null,
               "colour": [],
@@ -27234,7 +27234,7 @@
             {
               "lib": "Lucide",
               "icon": "Eye",
-              "line": 233,
+              "line": 234,
               "size": 20,
               "strokeWidth": null,
               "colour": [],
@@ -27246,7 +27246,7 @@
             {
               "lib": "Lucide",
               "icon": "Smartphone",
-              "line": 332,
+              "line": 333,
               "size": 20,
               "strokeWidth": null,
               "colour": [],
@@ -27258,7 +27258,7 @@
             {
               "lib": "Icon component",
               "icon": "icon",
-              "line": 349,
+              "line": 350,
               "size": 16,
               "strokeWidth": null,
               "colour": [
@@ -27272,7 +27272,7 @@
             {
               "lib": "Inline SVG",
               "icon": "svg",
-              "line": 374,
+              "line": 375,
               "size": 20,
               "strokeWidth": null,
               "colour": [],
@@ -27284,7 +27284,7 @@
             {
               "lib": "Inline SVG",
               "icon": "svg",
-              "line": 397,
+              "line": 398,
               "size": 20,
               "strokeWidth": null,
               "colour": [],
@@ -27296,7 +27296,7 @@
             {
               "lib": "Inline SVG",
               "icon": "svg",
-              "line": 431,
+              "line": 432,
               "size": null,
               "strokeWidth": null,
               "colour": [],
@@ -27309,7 +27309,7 @@
           "buttons": [
             {
               "tag": "button",
-              "line": 227,
+              "line": 228,
               "iconOnly": false,
               "named": true,
               "position": "trailing"
@@ -148605,79 +148605,72 @@
       },
       {
         "file": "src/components/auth-ui.tsx",
-        "line": 349,
+        "line": 350,
         "component": "AuthGate",
         "value": "#2B634D",
         "suggest": null
       },
       {
         "file": "src/components/auth-ui.tsx",
-        "line": 376,
+        "line": 377,
         "component": "AuthGate",
         "value": "#FFC107",
         "suggest": null
       },
       {
         "file": "src/components/auth-ui.tsx",
-        "line": 380,
+        "line": 381,
         "component": "AuthGate",
         "value": "#FF3D00",
         "suggest": null
       },
       {
         "file": "src/components/auth-ui.tsx",
-        "line": 384,
+        "line": 385,
         "component": "AuthGate",
         "value": "#4CAF50",
         "suggest": null
       },
       {
         "file": "src/components/auth-ui.tsx",
-        "line": 388,
+        "line": 389,
         "component": "AuthGate",
         "value": "#1976D2",
         "suggest": null
       },
       {
         "file": "src/components/auth-ui.tsx",
-        "line": 398,
+        "line": 399,
         "component": "AuthGate",
         "value": "#0A66C2",
         "suggest": null
       },
       {
         "file": "src/components/auth-ui.tsx",
-        "line": 400,
+        "line": 401,
         "component": "AuthGate",
         "value": "#fff",
         "suggest": null
       },
       {
         "file": "src/components/auth-ui.tsx",
-        "line": 439,
+        "line": 440,
         "component": "AuthGate",
         "value": "#DCEBF6",
         "suggest": null
       },
       {
         "file": "src/components/auth-ui.tsx",
-        "line": 440,
+        "line": 441,
         "component": "AuthGate",
         "value": "#EAF4EE",
         "suggest": null
       },
       {
         "file": "src/components/auth-ui.tsx",
-        "line": 441,
+        "line": 442,
         "component": "AuthGate",
         "value": "#FFF4E0",
-        "suggest": null
-      },
-      {
-        "file": "src/components/auth-ui.tsx",
-        "line": 444,
-        "component": "AuthGate",
-        "value": "#FFD27A",
         "suggest": null
       },
       {
@@ -148689,42 +148682,49 @@
       },
       {
         "file": "src/components/auth-ui.tsx",
-        "line": 450,
+        "line": 446,
+        "component": "AuthGate",
+        "value": "#FFD27A",
+        "suggest": null
+      },
+      {
+        "file": "src/components/auth-ui.tsx",
+        "line": 451,
         "component": "AuthGate",
         "value": "#E7A93B",
         "suggest": null
       },
       {
         "file": "src/components/auth-ui.tsx",
-        "line": 465,
+        "line": 466,
         "component": "AuthGate",
         "value": "#E7A93B",
         "suggest": null
       },
       {
         "file": "src/components/auth-ui.tsx",
-        "line": 469,
+        "line": 470,
         "component": "AuthGate",
         "value": "#9CCBB1",
         "suggest": null
       },
       {
         "file": "src/components/auth-ui.tsx",
-        "line": 473,
+        "line": 474,
         "component": "AuthGate",
         "value": "#6FAE8E",
         "suggest": null
       },
       {
         "file": "src/components/auth-ui.tsx",
-        "line": 475,
+        "line": 476,
         "component": "AuthGate",
         "value": "#4E8F75",
         "suggest": null
       },
       {
         "file": "src/components/auth-ui.tsx",
-        "line": 476,
+        "line": 477,
         "component": "AuthGate",
         "value": "#4E8F75",
         "suggest": null
