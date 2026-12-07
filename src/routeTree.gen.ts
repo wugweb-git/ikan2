@@ -14,6 +14,7 @@ import { Route as AboutRouteImport } from './routes/about'
 import { Route as AssessmentFlowRouteImport } from './routes/assessment-flow'
 import { Route as ContactRouteImport } from './routes/contact'
 import { Route as DeleteAccountRouteImport } from './routes/delete-account'
+import { Route as DeleteDataRouteImport } from './routes/delete-data'
 import { Route as FaqRouteImport } from './routes/faq'
 import { Route as ForgotPasswordRouteImport } from './routes/forgot-password'
 import { Route as JournalRouteImport } from './routes/journal'
@@ -79,6 +80,11 @@ const ContactRoute = ContactRouteImport.update({
 const DeleteAccountRoute = DeleteAccountRouteImport.update({
   id: '/delete-account',
   path: '/delete-account',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DeleteDataRoute = DeleteDataRouteImport.update({
+  id: '/delete-data',
+  path: '/delete-data',
   getParentRoute: () => rootRouteImport,
 } as any)
 const FaqRoute = FaqRouteImport.update({
@@ -293,6 +299,7 @@ export interface FileRoutesByFullPath {
   '/assessment-flow': typeof AssessmentFlowRoute
   '/contact': typeof ContactRoute
   '/delete-account': typeof DeleteAccountRoute
+  '/delete-data': typeof DeleteDataRoute
   '/faq': typeof FaqRoute
   '/forgot-password': typeof ForgotPasswordRoute
   '/journal': typeof JournalRoute
@@ -341,6 +348,7 @@ export interface FileRoutesByTo {
   '/assessment-flow': typeof AssessmentFlowRoute
   '/contact': typeof ContactRoute
   '/delete-account': typeof DeleteAccountRoute
+  '/delete-data': typeof DeleteDataRoute
   '/faq': typeof FaqRoute
   '/forgot-password': typeof ForgotPasswordRoute
   '/journal': typeof JournalRoute
@@ -390,6 +398,7 @@ export interface FileRoutesById {
   '/assessment-flow': typeof AssessmentFlowRoute
   '/contact': typeof ContactRoute
   '/delete-account': typeof DeleteAccountRoute
+  '/delete-data': typeof DeleteDataRoute
   '/faq': typeof FaqRoute
   '/forgot-password': typeof ForgotPasswordRoute
   '/journal': typeof JournalRoute
@@ -440,6 +449,7 @@ export interface FileRouteTypes {
     | '/assessment-flow'
     | '/contact'
     | '/delete-account'
+    | '/delete-data'
     | '/faq'
     | '/forgot-password'
     | '/journal'
@@ -488,6 +498,7 @@ export interface FileRouteTypes {
     | '/assessment-flow'
     | '/contact'
     | '/delete-account'
+    | '/delete-data'
     | '/faq'
     | '/forgot-password'
     | '/journal'
@@ -536,6 +547,7 @@ export interface FileRouteTypes {
     | '/assessment-flow'
     | '/contact'
     | '/delete-account'
+    | '/delete-data'
     | '/faq'
     | '/forgot-password'
     | '/journal'
@@ -585,6 +597,7 @@ export interface RootRouteChildren {
   AssessmentFlowRoute: typeof AssessmentFlowRoute
   ContactRoute: typeof ContactRoute
   DeleteAccountRoute: typeof DeleteAccountRoute
+  DeleteDataRoute: typeof DeleteDataRoute
   FaqRoute: typeof FaqRoute
   ForgotPasswordRoute: typeof ForgotPasswordRoute
   JournalRoute: typeof JournalRoute
@@ -663,6 +676,13 @@ declare module '@tanstack/react-router' {
       path: '/delete-account'
       fullPath: '/delete-account'
       preLoaderRoute: typeof DeleteAccountRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/delete-data': {
+      id: '/delete-data'
+      path: '/delete-data'
+      fullPath: '/delete-data'
+      preLoaderRoute: typeof DeleteDataRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/faq': {
@@ -961,6 +981,7 @@ const rootRouteChildren: RootRouteChildren = {
   AssessmentFlowRoute: AssessmentFlowRoute,
   ContactRoute: ContactRoute,
   DeleteAccountRoute: DeleteAccountRoute,
+  DeleteDataRoute: DeleteDataRoute,
   FaqRoute: FaqRoute,
   ForgotPasswordRoute: ForgotPasswordRoute,
   JournalRoute: JournalRoute,
