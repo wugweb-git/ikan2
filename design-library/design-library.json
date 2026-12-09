@@ -2,7 +2,7 @@
   "meta": {
     "generator": "design-library@1.0.0",
     "root": "ikan2",
-    "filesScanned": 450,
+    "filesScanned": 460,
     "warnings": [],
     "sources": [
       {
@@ -175,11 +175,11 @@
     ],
     "fileSource": "git",
     "git": {
-      "sha": "18f4f119b44f2424ec8947444975af80811ffdb4",
+      "sha": "e19b1251561ebec76348ac712be35d4ca5cbf988",
       "branch": "main",
       "repo": "wugweb-git/ikan2"
     },
-    "generated": "2026-12-07T22:25:03.328Z",
+    "generated": "2026-12-09T07:38:09.184Z",
     "cache": {
       "hits": 135,
       "misses": 1,
@@ -235,7 +235,7 @@
       "unused": 29,
       "duplicates": 8,
       "hardcoded": 385,
-      "hardcodedInComponents": 344,
+      "hardcodedInComponents": 359,
       "layerSkips": 3,
       "aliasChains": 0,
       "missingModes": 23,
@@ -24341,7 +24341,7 @@
             {
               "lib": "Inline SVG",
               "icon": "svg",
-              "line": 43,
+              "line": 48,
               "size": null,
               "strokeWidth": null,
               "colour": [],
@@ -24353,7 +24353,7 @@
             {
               "lib": "Inline SVG",
               "icon": "svg",
-              "line": 775,
+              "line": 913,
               "size": null,
               "strokeWidth": null,
               "colour": [],
@@ -148360,77 +148360,182 @@
       },
       {
         "file": "src/components/art.tsx",
-        "line": 130,
+        "line": 37,
+        "component": "Illustration",
+        "value": "#E2F0F5",
+        "suggest": null
+      },
+      {
+        "file": "src/components/art.tsx",
+        "line": 37,
+        "component": "Illustration",
+        "value": "#94C4D6",
+        "suggest": null
+      },
+      {
+        "file": "src/components/art.tsx",
+        "line": 37,
+        "component": "Illustration",
+        "value": "#174E66",
+        "suggest": null
+      },
+      {
+        "file": "src/components/art.tsx",
+        "line": 38,
+        "component": "Illustration",
+        "value": "#F8E9E4",
+        "suggest": null
+      },
+      {
+        "file": "src/components/art.tsx",
+        "line": 38,
+        "component": "Illustration",
+        "value": "#E3B5A6",
+        "suggest": null
+      },
+      {
+        "file": "src/components/art.tsx",
+        "line": 38,
+        "component": "Illustration",
+        "value": "#7E3E2E",
+        "suggest": null
+      },
+      {
+        "file": "src/components/art.tsx",
+        "line": 39,
+        "component": "Illustration",
+        "value": "#E5F0E4",
+        "suggest": null
+      },
+      {
+        "file": "src/components/art.tsx",
+        "line": 39,
+        "component": "Illustration",
+        "value": "#A3CC9E",
+        "suggest": null
+      },
+      {
+        "file": "src/components/art.tsx",
+        "line": 39,
+        "component": "Illustration",
+        "value": "#2F5F2C",
+        "suggest": null
+      },
+      {
+        "file": "src/components/art.tsx",
+        "line": 40,
+        "component": "Illustration",
+        "value": "#1E2B3A",
+        "suggest": null
+      },
+      {
+        "file": "src/components/art.tsx",
+        "line": 40,
+        "component": "Illustration",
+        "value": "#35506A",
+        "suggest": null
+      },
+      {
+        "file": "src/components/art.tsx",
+        "line": 40,
+        "component": "Illustration",
+        "value": "#F2B86B",
+        "suggest": null
+      },
+      {
+        "file": "src/components/art.tsx",
+        "line": 41,
+        "component": "Illustration",
+        "value": "#E0F3EE",
+        "suggest": null
+      },
+      {
+        "file": "src/components/art.tsx",
+        "line": 41,
+        "component": "Illustration",
+        "value": "#8DD3C0",
+        "suggest": null
+      },
+      {
+        "file": "src/components/art.tsx",
+        "line": 41,
+        "component": "Illustration",
+        "value": "#17614F",
+        "suggest": null
+      },
+      {
+        "file": "src/components/art.tsx",
+        "line": 135,
         "component": "Illustration",
         "value": "#FFF7E6",
         "suggest": null
       },
       {
         "file": "src/components/art.tsx",
-        "line": 155,
+        "line": 160,
         "component": "Illustration",
         "value": "#141C30",
         "suggest": null
       },
       {
         "file": "src/components/art.tsx",
-        "line": 189,
+        "line": 194,
         "component": "Illustration",
         "value": "#FFFFFF",
         "suggest": null
       },
       {
         "file": "src/components/art.tsx",
-        "line": 212,
+        "line": 217,
         "component": "Illustration",
         "value": "#fff",
         "suggest": null
       },
       {
         "file": "src/components/art.tsx",
-        "line": 729,
+        "line": 867,
         "component": "Illustration",
         "value": "hsl(${hue} 45% 22%)",
         "suggest": null
       },
       {
         "file": "src/components/art.tsx",
-        "line": 730,
+        "line": 868,
         "component": "Illustration",
         "value": "hsl(${hue} 80% 92%)",
         "suggest": null
       },
       {
         "file": "src/components/art.tsx",
-        "line": 730,
+        "line": 868,
         "component": "Illustration",
         "value": "hsl(${hue} 55% 78%)",
         "suggest": null
       },
       {
         "file": "src/components/art.tsx",
-        "line": 731,
+        "line": 869,
         "component": "Illustration",
         "value": "hsl(${hue} 60% 96%)",
         "suggest": null
       },
       {
         "file": "src/components/art.tsx",
-        "line": 768,
+        "line": 906,
         "component": "Illustration",
         "value": "#2F5580",
         "suggest": null
       },
       {
         "file": "src/components/art.tsx",
-        "line": 769,
+        "line": 907,
         "component": "Illustration",
         "value": "#7A5A12",
         "suggest": null
       },
       {
         "file": "src/components/art.tsx",
-        "line": 770,
+        "line": 908,
         "component": "Illustration",
         "value": "#33415C",
         "suggest": null
