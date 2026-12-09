@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generator": "design-library@1.0.0",
+    "generator": "design-library@3.1.1",
     "root": "ikan2",
-    "filesScanned": 462,
+    "filesScanned": 441,
     "warnings": [],
     "sources": [
       {
@@ -175,14 +175,14 @@
     ],
     "fileSource": "git",
     "git": {
-      "sha": "46c88ab37e03c1ecb7d8173e3ef5e3e30fbff1cd",
+      "sha": "f99cadd5f4bc5075863fad8ae7af50e0f6d2c808",
       "branch": "main",
       "repo": "wugweb-git/ikan2"
     },
-    "generated": "2026-12-09T08:47:17.858Z",
+    "generated": "2026-12-09T14:13:18.213Z",
     "cache": {
-      "hits": 130,
-      "misses": 6,
+      "hits": 0,
+      "misses": 136,
       "enabled": true
     },
     "largeRepo": false
@@ -125732,7 +125732,7 @@
             {
               "lib": "Lucide",
               "icon": "Check",
-              "line": 134,
+              "line": 135,
               "size": null,
               "strokeWidth": null,
               "colour": [],
@@ -125771,6 +125771,7 @@
         "stories": [],
         "twClasses": [
           "px-5",
+          "sr-only",
           "flex",
           "items-center",
           "gap-4",
@@ -126276,6 +126277,11 @@
               "prop": "padding-inline"
             },
             {
+              "class": "sr-only",
+              "token": null,
+              "prop": "sr"
+            },
+            {
               "class": "flex",
               "token": null,
               "prop": "flex"
@@ -126540,7 +126546,7 @@
             {
               "lib": "Lucide",
               "icon": "ShieldAlert",
-              "line": 46,
+              "line": 48,
               "size": 32,
               "strokeWidth": null,
               "colour": [],
@@ -126552,7 +126558,7 @@
             {
               "lib": "Lucide",
               "icon": "Phone",
-              "line": 52,
+              "line": 54,
               "size": 20,
               "strokeWidth": null,
               "colour": [],
@@ -126564,7 +126570,7 @@
             {
               "lib": "Lucide",
               "icon": "Phone",
-              "line": 76,
+              "line": 78,
               "size": 16,
               "strokeWidth": null,
               "colour": [],
@@ -149969,14 +149975,14 @@
       },
       {
         "file": "src/routes/signup.tsx",
-        "line": 131,
+        "line": 132,
         "component": "Route~routes",
         "value": "#DDF1E5",
         "suggest": null
       },
       {
         "file": "src/routes/signup.tsx",
-        "line": 131,
+        "line": 132,
         "component": "Route~routes",
         "value": "#1E6644",
         "suggest": null
