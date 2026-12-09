@@ -9,37 +9,25 @@
  * assessments, programmes, journal - redirects to the sign-in screen, so listing those URLs
  * would hand Googlebot 22 identical sign-in pages and earn soft-404s rather than traffic.
  *
- * If resources is ever made public, move its entries back below and regenerate. The articles
- * are already written, linked and marked up with Article JSON-LD, so that is the only step left.
+ * Pages whose canonical is the website copy (About, FAQ, Contact, the legal pages, and the
+ * articles: see withPublicCanonical in src/components/equip/program-header.tsx) are not listed
+ * either: a sitemap lists only canonical URLs, and ikanhealth.in's own sitemap carries them.
  */
 
 import { writeFileSync } from "node:fs";
-
-import { legalOrder } from "../src/lib/content/index";
 
 const ORIGIN = "https://app.ikanhealth.in";
 
 type Entry = { path: string; changefreq: string; priority: string; lastmod?: string };
 
 const staticPages: Entry[] = [
-  { path: "/about", changefreq: "monthly", priority: "0.8" },
-  { path: "/faq", changefreq: "monthly", priority: "0.7" },
-  { path: "/contact", changefreq: "monthly", priority: "0.6" },
   { path: "/support", changefreq: "monthly", priority: "0.6" },
   { path: "/login", changefreq: "yearly", priority: "0.5" },
   { path: "/signup", changefreq: "yearly", priority: "0.5" },
   { path: "/delete-account", changefreq: "yearly", priority: "0.3" },
 ];
 
-/* Taken from the app's own list rather than repeated here: a fifth legal document would
-   otherwise be published, linked and invisible to search, with nothing to catch it. */
-const legal: Entry[] = legalOrder.map((slug) => ({
-  path: `/legal/${slug}`,
-  changefreq: "yearly",
-  priority: slug === "privacy-policy" ? "0.4" : "0.3",
-}));
-
-const entries = [...staticPages, ...legal];
+const entries = staticPages;
 
 const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
