@@ -39,6 +39,11 @@ const arts: Art[] = [
   "growth",
   "earnings",
   "tracker",
+  "leak",
+  "buffer",
+  "shelter",
+  "cycle",
+  "dial",
 ];
 
 export const AllIllustrations: Story = {

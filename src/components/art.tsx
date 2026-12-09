@@ -34,6 +34,11 @@ const palettes: Record<Art, [string, string, string]> = {
   growth: ["#F3EEDF", "#D8C58E", "#6B5418"],
   earnings: ["#F4ECE6", "#DDB89C", "#7A3F22"],
   tracker: ["#EAF0FB", "#A8C0EA", "#2B5197"],
+  leak: ["#E2F0F5", "#94C4D6", "#174E66"],
+  buffer: ["#F8E9E4", "#E3B5A6", "#7E3E2E"],
+  shelter: ["#E5F0E4", "#A3CC9E", "#2F5F2C"],
+  cycle: ["#1E2B3A", "#35506A", "#F2B86B"],
+  dial: ["#E0F3EE", "#8DD3C0", "#17614F"],
 };
 
 export function Illustration({ art, className }: { art: Art; className?: string }) {
@@ -600,6 +605,139 @@ export function Illustration({ art, className }: { art: Art; className?: string 
             strokeLinejoin="round"
             strokeOpacity="0.7"
           />
+        </g>
+      ) : null}
+      {art === "leak" ? (
+        /* a bucket losing water three ways: exits, slower work and sick days */
+        <g transform="translate(0 -14)">
+          <path d="M108 58 L 212 58 L 198 156 L 122 156 Z" fill={ink} fillOpacity="0.16" />
+          <path d="M113 94 L 207 94 L 198 156 L 122 156 Z" fill={ink} fillOpacity="0.75" />
+          <path
+            d="M104 58 L 216 58"
+            stroke={ink}
+            strokeWidth="5"
+            strokeLinecap="round"
+            strokeOpacity="0.85"
+          />
+          <g fill="none" stroke={ink} strokeWidth="4" strokeLinecap="round" strokeOpacity="0.7">
+            <path d="M118 124 C 100 124, 90 132, 88 146" />
+            <path d="M202 124 C 220 124, 230 132, 232 146" />
+            <path d="M160 156 L 160 170" />
+          </g>
+          {(
+            [
+              [88, 160],
+              [232, 160],
+              [160, 184],
+            ] as const
+          ).map(([x, y], i) => (
+            <path
+              key={i}
+              d={`M${x} ${y - 10} C ${x + 6} ${y - 2}, ${x + 6} ${y + 6}, ${x} ${y + 6} C ${x - 6} ${y + 6}, ${x - 6} ${y - 2}, ${x} ${y - 10} Z`}
+              fill={ink}
+              fillOpacity="0.85"
+            />
+          ))}
+        </g>
+      ) : null}
+      {art === "buffer" ? (
+        /* rings of recovery around a steady core, and the pressure that stops at them */
+        <g>
+          {[78, 56, 34].map((r, i) => (
+            <circle
+              key={r}
+              cx="160"
+              cy="104"
+              r={r}
+              fill={ink}
+              fillOpacity={0.08 + i * 0.1}
+              stroke={ink}
+              strokeWidth="3"
+              strokeOpacity={0.3 + i * 0.2}
+            />
+          ))}
+          <circle cx="160" cy="104" r="14" fill={ink} />
+          {(
+            [
+              [44, 40],
+              [276, 52],
+              [36, 158],
+              [284, 150],
+              [160, 12],
+            ] as const
+          ).map(([x, y], i) => (
+            <circle key={i} cx={x} cy={y} r="6" fill={ink} fillOpacity="0.35" />
+          ))}
+        </g>
+      ) : null}
+      {art === "shelter" ? (
+        /* a team under one roof: the conditions the employer sets */
+        <g>
+          <path
+            d="M60 98 L 160 42 L 260 98"
+            fill="none"
+            stroke={ink}
+            strokeWidth="9"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+          />
+          {[0, 1, 2, 3, 4].map((i) => {
+            const x = 96 + i * 32;
+            return (
+              <g key={i} fill={ink} fillOpacity={0.55 + (i % 2) * 0.25}>
+                <circle cx={x} cy="120" r="9" />
+                <path
+                  d={`M${x - 12} 160 L ${x - 12} 146 C ${x - 12} 136, ${x + 12} 136, ${x + 12} 146 L ${x + 12} 160 Z`}
+                />
+              </g>
+            );
+          })}
+          <path
+            d="M70 166 L 250 166"
+            stroke={ink}
+            strokeWidth="4"
+            strokeLinecap="round"
+            strokeOpacity="0.4"
+          />
+        </g>
+      ) : null}
+      {art === "cycle" ? (
+        /* the loop between a short night and a burning-out day */
+        <g>
+          <g fill="none" stroke={mid} strokeWidth="5" strokeLinecap="round">
+            <path d="M104 72 C 130 36, 190 36, 216 72" />
+            <path d="M216 132 C 190 168, 130 168, 104 132" />
+          </g>
+          <path d="M208 60 L 220 76 L 202 78 Z" fill={mid} />
+          <path d="M112 144 L 100 128 L 118 126 Z" fill={mid} />
+          <path d="M106 80 A 23 23 0 1 0 122 112 A 18 18 0 0 1 106 80 Z" fill={ink} />
+          <path
+            d="M222 74 C 244 100, 248 116, 236 134 C 230 142, 214 142, 208 134 C 198 118, 206 98, 222 74 Z"
+            fill={ink}
+          />
+          <path
+            d="M222 108 C 230 118, 230 126, 226 132 C 222 136, 218 136, 216 132 C 212 126, 216 118, 222 108 Z"
+            fill={mid}
+          />
+        </g>
+      ) : null}
+      {art === "dial" ? (
+        /* a gauge with a manageable zone and a draining one, the needle on the good side */
+        <g fill="none" strokeLinecap="round">
+          <path
+            d="M70 156 A 90 90 0 0 1 172 67"
+            stroke={ink}
+            strokeWidth="18"
+            strokeOpacity="0.9"
+          />
+          <path
+            d="M196 72 A 90 90 0 0 1 250 156"
+            stroke={ink}
+            strokeWidth="18"
+            strokeOpacity="0.28"
+          />
+          <path d="M160 156 L 112 104" stroke={ink} strokeWidth="6" />
+          <circle cx="160" cy="156" r="12" fill={ink} stroke="none" />
         </g>
       ) : null}
       {art === "gap" ? (

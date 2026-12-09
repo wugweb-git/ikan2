@@ -64,7 +64,12 @@ export type Art =
   | "iceberg"
   | "growth"
   | "earnings"
-  | "tracker";
+  | "tracker"
+  | "leak"
+  | "buffer"
+  | "shelter"
+  | "cycle"
+  | "dial";
 
 /* What a resource is to be done with. Everything in the library is an article today; video and
  * audio are modelled here so adding one is a data change, not a rebuild. A resource with no
@@ -272,6 +277,54 @@ const library: Resource[] = [
     minutes: 6,
     art: "report",
     featured: true,
+  },
+  {
+    id: "resource-burnout-cost",
+    title: "What Does Burnout Cost a Startup? A Practical Guide for Indian Teams (2026)",
+    category: "Work-Life",
+    date: "2026-12-09",
+    minutes: 6,
+    art: "leak",
+  },
+  {
+    id: "resource-burnout-resilience",
+    title: "How to Build Resilience Against Burnout: 8 Practical Steps",
+    category: "Burnout",
+    date: "2026-12-09",
+    minutes: 5,
+    art: "buffer",
+    /* the author's closing pointer to Equip for burnout, as the programme card */
+    programme: "unburn",
+  },
+  {
+    id: "resource-employer-burnout",
+    title: "How Employers Can Prevent Employee Burnout: 8 Proven Steps",
+    category: "Work-Life",
+    date: "2026-12-09",
+    minutes: 5,
+    art: "shelter",
+  },
+  {
+    id: "resource-sleep-burnout",
+    title: "Sleep and Burnout: How Poor Sleep Fuels Exhaustion",
+    category: "Sleep",
+    date: "2026-12-09",
+    minutes: 4,
+    art: "cycle",
+    /* the author's pointer to Equip for sleep, as the programme card */
+    programme: "sleep-tight",
+  },
+  {
+    id: "resource-good-bad-stress",
+    title: "Not All Stress Is Bad. Good Stress vs. Bad Stress: How to Tell the Difference",
+    category: "Stress",
+    date: "2026-12-09",
+    minutes: 5,
+    art: "dial",
+    /* the author's two pointers: the stress questionnaire and Equip for stress */
+    assessment: "feeling-worried-and-stressed",
+    assessmentRole: "next",
+    programme: "stress-buster",
   },
   {
     id: "resource-personal-cost",
