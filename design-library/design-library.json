@@ -175,11 +175,11 @@
     ],
     "fileSource": "git",
     "git": {
-      "sha": "5eee964e1e237f1bc69e95174b5d54ac56107fac",
+      "sha": "f271523f4a0e8802835f8363f5d1fee44f27c1c0",
       "branch": "main",
       "repo": "wugweb-git/ikan2"
     },
-    "generated": "2026-12-09T08:16:31.079Z",
+    "generated": "2026-12-09T08:36:20.258Z",
     "cache": {
       "hits": 135,
       "misses": 1,
@@ -20434,14 +20434,14 @@
         "buttons": [
           {
             "tag": "IconButton",
-            "line": 246,
+            "line": 258,
             "iconOnly": false,
             "named": true,
             "position": "trailing"
           },
           {
             "tag": "IconButton",
-            "line": 253,
+            "line": 265,
             "iconOnly": false,
             "named": true,
             "position": "trailing"
@@ -122421,7 +122421,7 @@
             {
               "lib": "Local icons",
               "icon": "IconButton",
-              "line": 246,
+              "line": 258,
               "size": null,
               "strokeWidth": null,
               "colour": [],
@@ -122433,7 +122433,7 @@
             {
               "lib": "Lucide",
               "icon": "ArrowLeft",
-              "line": 251,
+              "line": 263,
               "size": 24,
               "strokeWidth": null,
               "colour": [],
@@ -122445,7 +122445,7 @@
             {
               "lib": "Local icons",
               "icon": "IconButton",
-              "line": 253,
+              "line": 265,
               "size": null,
               "strokeWidth": null,
               "colour": [],
@@ -122457,7 +122457,7 @@
             {
               "lib": "Lucide",
               "icon": "Bookmark",
-              "line": 259,
+              "line": 271,
               "size": 20,
               "strokeWidth": null,
               "colour": [
@@ -122472,7 +122472,7 @@
             {
               "lib": "Lucide",
               "icon": "Bookmark",
-              "line": 261,
+              "line": 273,
               "size": 20,
               "strokeWidth": null,
               "colour": [],
@@ -122484,7 +122484,7 @@
             {
               "lib": "Lucide",
               "icon": "UserRound",
-              "line": 282,
+              "line": 294,
               "size": 16,
               "strokeWidth": null,
               "colour": [],
@@ -122496,7 +122496,7 @@
             {
               "lib": "Lucide",
               "icon": "CalendarDays",
-              "line": 286,
+              "line": 298,
               "size": 16,
               "strokeWidth": null,
               "colour": [],
@@ -122508,7 +122508,7 @@
             {
               "lib": "Icon component",
               "icon": "icon",
-              "line": 291,
+              "line": 303,
               "size": 16,
               "strokeWidth": null,
               "colour": [],
@@ -122520,7 +122520,7 @@
             {
               "lib": "Lucide",
               "icon": "Clock3",
-              "line": 296,
+              "line": 308,
               "size": 16,
               "strokeWidth": null,
               "colour": [],
@@ -122533,14 +122533,14 @@
           "buttons": [
             {
               "tag": "IconButton",
-              "line": 246,
+              "line": 258,
               "iconOnly": false,
               "named": true,
               "position": "trailing"
             },
             {
               "tag": "IconButton",
-              "line": 253,
+              "line": 265,
               "iconOnly": false,
               "named": true,
               "position": "trailing"
