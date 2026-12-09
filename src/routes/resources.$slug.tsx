@@ -52,10 +52,13 @@ export const Route = createFileRoute("/resources/$slug")({
     const a = loaderData ? articles[loaderData.id] : undefined;
     if (!r) return { meta: [{ title: "Article — iKAN" }] };
     const url = `https://app.ikanhealth.in/resources/${slugOf(r)}`;
+    /* The same article, word for word, is public on the website under the same slug, while the
+     * app copy needs sign-in: point search engines at the public one so it is the one indexed. */
+    const publicUrl = `https://ikanhealth.in/resources/${slugOf(r)}/`;
     const faq = faqOf(a?.html);
     const description = a?.description || r.title;
     return {
-      ...pageMeta(r.title, description, `/resources/${slugOf(r)}`),
+      ...withPublicCanonical(pageMeta(r.title, description, `/resources/${slugOf(r)}`), publicUrl),
       scripts: [
         jsonLd({
           "@context": "https://schema.org",
@@ -89,6 +92,15 @@ export const Route = createFileRoute("/resources/$slug")({
     };
   },
   component: ArticlePage,
+});
+
+/** Swaps the app's canonical and og:url for the website's address of the same article. */
+const withPublicCanonical = (head: ReturnType<typeof pageMeta>, href: string) => ({
+  ...head,
+  meta: head.meta.map((m) =>
+    "property" in m && m.property === "og:url" ? { ...m, content: href } : m,
+  ),
+  links: [{ rel: "canonical", href }],
 });
 
 /** The questions and answers under an article's "Frequently asked questions" heading: each h3 is
