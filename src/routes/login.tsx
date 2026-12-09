@@ -18,7 +18,7 @@ type Search = { redirect?: string };
 export const Route = createFileRoute("/login")({
   validateSearch: (s: Record<string, unknown>): Search =>
     typeof s["redirect"] === "string" ? { redirect: s["redirect"] } : {},
-  head: () => pageMeta("Sign in", "Sign in to continue your mental health journey."),
+  head: () => pageMeta("Sign in", "Sign in to continue your mental health journey.", "/login"),
   component: LoginPage,
 });
 

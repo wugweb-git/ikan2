@@ -8,6 +8,7 @@ export const Route = createFileRoute("/support")({
     pageMeta(
       "Get support now",
       "Free, confidential crisis helplines in India, available when you need to talk to someone.",
+      "/support",
     ),
   component: SupportPage,
 });
@@ -39,6 +40,7 @@ function SupportPage() {
       <ProgramHeader back={<BackLink to="/" />} title="Get support now" />
 
       <section className="px-5">
+        <h1 className="sr-only">Get support now</h1>
         <a
           href="tel:112"
           className="tile flex items-center gap-4 rounded-[24px] bg-alert p-5 text-alert-foreground"
