@@ -2,7 +2,7 @@
   "meta": {
     "generator": "design-library@1.0.0",
     "root": "ikan2",
-    "filesScanned": 460,
+    "filesScanned": 462,
     "warnings": [],
     "sources": [
       {
@@ -175,11 +175,11 @@
     ],
     "fileSource": "git",
     "git": {
-      "sha": "e086807df680e4c885ae6d25b2dbc33dd001e949",
+      "sha": "5eee964e1e237f1bc69e95174b5d54ac56107fac",
       "branch": "main",
       "repo": "wugweb-git/ikan2"
     },
-    "generated": "2026-12-09T08:01:33.967Z",
+    "generated": "2026-12-09T08:16:31.079Z",
     "cache": {
       "hits": 135,
       "misses": 1,
@@ -149283,14 +149283,14 @@
       },
       {
         "file": "src/routes/__root.tsx",
-        "line": 49,
+        "line": 50,
         "component": "SITE_URL",
         "value": "#FBFBFD",
         "suggest": null
       },
       {
         "file": "src/routes/__root.tsx",
-        "line": 56,
+        "line": 57,
         "component": "SITE_URL",
         "value": "#151515",
         "suggest": null
