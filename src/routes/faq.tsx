@@ -1,7 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useState } from "react";
 import { InfoShell } from "@/components/info-shell";
-import { pageMeta } from "@/components/equip/program-header";
+import { pageMeta, withPublicCanonical } from "@/components/equip/program-header";
 import { cn } from "@/lib/utils";
 import { faqPage as f } from "@/lib/content";
 import { Disclosure, DisclosureGroup } from "@/components/kit/disclosure";
@@ -9,11 +9,14 @@ import { SearchField } from "@/components/kit/search-field";
 
 export const Route = createFileRoute("/faq")({
   head: () =>
-    pageMeta(f.heroTitle, f.heroSubtitle, "/faq", [
-      "iKAN FAQ",
-      "mental health app privacy",
-      "how iKAN assessments work",
-    ]),
+    withPublicCanonical(
+      pageMeta(f.heroTitle, f.heroSubtitle, "/faq", [
+        "iKAN FAQ",
+        "mental health app privacy",
+        "how iKAN assessments work",
+      ]),
+      "/faq/",
+    ),
   component: FaqPage,
 });
 

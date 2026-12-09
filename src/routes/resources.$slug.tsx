@@ -21,7 +21,7 @@ import { SupportCard } from "@/components/support-card";
 import { ProgrammeCard } from "@/components/equip/programme-card";
 import { ResourceRow } from "@/components/resource-card";
 import { accentStyle, IconButton, stateLayer } from "@/components/equip/m3";
-import { jsonLd, pageMeta } from "@/components/equip/program-header";
+import { jsonLd, pageMeta, withPublicCanonical } from "@/components/equip/program-header";
 import { useHydrated } from "@/hooks/use-hydrated";
 import { cn } from "@/lib/utils";
 import { track } from "@/lib/analytics";
@@ -54,11 +54,25 @@ export const Route = createFileRoute("/resources/$slug")({
     const url = `https://app.ikanhealth.in/resources/${slugOf(r)}`;
     /* The same article, word for word, is public on the website under the same slug, while the
      * app copy needs sign-in: point search engines at the public one so it is the one indexed. */
-    const publicUrl = `https://ikanhealth.in/resources/${slugOf(r)}/`;
     const faq = faqOf(a?.html);
     const description = a?.description || r.title;
+    const cover = `https://app.ikanhealth.in/resources/covers/${slugOf(r)}.webp`;
+    const head = withPublicCanonical(
+      pageMeta(r.title, description, `/resources/${slugOf(r)}`),
+      `/resources/${slugOf(r)}/`,
+    );
     return {
-      ...withPublicCanonical(pageMeta(r.title, description, `/resources/${slugOf(r)}`), publicUrl),
+      ...head,
+      /* Shared links show the article's own cover, not the app icon. */
+      meta: head.meta.map((m) =>
+        "property" in m && m.property === "og:image"
+          ? { ...m, content: cover }
+          : "name" in m && m.name === "twitter:image"
+            ? { ...m, content: cover }
+            : "name" in m && m.name === "twitter:card"
+              ? { ...m, content: "summary_large_image" }
+              : m,
+      ),
       scripts: [
         jsonLd({
           "@context": "https://schema.org",
@@ -72,6 +86,7 @@ export const Route = createFileRoute("/resources/$slug")({
           ...(r.src ? { contentUrl: r.src, duration: `PT${r.minutes}M` } : {}),
           articleSection: r.category,
           inLanguage: "en-IN",
+          image: cover,
           mainEntityOfPage: { "@type": "WebPage", "@id": url },
           author: { "@type": "Organization", name: "iKAN" },
           publisher: {
@@ -95,13 +110,6 @@ export const Route = createFileRoute("/resources/$slug")({
 });
 
 /** Swaps the app's canonical and og:url for the website's address of the same article. */
-const withPublicCanonical = (head: ReturnType<typeof pageMeta>, href: string) => ({
-  ...head,
-  meta: head.meta.map((m) =>
-    "property" in m && m.property === "og:url" ? { ...m, content: href } : m,
-  ),
-  links: [{ rel: "canonical", href }],
-});
 
 /** The questions and answers under an article's "Frequently asked questions" heading: each h3 is
  * a question, and the paragraphs under it, as plain text, are its answer. */

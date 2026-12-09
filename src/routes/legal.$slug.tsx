@@ -1,6 +1,6 @@
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { InfoShell } from "@/components/info-shell";
-import { pageMeta } from "@/components/equip/program-header";
+import { pageMeta, withPublicCanonical } from "@/components/equip/program-header";
 import { cn } from "@/lib/utils";
 import { legalOrder, legalPages, type LegalSlug } from "@/lib/content";
 
@@ -11,10 +11,23 @@ export const Route = createFileRoute("/legal/$slug")({
   },
   head: ({ loaderData }) => {
     const p = loaderData ? legalPages[loaderData.slug] : undefined;
-    return p ? pageMeta(p.title, p.subtitle || p.title) : { meta: [{ title: "Legal — iKAN" }] };
+    return p && loaderData
+      ? withPublicCanonical(
+          pageMeta(p.title, p.subtitle || p.title, `/legal/${loaderData.slug}`),
+          websiteLegalPath[loaderData.slug],
+        )
+      : { meta: [{ title: "Legal — iKAN" }] };
   },
   component: LegalPage,
 });
+
+/** Where each legal page lives on the website. */
+const websiteLegalPath: Record<LegalSlug, string> = {
+  terms: "/terms-of-use/",
+  "privacy-policy": "/privacy-policy/",
+  "cancellation-policy": "/cancellation-policy/",
+  "return-policy": "/return-policy/",
+};
 
 function LegalPage() {
   const { slug } = Route.useLoaderData();

@@ -3,7 +3,7 @@ import { useState } from "react";
 import { Check, Mail, Phone, ShieldAlert } from "lucide-react";
 import { InfoShell } from "@/components/info-shell";
 import { Illustration } from "@/components/art";
-import { pageMeta } from "@/components/equip/program-header";
+import { pageMeta, withPublicCanonical } from "@/components/equip/program-header";
 import { Field, FormError, PrimaryButton } from "@/components/auth-ui";
 import { useAuth, displayName, supabase } from "@/lib/auth";
 import { contactPage as c } from "@/lib/content";
@@ -13,11 +13,14 @@ import * as v from "@/lib/validate";
 
 export const Route = createFileRoute("/contact")({
   head: () =>
-    pageMeta("Contact us", c.heroSubtitle, "/contact", [
-      "contact iKAN Health",
-      "mental health support India",
-      "workplace wellbeing pilot",
-    ]),
+    withPublicCanonical(
+      pageMeta("Contact us", c.heroSubtitle, "/contact", [
+        "contact iKAN Health",
+        "mental health support India",
+        "workplace wellbeing pilot",
+      ]),
+      "/contact-us/",
+    ),
   component: ContactPage,
 });
 

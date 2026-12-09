@@ -85,3 +85,16 @@ export const jsonLd = (data: Record<string, unknown>) => ({
   type: "application/ld+json",
   children: JSON.stringify(data),
 });
+
+/** The public website (ikanhealth.in) is the indexed home of pages the app shares with it: articles,
+ * About, FAQ, Contact and the legal pages. Their app copies name the website page as canonical. */
+export const withPublicCanonical = (head: ReturnType<typeof pageMeta>, websitePath: string) => {
+  const href = `https://ikanhealth.in${websitePath}`;
+  return {
+    ...head,
+    meta: head.meta.map((m) =>
+      "property" in m && m.property === "og:url" ? { ...m, content: href } : m,
+    ),
+    links: [{ rel: "canonical", href }],
+  };
+};
