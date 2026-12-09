@@ -18,6 +18,7 @@
 // Secrets: SUPABASE_URL, SUPABASE_ANON_KEY, SUPABASE_SERVICE_ROLE_KEY (all provided by default).
 
 import { createClient } from "npm:@supabase/supabase-js@2.57.4";
+import { removeFolderObjects } from "./storage-cleanup.ts";
 
 const SUPABASE_URL = Deno.env.get("SUPABASE_URL")!;
 const ANON_KEY = Deno.env.get("SUPABASE_ANON_KEY")!;
@@ -43,13 +44,12 @@ const OWNED_TABLES = ["ikan2_user_state", "ikan2_health_daily", "ikan2_push_subs
 const AVATAR_BUCKET = "ikan2-avatars";
 
 async function deleteAvatars(userId: string): Promise<string | null> {
-  const { data, error } = await admin.storage.from(AVATAR_BUCKET).list(userId, { limit: 100 });
-  if (error) return `avatars: ${error.message}`;
-  if (!data?.length) return null;
-  const { error: rmErr } = await admin.storage
-    .from(AVATAR_BUCKET)
-    .remove(data.map((f) => `${userId}/${f.name}`));
-  return rmErr ? `avatars: ${rmErr.message}` : null;
+  const bucket = admin.storage.from(AVATAR_BUCKET);
+  return removeFolderObjects(
+    userId,
+    ({ limit, offset }) => bucket.list(userId, { limit, offset }),
+    (paths) => bucket.remove(paths),
+  );
 }
 
 Deno.serve(async (req) => {

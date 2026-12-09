@@ -5,6 +5,7 @@ import {
   HeadContent,
   Scripts,
   useRouter,
+  type ErrorComponentProps,
 } from "@tanstack/react-router";
 import { useEffect, type ReactNode } from "react";
 
@@ -22,7 +23,7 @@ import { listenForPushTaps } from "@/lib/native-push";
 import { syncStatusBar } from "@/lib/native";
 import { refreshStores } from "@/lib/storage-scope";
 
-function ErrorComponent({ error, reset }: { error: Error; reset: () => void }) {
+function ErrorComponent({ error, reset }: ErrorComponentProps) {
   console.error(error);
   useEffect(() => {
     reportLovableError(error, { boundary: "tanstack_root_error_component" });
