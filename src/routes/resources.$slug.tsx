@@ -52,6 +52,7 @@ export const Route = createFileRoute("/resources/$slug")({
     const a = loaderData ? articles[loaderData.id] : undefined;
     if (!r) return { meta: [{ title: "Article — iKAN" }] };
     const url = `https://app.ikanhealth.in/resources/${slugOf(r)}`;
+    const faq = faqOf(a?.html);
     const description = a?.description || r.title;
     return {
       ...pageMeta(r.title, description, `/resources/${slugOf(r)}`),
@@ -79,11 +80,40 @@ export const Route = createFileRoute("/resources/$slug")({
             },
           },
         }),
+        /* the article's own "Frequently asked questions" section, as FAQPage: the questions and
+         * answers are exactly the ones on the page, never written for search alone */
+        ...(faq.length
+          ? [jsonLd({ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faq })]
+          : []),
       ],
     };
   },
   component: ArticlePage,
 });
+
+/** The questions and answers under an article's "Frequently asked questions" heading: each h3 is
+ * a question, and the paragraphs under it, as plain text, are its answer. */
+const faqOf = (html?: string) => {
+  const section = html?.match(
+    /<h2>Frequently asked questions<\/h2>([\s\S]*?)(?=<h2>|<section|$)/,
+  )?.[1];
+  if (!section) return [];
+  const text = (s: string) =>
+    s
+      .replace(/<span class="sr-only">[\s\S]*?<\/span>/g, "")
+      .replace(/<[^>]+>/g, " ")
+      .replace(/&amp;/g, "&")
+      .replace(/\s+/g, " ")
+      .replace(/\s+([.,;:?!])/g, "$1")
+      .trim();
+  return [...section.matchAll(/<h3>([\s\S]*?)<\/h3>([\s\S]*?)(?=<h3>|$)/g)]
+    .map(([, q, a]) => ({
+      "@type": "Question",
+      name: text(q ?? ""),
+      acceptedAnswer: { "@type": "Answer", text: text(a ?? "") },
+    }))
+    .filter((x) => x.name && x.acceptedAnswer.text);
+};
 
 /** Topics whose articles can be named in analytics: they say nothing about the reader's health. */
 const namedTopics = new Set(["General", "Work-Life"]);

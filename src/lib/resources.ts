@@ -283,7 +283,7 @@ const library: Resource[] = [
     title: "What Does Burnout Cost a Startup? A Practical Guide for Indian Teams (2026)",
     category: "Work-Life",
     date: "2026-12-09",
-    minutes: 6,
+    minutes: 8,
     art: "leak",
   },
   {
@@ -306,7 +306,7 @@ const library: Resource[] = [
   },
   {
     id: "resource-sleep-burnout",
-    title: "Sleep and Burnout: How Poor Sleep Fuels Exhaustion",
+    title: "Sleep and Burnout: Breaking the Cycle of Poor Sleep and Exhaustion",
     category: "Sleep",
     date: "2026-12-09",
     minutes: 4,
