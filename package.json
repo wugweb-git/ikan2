@@ -15,13 +15,14 @@
     "build:storybook": "storybook build",
     "sitemap": "bun run scripts/gen-sitemap.ts",
     "check:safelist": "node scripts/check-safelist.mjs",
-    "design-library": "node scripts/design-library/build-model.mjs",
-    "design-library:strict": "node scripts/design-library/build-model.mjs --strict",
-    "design-library:test": "node scripts/design-library/test.mjs",
-    "design-library:baseline": "node scripts/design-library/build-model.mjs --update-baseline",
-    "design-library:restore": "node scripts/design-library/build-model.mjs --restore",
-    "design-library:tune": "node scripts/design-library/tune.mjs",
-    "design-library:doctor": "node scripts/design-library/doctor.mjs"
+    "design-library": "npx -y https://github.com/wugweb-git/tokenweb/releases/latest/download/design-library-kit.tgz scan",
+    "design-library:strict": "npx -y https://github.com/wugweb-git/tokenweb/releases/latest/download/design-library-kit.tgz scan --strict",
+    "design-library:test": "npx -y https://github.com/wugweb-git/tokenweb/releases/latest/download/design-library-kit.tgz test",
+    "design-library:baseline": "npx -y https://github.com/wugweb-git/tokenweb/releases/latest/download/design-library-kit.tgz scan --update-baseline",
+    "design-library:restore": "npx -y https://github.com/wugweb-git/tokenweb/releases/latest/download/design-library-kit.tgz scan --restore",
+    "design-library:tune": "npx -y https://github.com/wugweb-git/tokenweb/releases/latest/download/design-library-kit.tgz tune",
+    "design-library:doctor": "npx -y https://github.com/wugweb-git/tokenweb/releases/latest/download/design-library-kit.tgz doctor",
+    "design-library:hosts": "npx -y https://github.com/wugweb-git/tokenweb/releases/latest/download/design-library-kit.tgz hosts"
   },
   "overrides": {
     "rolldown": "1.2.1"
