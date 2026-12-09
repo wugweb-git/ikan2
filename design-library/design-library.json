@@ -2,7 +2,7 @@
   "meta": {
     "generator": "design-library@1.0.0",
     "root": "ikan2",
-    "filesScanned": 460,
+    "filesScanned": 462,
     "warnings": [],
     "sources": [
       {
@@ -175,11 +175,11 @@
     ],
     "fileSource": "git",
     "git": {
-      "sha": "e19b1251561ebec76348ac712be35d4ca5cbf988",
+      "sha": "5eee964e1e237f1bc69e95174b5d54ac56107fac",
       "branch": "main",
       "repo": "wugweb-git/ikan2"
     },
-    "generated": "2026-12-09T07:38:09.184Z",
+    "generated": "2026-12-09T08:16:31.079Z",
     "cache": {
       "hits": 135,
       "misses": 1,
@@ -20434,14 +20434,14 @@
         "buttons": [
           {
             "tag": "IconButton",
-            "line": 216,
+            "line": 246,
             "iconOnly": false,
             "named": true,
             "position": "trailing"
           },
           {
             "tag": "IconButton",
-            "line": 223,
+            "line": 253,
             "iconOnly": false,
             "named": true,
             "position": "trailing"
@@ -120020,6 +120020,7 @@
         "defaults": {},
         "stories": [],
         "twClasses": [
+          "sr-only",
           "relative",
           "h-60",
           "overflow-hidden",
@@ -122130,6 +122131,11 @@
         "tw": {
           "base": [
             {
+              "class": "sr-only",
+              "token": null,
+              "prop": "sr"
+            },
+            {
               "class": "relative",
               "token": null,
               "prop": "relative"
@@ -122415,7 +122421,7 @@
             {
               "lib": "Local icons",
               "icon": "IconButton",
-              "line": 216,
+              "line": 246,
               "size": null,
               "strokeWidth": null,
               "colour": [],
@@ -122427,7 +122433,7 @@
             {
               "lib": "Lucide",
               "icon": "ArrowLeft",
-              "line": 221,
+              "line": 251,
               "size": 24,
               "strokeWidth": null,
               "colour": [],
@@ -122439,7 +122445,7 @@
             {
               "lib": "Local icons",
               "icon": "IconButton",
-              "line": 223,
+              "line": 253,
               "size": null,
               "strokeWidth": null,
               "colour": [],
@@ -122451,7 +122457,7 @@
             {
               "lib": "Lucide",
               "icon": "Bookmark",
-              "line": 229,
+              "line": 259,
               "size": 20,
               "strokeWidth": null,
               "colour": [
@@ -122466,7 +122472,7 @@
             {
               "lib": "Lucide",
               "icon": "Bookmark",
-              "line": 231,
+              "line": 261,
               "size": 20,
               "strokeWidth": null,
               "colour": [],
@@ -122478,7 +122484,7 @@
             {
               "lib": "Lucide",
               "icon": "UserRound",
-              "line": 252,
+              "line": 282,
               "size": 16,
               "strokeWidth": null,
               "colour": [],
@@ -122490,7 +122496,7 @@
             {
               "lib": "Lucide",
               "icon": "CalendarDays",
-              "line": 256,
+              "line": 286,
               "size": 16,
               "strokeWidth": null,
               "colour": [],
@@ -122502,7 +122508,7 @@
             {
               "lib": "Icon component",
               "icon": "icon",
-              "line": 261,
+              "line": 291,
               "size": 16,
               "strokeWidth": null,
               "colour": [],
@@ -122514,7 +122520,7 @@
             {
               "lib": "Lucide",
               "icon": "Clock3",
-              "line": 266,
+              "line": 296,
               "size": 16,
               "strokeWidth": null,
               "colour": [],
@@ -122527,14 +122533,14 @@
           "buttons": [
             {
               "tag": "IconButton",
-              "line": 216,
+              "line": 246,
               "iconOnly": false,
               "named": true,
               "position": "trailing"
             },
             {
               "tag": "IconButton",
-              "line": 223,
+              "line": 253,
               "iconOnly": false,
               "named": true,
               "position": "trailing"
@@ -149277,14 +149283,14 @@
       },
       {
         "file": "src/routes/__root.tsx",
-        "line": 49,
+        "line": 50,
         "component": "SITE_URL",
         "value": "#FBFBFD",
         "suggest": null
       },
       {
         "file": "src/routes/__root.tsx",
-        "line": 56,
+        "line": 57,
         "component": "SITE_URL",
         "value": "#151515",
         "suggest": null
