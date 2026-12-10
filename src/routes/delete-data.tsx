@@ -8,7 +8,7 @@ export const Route = createFileRoute("/delete-data")({
   head: () =>
     pageMeta(
       "Delete your user data",
-      "Delete specific iKAN user data and content without deleting your account.",
+      "Delete specific iKAN data and keep your account: remove synced Health Connect steps and sleep, or ask us to erase journal entries, assessments or progress.",
       "/delete-data",
     ),
   component: DeleteDataPage,
