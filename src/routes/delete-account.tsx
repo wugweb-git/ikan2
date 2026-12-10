@@ -21,7 +21,7 @@ export const Route = createFileRoute("/delete-account")({
   head: () =>
     pageMeta(
       "Delete your account",
-      "Permanently delete your iKAN account and everything saved with it.",
+      "Permanently delete your iKAN account and everything saved with it: your mood journal, assessment answers and scores, program progress and your profile.",
       "/delete-account",
     ),
   component: DeleteAccountPage,

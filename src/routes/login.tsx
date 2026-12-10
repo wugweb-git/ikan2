@@ -18,7 +18,12 @@ type Search = { redirect?: string };
 export const Route = createFileRoute("/login")({
   validateSearch: (s: Record<string, unknown>): Search =>
     typeof s["redirect"] === "string" ? { redirect: s["redirect"] } : {},
-  head: () => pageMeta("Sign in", "Sign in to continue your mental health journey.", "/login"),
+  head: () =>
+    pageMeta(
+      "Sign in",
+      "Sign in to iKAN to continue your mental health journey: your mood journal, assessment results and Equip programs, with email, Google, LinkedIn or phone.",
+      "/login",
+    ),
   component: LoginPage,
 });
 

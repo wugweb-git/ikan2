@@ -1,0 +1,53 @@
+{
+  "origin": "https://app.ikanhealth.in",
+  "pages": [
+    {
+      "path": "/support",
+      "sitemap": true
+    },
+    {
+      "path": "/login",
+      "sitemap": true
+    },
+    {
+      "path": "/signup",
+      "sitemap": true
+    },
+    {
+      "path": "/delete-account",
+      "sitemap": true
+    },
+    {
+      "path": "/about",
+      "sitemap": false
+    },
+    {
+      "path": "/faq",
+      "sitemap": false
+    },
+    {
+      "path": "/contact",
+      "sitemap": false
+    },
+    {
+      "path": "/legal/terms",
+      "sitemap": false
+    },
+    {
+      "path": "/legal/privacy-policy",
+      "sitemap": false
+    },
+    {
+      "path": "/legal/cancellation-policy",
+      "sitemap": false
+    },
+    {
+      "path": "/legal/return-policy",
+      "sitemap": false
+    },
+    {
+      "path": "/delete-data",
+      "sitemap": false
+    }
+  ]
+}

@@ -18,7 +18,7 @@ export const Route = createFileRoute("/signup")({
   head: () =>
     pageMeta(
       "Create your account",
-      "Join iKAN to take assessments, follow programs and track how you feel.",
+      "Create your iKAN account to take mental health assessments, follow Equip programs for sleep, stress and anxiety, and track how you feel from day to day.",
       "/signup",
     ),
   component: SignupPage,

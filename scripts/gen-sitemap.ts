@@ -16,6 +16,8 @@
 
 import { writeFileSync } from "node:fs";
 
+import { legalOrder } from "../src/lib/content/index";
+
 const ORIGIN = "https://app.ikanhealth.in";
 
 type Entry = { path: string; changefreq: string; priority: string; lastmod?: string };
@@ -44,3 +46,27 @@ ${entries
 
 writeFileSync(new URL("../public/sitemap.xml", import.meta.url), xml);
 console.log(`sitemap.xml: ${entries.length} urls`);
+
+/* The page registry on ikanhealth.in (Ikan_Page_Registry in the WordPress theme) reads this list
+ * once a day: every page a signed-out visitor can load, and whether it belongs in a sitemap. It
+ * fetches each page itself for its title, description and canonical, so nothing here repeats
+ * them. Pages that hand their canonical to the website copy are listed with sitemap: false. */
+const notInSitemap = [
+  "/about",
+  "/faq",
+  "/contact",
+  ...legalOrder.map((slug) => `/legal/${slug}`),
+  "/delete-data",
+];
+const registry = {
+  origin: ORIGIN,
+  pages: [
+    ...entries.map((e) => ({ path: e.path, sitemap: true })),
+    ...notInSitemap.map((path) => ({ path, sitemap: false })),
+  ],
+};
+writeFileSync(
+  new URL("../public/registry.json", import.meta.url),
+  JSON.stringify(registry, null, 2) + "\n",
+);
+console.log(`registry.json: ${registry.pages.length} pages`);

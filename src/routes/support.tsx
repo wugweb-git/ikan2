@@ -7,7 +7,7 @@ export const Route = createFileRoute("/support")({
   head: () =>
     pageMeta(
       "Get support now",
-      "Free, confidential crisis helplines in India, available when you need to talk to someone.",
+      "Free, confidential crisis helplines in India when you need to talk to someone now: Tele-MANAS on 14416, AASRA and the Vandrevala Foundation.",
       "/support",
     ),
   component: SupportPage,
