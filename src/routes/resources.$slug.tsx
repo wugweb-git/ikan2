@@ -26,7 +26,7 @@ import { useHydrated } from "@/hooks/use-hydrated";
 import { cn } from "@/lib/utils";
 import { track } from "@/lib/analytics";
 import { getAssessment } from "@/lib/assessment/instruments";
-import { articles } from "@/lib/content";
+import { getArticle } from "@/lib/content/live";
 import {
   getResource,
   getResourceBySlug,
@@ -40,16 +40,20 @@ import {
 } from "@/lib/resources";
 
 export const Route = createFileRoute("/resources/$slug")({
-  loader: ({ params }) => {
+  loader: async ({ params }) => {
     const r = getResourceBySlug(params.slug);
+    if (!r) throw notFound();
+    /* The text is written in WordPress, under the same slug; the bundled copy if the site cannot
+     * be reached (see lib/content/live). */
+    const article = await getArticle({ data: { id: r.id, slug: slugOf(r) } });
     /* an article needs its text; a video or audio post only needs something to play, and its
      * text, if it has any, is the transcript under the player */
-    if (!r || !(articles[r.id] || r.src)) throw notFound();
-    return { id: r.id };
+    if (!(article || r.src)) throw notFound();
+    return { id: r.id, article };
   },
   head: ({ loaderData }) => {
     const r = loaderData ? getResource(loaderData.id) : undefined;
-    const a = loaderData ? articles[loaderData.id] : undefined;
+    const a = loaderData?.article ?? undefined;
     if (!r) return { meta: [{ title: "Article — iKAN" }] };
     const url = `https://app.ikanhealth.in/resources/${slugOf(r)}`;
     /* The same article, word for word, is public on the website under the same slug, while the
@@ -146,9 +150,8 @@ const dateLabel = (d: string) =>
   });
 
 function ArticlePage() {
-  const { id } = Route.useLoaderData();
+  const { id, article } = Route.useLoaderData();
   const r = getResource(id)!;
-  const article = articles[id];
   const navigate = useNavigate();
   const hydrated = useHydrated();
   const store = useResourceStore();

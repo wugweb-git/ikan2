@@ -1,0 +1,56 @@
+# Refreshes the app's backup copy of the content written in WordPress (ikanhealth.in).
+#
+# The app loads About, FAQ, Contact, the legal pages and the article text from WordPress when a
+# page opens (src/lib/content/live.ts). If the site cannot be reached it shows the bundled copy in
+# src/lib/content/*.json instead. This keeps that copy current: once a day, and on demand, it runs
+# `bun run sync:wp`, checks the result against the resource house rules, and commits it to main
+# if anything changed. The sync script refuses to write an incomplete reply, so a bad day on the
+# website never empties the backup.
+
+name: Content sync from WordPress
+
+on:
+  schedule:
+    - cron: '41 1 * * *'        # daily, 01:41 UTC (07:11 IST)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: content-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: latest
+
+      - name: Install
+        run: bun install --frozen-lockfile
+
+      - name: Pull from WordPress
+        run: bun run sync:wp
+
+      - name: Resources follow the house rules
+        run: bun scripts/check-resources.ts
+
+      - name: Commit if changed
+        run: |
+          if git diff --quiet -- src/lib/content; then
+            echo "Backup copy already matches WordPress."
+            exit 0
+          fi
+          git config user.name "ikan-content-sync[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/lib/content/pages.json src/lib/content/articles.json
+          git commit -m "chore(content): refresh backup copy from WordPress"
+          git push origin HEAD:main

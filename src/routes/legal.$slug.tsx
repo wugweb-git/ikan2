@@ -3,14 +3,17 @@ import { InfoShell } from "@/components/info-shell";
 import { pageMeta, withPublicCanonical } from "@/components/equip/program-header";
 import { cn } from "@/lib/utils";
 import { legalOrder, legalPages, type LegalSlug } from "@/lib/content";
+import { getLegal } from "@/lib/content/live";
 
 export const Route = createFileRoute("/legal/$slug")({
-  loader: ({ params }) => {
+  /* Written in WordPress; the bundled copy if the site cannot be reached (see lib/content/live). */
+  loader: async ({ params }) => {
     if (!(params.slug in legalPages)) throw notFound();
-    return { slug: params.slug as LegalSlug };
+    const slug = params.slug as LegalSlug;
+    return { slug, page: await getLegal({ data: slug }) };
   },
   head: ({ loaderData }) => {
-    const p = loaderData ? legalPages[loaderData.slug] : undefined;
+    const p = loaderData?.page;
     return p && loaderData
       ? withPublicCanonical(
           pageMeta(p.title, p.subtitle || p.title, `/legal/${loaderData.slug}`),
@@ -30,8 +33,7 @@ const websiteLegalPath: Record<LegalSlug, string> = {
 };
 
 function LegalPage() {
-  const { slug } = Route.useLoaderData();
-  const page = legalPages[slug];
+  const { slug, page } = Route.useLoaderData();
 
   return (
     <InfoShell wide>

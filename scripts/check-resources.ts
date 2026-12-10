@@ -178,6 +178,8 @@ const walk = (n: Node, f: (n: Node, parent: Node) => void) =>
     }
   });
 const firstEl = (n: Node) => n.kids.find((k): k is Node => typeof k !== "string");
+const WP_MEDIA =
+  /^https:\/\/ikanhealth\.in\/wp-content\/uploads\/[\w/.-]+\.(webp|png|jpe?g|gif|svg)$/;
 const looksLikeAddress = (s: string) =>
   /^(https?:\/\/|www\.)|^[a-z0-9-]+(\.[a-z0-9-]+)+(\/\S*)?$/i.test(s.trim());
 
@@ -233,7 +235,9 @@ for (const r of resources) {
     if (n.tag === "a") {
       const href = n.attrs.href ?? "";
       const label = inner(n).replace(/\s*\(opens in a new tab\)\s*$/, "");
-      if (/^https?:/.test(href)) {
+      if (WP_MEDIA.test(href)) {
+        /* a picture's link to itself, in the website's media library (checked under figure) */
+      } else if (/^https?:/.test(href)) {
         if (n.attrs.target !== "_blank" || n.attrs.rel !== "noopener noreferrer")
           fail(where, `external link without target/rel: ${href}`);
         if (!/\(opens in a new tab\)/.test(inner(n)))
@@ -274,7 +278,10 @@ for (const r of resources) {
           const src = img.attrs.src ?? "";
           if (link.attrs.href !== src)
             fail(where, `picture links somewhere other than itself: ${src}`);
-          if (!existsSync(join(root, "public", src))) fail(where, `missing file public${src}`);
+          /* Pictures live in the website's media library (WordPress is where articles are
+           * written); an older bundled copy may still point at public/. */
+          if (!WP_MEDIA.test(src) && !existsSync(join(root, "public", src)))
+            fail(where, `missing file public${src}`);
           for (const k of ["width", "height", "alt"])
             if (!img.attrs[k]) fail(where, `picture ${src} has no ${k}`);
           if (img.attrs.loading !== "lazy") fail(where, `picture ${src} is not loading="lazy"`);

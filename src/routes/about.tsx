@@ -12,10 +12,13 @@ import {
 import { InfoShell } from "@/components/info-shell";
 import { Avatar, Illustration } from "@/components/art";
 import { pageMeta, withPublicCanonical } from "@/components/equip/program-header";
-import { aboutPage as a, unmark } from "@/lib/content";
+import { aboutPage, unmark } from "@/lib/content";
+import { getAbout } from "@/lib/content/live";
 
 export const Route = createFileRoute("/about")({
-  head: () =>
+  /* Written in WordPress; the bundled copy if the site cannot be reached (see lib/content/live). */
+  loader: () => getAbout(),
+  head: ({ loaderData: a = aboutPage }) =>
     withPublicCanonical(
       pageMeta("About iKAN", a.hero.subtitle, "/about", [
         "iKAN Health",
@@ -46,6 +49,7 @@ const initialsOf = (name: string) =>
     .slice(0, 2);
 
 function AboutPage() {
+  const a = Route.useLoaderData();
   return (
     <InfoShell wide>
       <header className="px-5">

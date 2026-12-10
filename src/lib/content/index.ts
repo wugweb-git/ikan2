@@ -1,12 +1,12 @@
 import articlesJson from "./articles.json";
 import pagesJson from "./pages.json";
 
-/* Copied once from ikanhealth.in so app.ikanhealth.in never has to send people there.
- * - articles.json: the ten published articles from the live library API (13 Sep 2026), Word
- *   markup stripped to plain HTML. Word-for-word; checked by comparing the text before and after.
- * - pages.json: About, FAQ, Contact and the four legal pages, from the site's built-in page
- *   content (src/utils/cms-defaults.ts), which is what the live site renders. "How it works" and
- *   "Who is it for" are copied from the live About page. */
+/* The backup copy of what is written in WordPress (ikanhealth.in), which is the source.
+ * Pages load the live content through lib/content/live.ts and fall back to these files when the
+ * website cannot be reached. Do not edit them by hand: change the content in WordPress and run
+ * `bun run sync:wp` (the content-sync workflow does this daily).
+ * - articles.json: each article's text, keyed by resource id, from the website post of the same slug.
+ * - pages.json: About, FAQ and Contact (the page data box on each page) and the four legal pages. */
 
 export type Article = { author: string; description: string; html: string };
 export const articles = articlesJson as Record<string, Article>;

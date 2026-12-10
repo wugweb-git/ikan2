@@ -11,6 +11,7 @@
     "lint": "eslint . && node scripts/check-safelist.mjs",
     "format": "prettier --write .",
     "check:resources": "bun scripts/check-resources.ts",
+    "sync:wp": "bun scripts/sync-wp.ts",
     "storybook": "storybook dev -p 6006",
     "build:storybook": "storybook build",
     "sitemap": "bun run scripts/gen-sitemap.ts",

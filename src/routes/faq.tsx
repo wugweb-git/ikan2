@@ -3,12 +3,15 @@ import { useState } from "react";
 import { InfoShell } from "@/components/info-shell";
 import { pageMeta, withPublicCanonical } from "@/components/equip/program-header";
 import { cn } from "@/lib/utils";
-import { faqPage as f } from "@/lib/content";
+import { faqPage } from "@/lib/content";
+import { getFaq } from "@/lib/content/live";
 import { Disclosure, DisclosureGroup } from "@/components/kit/disclosure";
 import { SearchField } from "@/components/kit/search-field";
 
 export const Route = createFileRoute("/faq")({
-  head: () =>
+  /* Written in WordPress; the bundled copy if the site cannot be reached (see lib/content/live). */
+  loader: () => getFaq(),
+  head: ({ loaderData: f = faqPage }) =>
     withPublicCanonical(
       pageMeta(f.heroTitle, f.heroSubtitle, "/faq", [
         "iKAN FAQ",
@@ -21,6 +24,7 @@ export const Route = createFileRoute("/faq")({
 });
 
 function FaqPage() {
+  const f = Route.useLoaderData();
   const [query, setQuery] = useState("");
   const [category, setCategory] = useState<string>("all");
   const q = query.trim().toLowerCase();

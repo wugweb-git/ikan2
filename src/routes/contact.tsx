@@ -6,13 +6,16 @@ import { Illustration } from "@/components/art";
 import { pageMeta, withPublicCanonical } from "@/components/equip/program-header";
 import { Field, FormError, PrimaryButton } from "@/components/auth-ui";
 import { useAuth, displayName, supabase } from "@/lib/auth";
-import { contactPage as c } from "@/lib/content";
+import { contactPage } from "@/lib/content";
+import { getContact } from "@/lib/content/live";
 import { SocialLinks } from "@/components/social-links";
 import { postToWpAdmin } from "@/lib/wp-sync";
 import * as v from "@/lib/validate";
 
 export const Route = createFileRoute("/contact")({
-  head: () =>
+  /* Written in WordPress; the bundled copy if the site cannot be reached (see lib/content/live). */
+  loader: () => getContact(),
+  head: ({ loaderData: c = contactPage }) =>
     withPublicCanonical(
       pageMeta("Contact us", c.heroSubtitle, "/contact", [
         "contact iKAN Health",
@@ -25,6 +28,7 @@ export const Route = createFileRoute("/contact")({
 });
 
 function ContactPage() {
+  const c = Route.useLoaderData();
   const { user } = useAuth();
   const [name, setName] = useState(displayName(user));
   const [email, setEmail] = useState(user?.email ?? "");
