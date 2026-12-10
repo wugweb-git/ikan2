@@ -377,9 +377,10 @@ async function push() {
         prefer: "resolution=merge-duplicates,return=minimal",
         body: items.map((i) => ({ user_id: s.uid, ...i })),
       });
-      postToWpAdmin({
-        rows: items.map((i) => ({ user_id: s.uid, key: i.key, value: i.value })),
-      });
+      postToWpAdmin(
+        { rows: items.map((i) => ({ user_id: s.uid, key: i.key, value: i.value })) },
+        token,
+      );
     }
     const after = readMeta(s.uid);
     for (const i of items)

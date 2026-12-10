@@ -160,18 +160,21 @@ export function AuthProvider({ children }: { children: ReactNode }) {
         // account that had any, so the account's own rows are the whole story now
         void startCloudSync(s.user.id, token);
         const meta = (s.user.user_metadata ?? {}) as Record<string, unknown>;
-        postToWpAdmin({
-          type: "auth_login",
-          user: {
-            id: s.user.id,
-            email: s.user.email ?? "",
-            name: String(meta["full_name"] ?? meta["name"] ?? ""),
-            phone: s.user.phone ?? "",
-            provider: String(s.user.app_metadata?.provider ?? "email"),
-            created_at: s.user.created_at,
+        postToWpAdmin(
+          {
+            type: "auth_login",
+            user: {
+              id: s.user.id,
+              email: s.user.email ?? "",
+              name: String(meta["full_name"] ?? meta["name"] ?? ""),
+              phone: s.user.phone ?? "",
+              provider: String(s.user.app_metadata?.provider ?? "email"),
+              created_at: s.user.created_at,
+            },
+            device: deviceMeta(),
           },
-          device: deviceMeta(),
-        });
+          s.access_token,
+        );
       }
     } else {
       if (getScope() !== "guest") stopCloudSync();
@@ -231,18 +234,24 @@ export function AuthProvider({ children }: { children: ReactNode }) {
       // an existing, confirmed email comes back with no identities
       if (data.user && !data.user.identities?.length)
         throw new Error(friendly("user_already_exists"));
-      postToWpAdmin({
-        type: "auth_signup",
-        user: {
-          id: data.user?.id ?? "",
-          email: email.trim(),
-          name: name.trim(),
-          phone: phone ?? "",
-          provider: "email",
-          created_at: data.user?.created_at ?? new Date().toISOString(),
-        },
-        device: deviceMeta(),
-      });
+      // Without a session yet (email still to confirm) the website can't verify the account; its
+      // WordPress user and CRM contact are made at the first sign-in instead.
+      if (data.session)
+        postToWpAdmin(
+          {
+            type: "auth_signup",
+            user: {
+              id: data.user?.id ?? "",
+              email: email.trim(),
+              name: name.trim(),
+              phone: phone ?? "",
+              provider: "email",
+              created_at: data.user?.created_at ?? new Date().toISOString(),
+            },
+            device: deviceMeta(),
+          },
+          data.session.access_token,
+        );
       return data.session ? "signedIn" : "confirm";
     },
     signInWith: async (provider) => {
