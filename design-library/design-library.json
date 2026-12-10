@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generator": "design-library@3.1.1",
+    "generator": "design-library@3.1.2",
     "root": "ikan2",
-    "filesScanned": 441,
+    "filesScanned": 442,
     "warnings": [],
     "sources": [
       {
@@ -175,11 +175,11 @@
     ],
     "fileSource": "git",
     "git": {
-      "sha": "f99cadd5f4bc5075863fad8ae7af50e0f6d2c808",
+      "sha": "d2b84e6f0bfc0ec9fae27b1f4a3d948a28cbdd77",
       "branch": "main",
       "repo": "wugweb-git/ikan2"
     },
-    "generated": "2026-12-09T14:13:18.213Z",
+    "generated": "2026-12-10T18:47:10.575Z",
     "cache": {
       "hits": 0,
       "misses": 136,
