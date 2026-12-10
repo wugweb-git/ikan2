@@ -43,6 +43,28 @@ const OWNED_TABLES = ["ikan2_user_state", "ikan2_health_daily", "ikan2_push_subs
  * deleted account's photograph stays fetchable forever by anyone who saw the link. */
 const AVATAR_BUCKET = "ikan2-avatars";
 
+/* WordPress (ikanhealth.in) is the main store for member data; Supabase is the buffer the app
+ * writes to first. The website keeps journals, assessment results, scores, programme progress,
+ * the CRM contact and a WordPress user for each account. It is cleared FIRST, with the person's
+ * own token (the website checks it with Supabase itself), and if that fails nothing here is
+ * touched: the person can retry, rather than end up with no account but their data still held. */
+const WP_DELETE_URL = "https://ikanhealth.in/wp-json/ikan/v1/account/delete";
+
+async function deleteOnWebsite(auth: string): Promise<string | null> {
+  try {
+    const res = await fetch(WP_DELETE_URL, {
+      method: "POST",
+      headers: { Authorization: auth, "Content-Type": "application/json" },
+      body: "{}",
+      signal: AbortSignal.timeout(20000),
+    });
+    if (res.ok) return null;
+    return `website: ${res.status} ${(await res.text()).slice(0, 200)}`;
+  } catch (e) {
+    return `website: ${e instanceof Error ? e.message : String(e)}`;
+  }
+}
+
 async function deleteAvatars(userId: string): Promise<string | null> {
   const bucket = admin.storage.from(AVATAR_BUCKET);
   return removeFolderObjects(
@@ -70,6 +92,16 @@ Deno.serve(async (req) => {
   const user = data?.user;
   if (error || !user)
     return new Response(JSON.stringify({ error: "Sign in again." }), { status: 401, headers });
+
+  const websiteError = await deleteOnWebsite(auth);
+  if (websiteError)
+    return new Response(
+      JSON.stringify({
+        error: "Your data on ikanhealth.in could not be removed.",
+        failed: [websiteError],
+      }),
+      { status: 502, headers },
+    );
 
   const failed: string[] = [];
   for (const table of OWNED_TABLES) {
