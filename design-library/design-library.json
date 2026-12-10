@@ -2,7 +2,7 @@
   "meta": {
     "generator": "design-library@3.1.2",
     "root": "ikan2",
-    "filesScanned": 442,
+    "filesScanned": 445,
     "warnings": [],
     "sources": [
       {
@@ -175,14 +175,14 @@
     ],
     "fileSource": "git",
     "git": {
-      "sha": "14bc4e5f83d9e296119220a0bcf5874930e460a7",
+      "sha": "8fc8a56b2ac38c372d708815ad55e5529a147524",
       "branch": "main",
       "repo": "wugweb-git/ikan2"
     },
-    "generated": "2026-12-10T19:01:56.653Z",
+    "generated": "2026-12-10T20:02:11.045Z",
     "cache": {
-      "hits": 135,
-      "misses": 1,
+      "hits": 131,
+      "misses": 5,
       "enabled": true
     },
     "largeRepo": false
@@ -20434,14 +20434,14 @@
         "buttons": [
           {
             "tag": "IconButton",
-            "line": 266,
+            "line": 269,
             "iconOnly": false,
             "named": true,
             "position": "trailing"
           },
           {
             "tag": "IconButton",
-            "line": 273,
+            "line": 276,
             "iconOnly": false,
             "named": true,
             "position": "trailing"
@@ -79504,7 +79504,7 @@
             {
               "lib": "Icon component",
               "icon": "icon",
-              "line": 96,
+              "line": 100,
               "size": 24,
               "strokeWidth": null,
               "colour": [],
@@ -79516,7 +79516,7 @@
             {
               "lib": "Icon component",
               "icon": "icon",
-              "line": 114,
+              "line": 118,
               "size": 20,
               "strokeWidth": null,
               "colour": [],
@@ -89575,7 +89575,7 @@
             {
               "lib": "Lucide",
               "icon": "ShieldAlert",
-              "line": 101,
+              "line": 105,
               "size": 24,
               "strokeWidth": null,
               "colour": [],
@@ -89587,7 +89587,7 @@
             {
               "lib": "Lucide",
               "icon": "Phone",
-              "line": 112,
+              "line": 116,
               "size": 16,
               "strokeWidth": null,
               "colour": [],
@@ -89599,7 +89599,7 @@
             {
               "lib": "Lucide",
               "icon": "Phone",
-              "line": 130,
+              "line": 134,
               "size": 20,
               "strokeWidth": null,
               "colour": [],
@@ -89611,7 +89611,7 @@
             {
               "lib": "Lucide",
               "icon": "Mail",
-              "line": 130,
+              "line": 134,
               "size": 20,
               "strokeWidth": null,
               "colour": [],
@@ -89623,7 +89623,7 @@
             {
               "lib": "Lucide",
               "icon": "Check",
-              "line": 148,
+              "line": 152,
               "size": 20,
               "strokeWidth": null,
               "colour": [],
@@ -122421,7 +122421,7 @@
             {
               "lib": "Local icons",
               "icon": "IconButton",
-              "line": 266,
+              "line": 269,
               "size": null,
               "strokeWidth": null,
               "colour": [],
@@ -122433,7 +122433,7 @@
             {
               "lib": "Lucide",
               "icon": "ArrowLeft",
-              "line": 271,
+              "line": 274,
               "size": 24,
               "strokeWidth": null,
               "colour": [],
@@ -122445,7 +122445,7 @@
             {
               "lib": "Local icons",
               "icon": "IconButton",
-              "line": 273,
+              "line": 276,
               "size": null,
               "strokeWidth": null,
               "colour": [],
@@ -122457,7 +122457,7 @@
             {
               "lib": "Lucide",
               "icon": "Bookmark",
-              "line": 279,
+              "line": 282,
               "size": 20,
               "strokeWidth": null,
               "colour": [
@@ -122472,7 +122472,7 @@
             {
               "lib": "Lucide",
               "icon": "Bookmark",
-              "line": 281,
+              "line": 284,
               "size": 20,
               "strokeWidth": null,
               "colour": [],
@@ -122484,7 +122484,7 @@
             {
               "lib": "Lucide",
               "icon": "UserRound",
-              "line": 302,
+              "line": 305,
               "size": 16,
               "strokeWidth": null,
               "colour": [],
@@ -122496,7 +122496,7 @@
             {
               "lib": "Lucide",
               "icon": "CalendarDays",
-              "line": 306,
+              "line": 309,
               "size": 16,
               "strokeWidth": null,
               "colour": [],
@@ -122508,7 +122508,7 @@
             {
               "lib": "Icon component",
               "icon": "icon",
-              "line": 311,
+              "line": 314,
               "size": 16,
               "strokeWidth": null,
               "colour": [],
@@ -122520,7 +122520,7 @@
             {
               "lib": "Lucide",
               "icon": "Clock3",
-              "line": 316,
+              "line": 319,
               "size": 16,
               "strokeWidth": null,
               "colour": [],
@@ -122533,14 +122533,14 @@
           "buttons": [
             {
               "tag": "IconButton",
-              "line": 266,
+              "line": 269,
               "iconOnly": false,
               "named": true,
               "position": "trailing"
             },
             {
               "tag": "IconButton",
-              "line": 273,
+              "line": 276,
               "iconOnly": false,
               "named": true,
               "position": "trailing"
@@ -149303,35 +149303,35 @@
       },
       {
         "file": "src/routes/about.tsx",
-        "line": 63,
+        "line": 67,
         "component": "Route",
         "value": "#2B634D",
         "suggest": null
       },
       {
         "file": "src/routes/about.tsx",
-        "line": 79,
+        "line": 83,
         "component": "Route",
         "value": "#DFF0E8",
         "suggest": null
       },
       {
         "file": "src/routes/about.tsx",
-        "line": 79,
+        "line": 83,
         "component": "Route",
         "value": "#173D2F",
         "suggest": null
       },
       {
         "file": "src/routes/about.tsx",
-        "line": 122,
+        "line": 126,
         "component": "Route",
         "value": "#2B634D",
         "suggest": null
       },
       {
         "file": "src/routes/about.tsx",
-        "line": 152,
+        "line": 156,
         "component": "Route",
         "value": "#2B634D",
         "suggest": null
@@ -149380,14 +149380,14 @@
       },
       {
         "file": "src/routes/contact.tsx",
-        "line": 143,
+        "line": 147,
         "component": "Route~routes",
         "value": "#DFF0E8",
         "suggest": null
       },
       {
         "file": "src/routes/contact.tsx",
-        "line": 143,
+        "line": 147,
         "component": "Route~routes",
         "value": "#173D2F",
         "suggest": null
