@@ -3,51 +3,108 @@
   "pages": [
     {
       "path": "/support",
-      "sitemap": true
+      "sitemap": true,
+      "file": "src/routes/support.tsx",
+      "repo": "https://github.com/wugweb-git/ikan2/blob/main/src/routes/support.tsx"
     },
     {
       "path": "/login",
-      "sitemap": true
+      "sitemap": true,
+      "file": "src/routes/login.tsx",
+      "repo": "https://github.com/wugweb-git/ikan2/blob/main/src/routes/login.tsx"
     },
     {
       "path": "/signup",
-      "sitemap": true
+      "sitemap": true,
+      "file": "src/routes/signup.tsx",
+      "repo": "https://github.com/wugweb-git/ikan2/blob/main/src/routes/signup.tsx"
     },
     {
       "path": "/delete-account",
-      "sitemap": true
+      "sitemap": true,
+      "file": "src/routes/delete-account.tsx",
+      "repo": "https://github.com/wugweb-git/ikan2/blob/main/src/routes/delete-account.tsx",
+      "website": "/delete-account/"
     },
     {
       "path": "/about",
-      "sitemap": false
+      "sitemap": false,
+      "file": "src/routes/about.tsx",
+      "repo": "https://github.com/wugweb-git/ikan2/blob/main/src/routes/about.tsx",
+      "website": "/about-us/"
     },
     {
       "path": "/faq",
-      "sitemap": false
+      "sitemap": false,
+      "file": "src/routes/faq.tsx",
+      "repo": "https://github.com/wugweb-git/ikan2/blob/main/src/routes/faq.tsx",
+      "website": "/faq/"
     },
     {
       "path": "/contact",
-      "sitemap": false
+      "sitemap": false,
+      "file": "src/routes/contact.tsx",
+      "repo": "https://github.com/wugweb-git/ikan2/blob/main/src/routes/contact.tsx",
+      "website": "/contact-us/"
     },
     {
       "path": "/legal/terms",
-      "sitemap": false
+      "sitemap": false,
+      "file": "src/routes/legal.$slug.tsx",
+      "repo": "https://github.com/wugweb-git/ikan2/blob/main/src/routes/legal.$slug.tsx",
+      "website": "/terms-of-use/"
     },
     {
       "path": "/legal/privacy-policy",
-      "sitemap": false
+      "sitemap": false,
+      "file": "src/routes/legal.$slug.tsx",
+      "repo": "https://github.com/wugweb-git/ikan2/blob/main/src/routes/legal.$slug.tsx",
+      "website": "/privacy-policy/"
     },
     {
       "path": "/legal/cancellation-policy",
-      "sitemap": false
+      "sitemap": false,
+      "file": "src/routes/legal.$slug.tsx",
+      "repo": "https://github.com/wugweb-git/ikan2/blob/main/src/routes/legal.$slug.tsx",
+      "website": "/cancellation-policy/"
     },
     {
       "path": "/legal/return-policy",
-      "sitemap": false
+      "sitemap": false,
+      "file": "src/routes/legal.$slug.tsx",
+      "repo": "https://github.com/wugweb-git/ikan2/blob/main/src/routes/legal.$slug.tsx",
+      "website": "/return-policy/"
     },
     {
       "path": "/delete-data",
-      "sitemap": false
+      "sitemap": false,
+      "file": "src/routes/delete-data.tsx",
+      "repo": "https://github.com/wugweb-git/ikan2/blob/main/src/routes/delete-data.tsx",
+      "website": "/delete-data/"
+    },
+    {
+      "path": "/phone-login",
+      "sitemap": false,
+      "file": "src/routes/phone-login.tsx",
+      "repo": "https://github.com/wugweb-git/ikan2/blob/main/src/routes/phone-login.tsx"
+    },
+    {
+      "path": "/forgot-password",
+      "sitemap": false,
+      "file": "src/routes/forgot-password.tsx",
+      "repo": "https://github.com/wugweb-git/ikan2/blob/main/src/routes/forgot-password.tsx"
+    },
+    {
+      "path": "/reset-password",
+      "sitemap": false,
+      "file": "src/routes/reset-password.tsx",
+      "repo": "https://github.com/wugweb-git/ikan2/blob/main/src/routes/reset-password.tsx"
+    },
+    {
+      "path": "/verify-email",
+      "sitemap": false,
+      "file": "src/routes/verify-email.tsx",
+      "repo": "https://github.com/wugweb-git/ikan2/blob/main/src/routes/verify-email.tsx"
     }
   ]
 }

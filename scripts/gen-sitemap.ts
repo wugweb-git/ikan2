@@ -57,12 +57,42 @@ const notInSitemap = [
   "/contact",
   ...legalOrder.map((slug) => `/legal/${slug}`),
   "/delete-data",
+  /* sign-in steps: public, but not pages anyone should land on from a search */
+  "/phone-login",
+  "/forgot-password",
+  "/reset-password",
+  "/verify-email",
 ];
+const REPO = "https://github.com/wugweb-git/ikan2/blob/main/";
+/* The route file that renders a path: /legal/terms -> src/routes/legal.$slug.tsx */
+const fileOf = (path: string) =>
+  path.startsWith("/legal/")
+    ? "src/routes/legal.$slug.tsx"
+    : `src/routes/${path.slice(1) || "index"}.tsx`;
+/* App pages whose content is written in WordPress, and the website page they mirror. */
+const websiteOf: Record<string, string> = {
+  "/about": "/about-us/",
+  "/faq": "/faq/",
+  "/contact": "/contact-us/",
+  "/legal/terms": "/terms-of-use/",
+  "/legal/privacy-policy": "/privacy-policy/",
+  "/legal/cancellation-policy": "/cancellation-policy/",
+  "/legal/return-policy": "/return-policy/",
+  "/delete-account": "/delete-account/",
+  "/delete-data": "/delete-data/",
+};
+const row = (path: string, sitemap: boolean) => ({
+  path,
+  sitemap,
+  file: fileOf(path),
+  repo: REPO + fileOf(path),
+  ...(websiteOf[path] ? { website: websiteOf[path] } : {}),
+});
 const registry = {
   origin: ORIGIN,
   pages: [
-    ...entries.map((e) => ({ path: e.path, sitemap: true })),
-    ...notInSitemap.map((path) => ({ path, sitemap: false })),
+    ...entries.map((e) => row(e.path, true)),
+    ...notInSitemap.map((path) => row(path, false)),
   ],
 };
 writeFileSync(
