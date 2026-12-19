@@ -7,6 +7,7 @@ import { accentStyle, IconButton, Snackbar, stateLayer, useSnack } from "@/compo
 import { pageMeta } from "@/components/equip/program-header";
 import { useHydrated } from "@/hooks/use-hydrated";
 import { cn } from "@/lib/utils";
+import { getResourcesList } from "@/lib/content/live";
 import {
   doneLabel,
   lengthLabel,
@@ -15,7 +16,7 @@ import {
   mediumOf,
   progressLabel,
   cardDate,
-  resources,
+  resources as bundledResources,
   slugOf,
   useResourceStore,
   type Medium,
@@ -43,6 +44,7 @@ const nothingYet: Partial<Record<Filter, string>> = {
 
 /* The filter lives in the URL: /resources?type=watch */
 export const Route = createFileRoute("/resources/")({
+  loader: () => getResourcesList(),
   validateSearch: (s: Record<string, unknown>): { type?: string } => {
     const t = typeof s["type"] === "string" ? s["type"].toLowerCase() : "";
     return filters.some((f) => f !== "All" && f.toLowerCase() === t) ? { type: t } : {};
@@ -57,6 +59,7 @@ export const Route = createFileRoute("/resources/")({
 });
 
 function ResourcesPage() {
+  const resources = Route.useLoaderData() ?? bundledResources;
   const hydrated = useHydrated();
   const store = useResourceStore();
   const snack = useSnack();

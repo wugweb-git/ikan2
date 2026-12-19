@@ -93,6 +93,92 @@ export const getLegal = createServerFn({ method: "GET" })
       : legalPages[slug];
   });
 
+import {
+  resources as bundledResources,
+  slugOf,
+  type Resource,
+  type ResourceCategory,
+} from "../resources";
+
+const RESOURCES_API = "https://ikanhealth.in/wp-json/ikan/v1/resources";
+
+type WpResourceRow = {
+  id?: string;
+  slug?: string;
+  title?: string;
+  category?: string;
+  date?: string;
+  minutes?: number;
+  medium?: string;
+  src?: string;
+  poster?: string;
+  cover_url?: string;
+  featured?: boolean;
+};
+
+/**
+ * Live resource list from WordPress (/wp-json/ikan/v1/resources), merged with
+ * bundled metadata so new posts published in WP Admin appear automatically in ikan2.
+ */
+export const getResourcesList = createServerFn({ method: "GET" }).handler(
+  async (): Promise<Resource[]> => {
+    const hit = cache.get("resources-list");
+    if (hit && Date.now() - hit.at < FRESH_MS) return hit.value as Resource[];
+    try {
+      const res = await fetch(RESOURCES_API, {
+        headers: { accept: "application/json" },
+        signal: AbortSignal.timeout(TIMEOUT_MS),
+      });
+      if (!res.ok) return (hit?.value as Resource[] | undefined) ?? bundledResources;
+      const json = (await res.json()) as { data?: WpResourceRow[] };
+      if (!Array.isArray(json?.data) || json.data.length === 0) {
+        return (hit?.value as Resource[] | undefined) ?? bundledResources;
+      }
+
+      const bySlug = new Map(bundledResources.map((r) => [slugOf(r), r]));
+      const merged: Resource[] = json.data
+        .filter((row) => row.slug && row.title)
+        .map((row) => {
+          const slug = String(row.slug);
+          const existing = bySlug.get(slug);
+          const medium =
+            row.medium === "video" || row.medium === "audio" || row.medium === "article"
+              ? row.medium
+              : existing?.medium;
+          return {
+            id: existing?.id ?? String(row.id || slug),
+            title: String(row.title),
+            category: (row.category || existing?.category || "General") as ResourceCategory,
+            date: String(row.date || existing?.date || new Date().toISOString().slice(0, 10)),
+            minutes: Number(row.minutes) || existing?.minutes || 5,
+            art: existing?.art ?? "checkup",
+            ...(medium ? { medium } : {}),
+            ...(row.src || existing?.src ? { src: String(row.src || existing?.src) } : {}),
+            ...(row.poster || row.cover_url || existing?.poster
+              ? { poster: String(row.poster || row.cover_url || existing?.poster) }
+              : {}),
+            ...((row.featured ?? existing?.featured) ? { featured: true } : {}),
+            ...(existing?.programme ? { programme: existing.programme } : {}),
+            ...(existing?.journal ? { journal: existing.journal } : {}),
+            ...(existing?.consult ? { consult: existing.consult } : {}),
+            ...(existing?.source ? { source: existing.source } : {}),
+            ...(existing?.embeddable !== undefined ? { embeddable: existing.embeddable } : {}),
+          };
+        });
+
+      const wpSlugs = new Set(merged.map((r) => slugOf(r)));
+      for (const b of bundledResources) {
+        if (!wpSlugs.has(slugOf(b))) merged.push(b);
+      }
+
+      cache.set("resources-list", { at: Date.now(), value: merged });
+      return merged;
+    } catch {
+      return (hit?.value as Resource[] | undefined) ?? bundledResources;
+    }
+  },
+);
+
 /** An article by its resource id and slug (the website post has the same slug). */
 export const getArticle = createServerFn({ method: "GET" })
   .validator((d: { id: string; slug: string }) => d)
