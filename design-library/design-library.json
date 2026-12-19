@@ -175,14 +175,14 @@
     ],
     "fileSource": "git",
     "git": {
-      "sha": "80a852a342ca97e2f1eec8a554fa72b834cf03ec",
+      "sha": "c0cd5e0cff21cb298ab9afda3ba442b079fe4fc3",
       "branch": "main",
       "repo": "wugweb-git/ikan2"
     },
-    "generated": "2026-12-14T19:35:31.394Z",
+    "generated": "2026-12-19T12:25:05.707Z",
     "cache": {
-      "hits": 136,
-      "misses": 0,
+      "hits": 134,
+      "misses": 2,
       "enabled": true
     },
     "largeRepo": false
@@ -20434,14 +20434,14 @@
         "buttons": [
           {
             "tag": "IconButton",
-            "line": 269,
+            "line": 273,
             "iconOnly": false,
             "named": true,
             "position": "trailing"
           },
           {
             "tag": "IconButton",
-            "line": 276,
+            "line": 280,
             "iconOnly": false,
             "named": true,
             "position": "trailing"
@@ -20462,21 +20462,21 @@
         "buttons": [
           {
             "tag": "button",
-            "line": 190,
+            "line": 193,
             "iconOnly": false,
             "named": true,
             "position": "trailing"
           },
           {
             "tag": "button",
-            "line": 204,
+            "line": 207,
             "iconOnly": false,
             "named": true,
             "position": "trailing"
           },
           {
             "tag": "button",
-            "line": 226,
+            "line": 229,
             "iconOnly": false,
             "named": true,
             "position": "trailing"
@@ -122421,7 +122421,7 @@
             {
               "lib": "Local icons",
               "icon": "IconButton",
-              "line": 269,
+              "line": 273,
               "size": null,
               "strokeWidth": null,
               "colour": [],
@@ -122433,7 +122433,7 @@
             {
               "lib": "Lucide",
               "icon": "ArrowLeft",
-              "line": 274,
+              "line": 278,
               "size": 24,
               "strokeWidth": null,
               "colour": [],
@@ -122445,7 +122445,7 @@
             {
               "lib": "Local icons",
               "icon": "IconButton",
-              "line": 276,
+              "line": 280,
               "size": null,
               "strokeWidth": null,
               "colour": [],
@@ -122457,7 +122457,7 @@
             {
               "lib": "Lucide",
               "icon": "Bookmark",
-              "line": 282,
+              "line": 286,
               "size": 20,
               "strokeWidth": null,
               "colour": [
@@ -122472,7 +122472,7 @@
             {
               "lib": "Lucide",
               "icon": "Bookmark",
-              "line": 284,
+              "line": 288,
               "size": 20,
               "strokeWidth": null,
               "colour": [],
@@ -122484,7 +122484,7 @@
             {
               "lib": "Lucide",
               "icon": "UserRound",
-              "line": 305,
+              "line": 309,
               "size": 16,
               "strokeWidth": null,
               "colour": [],
@@ -122496,7 +122496,7 @@
             {
               "lib": "Lucide",
               "icon": "CalendarDays",
-              "line": 309,
+              "line": 313,
               "size": 16,
               "strokeWidth": null,
               "colour": [],
@@ -122508,7 +122508,7 @@
             {
               "lib": "Icon component",
               "icon": "icon",
-              "line": 314,
+              "line": 318,
               "size": 16,
               "strokeWidth": null,
               "colour": [],
@@ -122520,7 +122520,7 @@
             {
               "lib": "Lucide",
               "icon": "Clock3",
-              "line": 319,
+              "line": 323,
               "size": 16,
               "strokeWidth": null,
               "colour": [],
@@ -122533,14 +122533,14 @@
           "buttons": [
             {
               "tag": "IconButton",
-              "line": 269,
+              "line": 273,
               "iconOnly": false,
               "named": true,
               "position": "trailing"
             },
             {
               "tag": "IconButton",
-              "line": 276,
+              "line": 280,
               "iconOnly": false,
               "named": true,
               "position": "trailing"
@@ -123841,7 +123841,7 @@
             {
               "lib": "Lucide",
               "icon": "Star",
-              "line": 132,
+              "line": 135,
               "size": 14,
               "strokeWidth": null,
               "colour": [],
@@ -123853,7 +123853,7 @@
             {
               "lib": "Lucide",
               "icon": "Sparkles",
-              "line": 134,
+              "line": 137,
               "size": 14,
               "strokeWidth": null,
               "colour": [],
@@ -123865,7 +123865,7 @@
             {
               "lib": "Icon component",
               "icon": "icon",
-              "line": 143,
+              "line": 146,
               "size": 14,
               "strokeWidth": null,
               "colour": [],
@@ -123877,7 +123877,7 @@
             {
               "lib": "Lucide",
               "icon": "CalendarDays",
-              "line": 152,
+              "line": 155,
               "size": 14,
               "strokeWidth": null,
               "colour": [],
@@ -123889,7 +123889,7 @@
             {
               "lib": "Icon component",
               "icon": "icon",
-              "line": 158,
+              "line": 161,
               "size": 14,
               "strokeWidth": null,
               "colour": [],
@@ -123901,7 +123901,7 @@
             {
               "lib": "Lucide",
               "icon": "Clock3",
-              "line": 163,
+              "line": 166,
               "size": 14,
               "strokeWidth": null,
               "colour": [],
@@ -123913,7 +123913,7 @@
             {
               "lib": "Lucide",
               "icon": "Search",
-              "line": 178,
+              "line": 181,
               "size": 16,
               "strokeWidth": null,
               "colour": [
@@ -123927,7 +123927,7 @@
             {
               "lib": "Lucide",
               "icon": "X",
-              "line": 199,
+              "line": 202,
               "size": 16,
               "strokeWidth": null,
               "colour": [],
@@ -123939,7 +123939,7 @@
             {
               "lib": "Lucide",
               "icon": "Search",
-              "line": 213,
+              "line": 216,
               "size": 16,
               "strokeWidth": null,
               "colour": [],
@@ -123951,7 +123951,7 @@
             {
               "lib": "Lucide",
               "icon": "Bookmark",
-              "line": 240,
+              "line": 243,
               "size": 16,
               "strokeWidth": null,
               "colour": [],
@@ -123963,7 +123963,7 @@
             {
               "lib": "Icon component",
               "icon": "icon",
-              "line": 241,
+              "line": 244,
               "size": 16,
               "strokeWidth": null,
               "colour": [],
@@ -123976,21 +123976,21 @@
           "buttons": [
             {
               "tag": "button",
-              "line": 190,
+              "line": 193,
               "iconOnly": false,
               "named": true,
               "position": "trailing"
             },
             {
               "tag": "button",
-              "line": 204,
+              "line": 207,
               "iconOnly": false,
               "named": true,
               "position": "trailing"
             },
             {
               "tag": "button",
-              "line": 226,
+              "line": 229,
               "iconOnly": false,
               "named": true,
               "position": "trailing"
