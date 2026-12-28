@@ -175,11 +175,11 @@
     ],
     "fileSource": "git",
     "git": {
-      "sha": "bce88c75904e546eeecc1aaed8ace48ea77b032b",
+      "sha": "08b81b7285dafe5b78c26df6bfa7f9558820cf7e",
       "branch": "main",
       "repo": "wugweb-git/ikan2"
     },
-    "generated": "2026-12-21T10:50:39.831Z",
+    "generated": "2026-12-28T11:49:14.717Z",
     "cache": {
       "hits": 136,
       "misses": 0,
